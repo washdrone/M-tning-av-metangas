@@ -35,9 +35,9 @@ test('analytics script is absent before consent and after decline', () => {
 test('grant loads analytics, tracks paths once, revoke disables analytics', () => {
   const h = analyticsHarness()
   act(() => h.tree.root.findAllByType('button').find(b => b.children.includes('Tillåt analys')).props.onClick())
-  const script = h.tree.root.findByType('script-stub'); act(() => script.props.onReady())
+  const ready = h.tree.root.findByType('script-stub').props.onReady; act(() => ready())
   const pageViews = () => h.window.dataLayer.map(args => [...args]).filter(args => args[1] === 'page_view')
-  act(() => script.props.onReady())
+  act(() => ready())
   assert.equal(h.window.dataLayer.filter(args => args[0] === 'config').length, 1)
   assert.equal(pageViews().length, 1)
   h.renderPath('/kontakt'); assert.equal(pageViews().length, 2)
@@ -47,7 +47,7 @@ test('grant loads analytics, tracks paths once, revoke disables analytics', () =
   assert.equal(h.window['ga-disable-G-8X2EQZZFK4'], true)
   assert.equal(h.tree.root.findAllByType('script-stub').length, 0)
   const before = pageViews().length
-  act(() => script.props.onReady())
+  act(() => ready())
   assert.equal(pageViews().length, before)
   const eventCount = h.window.dataLayer.length; h.trackEvent('generate_lead')
   assert.equal(h.window.dataLayer.length, eventCount)
