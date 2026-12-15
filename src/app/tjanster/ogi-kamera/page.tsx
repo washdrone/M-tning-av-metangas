@@ -253,7 +253,8 @@ export default function OgiKameraPage() {
       />
 
       <RelatedContent items={[
-        { title: 'LDAR-inspektion med drönare', href: '/tjanster/ldar-inspektion', description: 'Systematisk läckdetektering där OGI-bilderna kompletteras med TDLAS-kvantifiering.' },
+        { title: 'När passar OGI eller TDLAS?', href: '/blogg/ogi-tdlas-valja-metod', description: 'Jämför vad en gasbild visar med vad en lasermätning ger och vilka data som behövs för att beräkna utsläppsflöde.' },
+        { title: 'LDAR-inspektion med drönare', href: '/tjanster/ldar-inspektion', description: 'Systematisk läckdetektering där OGI-bilderna kan kompletteras med lasermätning.' },
         { title: 'EU:s metanförordning och LDAR-krav', href: '/compliance/eu-metanforordning', description: 'Kontrollera metodvillkor och tillämpning innan OGI används i ett föreskrivet LDAR-program.' },
         { title: 'LDAR vid olja, gas och raffinaderier', href: '/branscher/olja-gas', description: 'OGI-inspektion av ventiler, flänsar och kompressorer vid raffinaderier.' },
       ]} />

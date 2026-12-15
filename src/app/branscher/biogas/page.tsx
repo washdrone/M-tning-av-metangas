@@ -53,6 +53,11 @@ const page: BuyerContent = {
   ],
   "related": [
     {
+      "href": "/blogg/metanlackage-biogas-kontrollpunkter",
+      "title": "Kontrollpunkter för metanläckage",
+      "description": "Se vilka delar av anläggningen som kan behöva kontrolleras och hur observationer kan följas upp efter en åtgärd."
+    },
+    {
       "href": "/tjanster/metanmatning",
       "title": "Metanmätning med drönare",
       "description": "Kartlägg metan och planera vidare kontroll."

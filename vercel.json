@@ -1,2 +1,3 @@
 {
+  "buildCommand": "NODE_ENV=test npm test && npm run build"
 }

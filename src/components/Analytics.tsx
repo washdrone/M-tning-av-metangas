@@ -14,6 +14,7 @@ export function Analytics() {
   const pathname = usePathname()
   const lastTrackedPath = useRef<string | null>(null)
   const [choice, setChoice] = useState<Choice>(null)
+  const enabled = useRef(false)
   const [ready, setReady] = useState(false)
   const [settings, setSettings] = useState(false)
   useEffect(() => {
@@ -27,7 +28,7 @@ export function Analytics() {
   useEffect(() => {
     if (choice !== 'granted') return
     const win = window as unknown as AnalyticsWindow
-    if (win.gtag && lastTrackedPath.current !== pathname) {
+    if (enabled.current && win.gtag && lastTrackedPath.current !== pathname) {
       win.gtag('event', 'page_view', { page_location: window.location.origin + pathname })
       lastTrackedPath.current = pathname
     }
@@ -39,6 +40,8 @@ export function Analytics() {
     win[`ga-disable-${GA_ID}`] = value !== 'granted'
     win.gtag?.('consent', 'update', { analytics_storage: value })
     if (value === 'denied') {
+      enabled.current = false
+      lastTrackedPath.current = null
       for (const cookie of document.cookie.split(';')) {
         const name = cookie.split('=')[0].trim()
         if (!name.startsWith('_ga')) continue
@@ -54,6 +57,8 @@ export function Analytics() {
   return <>
     {choice === 'granted' && <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" onReady={() => {
       const win = window as unknown as AnalyticsWindow
+      if (enabled.current || win[`ga-disable-${GA_ID}`] === true) return
+      enabled.current = true
       win.dataLayer = win.dataLayer || []
       win.gtag = win.gtag || function () { win.dataLayer?.push(arguments) }
       win[`ga-disable-${GA_ID}`] = false
