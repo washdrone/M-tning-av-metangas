@@ -105,7 +105,7 @@ const terms: GlossaryTerm[] = [
       'EU:s metanförordning är en förordning från 2024 som ålägger energisektorn – olja, gas och kol – att mäta, rapportera och åtgärda metanutsläpp, bland annat genom obligatoriska LDAR-program med systematisk läcksökning och reparation.',
     links: [
       { label: 'Guide: EU:s metanförordning', href: '/compliance/eu-metanforordning' },
-      { label: 'LDAR-inspektion med drönare', href: '/tjanster/ldar-inspektion' },
+      { label: 'LDAR och läcksökning', href: '/tjanster/ldar-inspektion' },
     ],
   },
   {
@@ -134,7 +134,7 @@ const terms: GlossaryTerm[] = [
     context:
       'EU:s metanförordning gör LDAR obligatoriskt för energisektorn med fastställda inspektionsintervall. LDAR-inspektioner utförs bland annat med OGI-kameror och TDLAS-sensorer.',
     links: [
-      { label: 'LDAR-inspektion med drönare', href: '/tjanster/ldar-inspektion' },
+      { label: 'LDAR och läcksökning', href: '/tjanster/ldar-inspektion' },
       { label: 'EU:s metanförordning', href: '/compliance/eu-metanforordning' },
     ],
   },
@@ -154,7 +154,7 @@ const terms: GlossaryTerm[] = [
       'Eftersom metan är både en klimatgas och en säljbar produkt innebär metanläckor från biogas- och gasanläggningar även direkta produktionsförluster.',
     links: [
       { label: 'Metanmätning med drönare', href: '/tjanster/metanmatning' },
-      { label: 'Läcksökning för biogas', href: '/branscher/biogas' },
+      { label: 'Metanmätning på biogasanläggningar', href: '/branscher/biogas' },
     ],
   },
   {

@@ -139,7 +139,7 @@ export const newBlogPosts: BlogPost[] = [
     ],
     "relatedLinks": [
       {
-        "title": "Biogasanläggningar",
+        "title": "Metanmätning på biogasanläggningar",
         "href": "/branscher/biogas",
         "description": "Planera en undersökning utifrån er process."
       },
@@ -501,7 +501,7 @@ export const newBlogPosts: BlogPost[] = [
         "description": "Avgränsa metanfrågan för deponin."
       },
       {
-        "title": "Metanmätning vid biogas",
+        "title": "Metanmätning på biogasanläggningar",
         "href": "/branscher/biogas",
         "description": "Beskriv process och observationsplatser."
       }
