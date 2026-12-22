@@ -104,6 +104,10 @@ const page: BuyerContent = {
   "cta": "Begär upplägg för läcksökning",
   "faq": [
     {
+      "question": "Kan vi mäta metanutsläppen själva?",
+      "answer": "Ja, den löpande läcksökningen görs i första hand av er egen personal. Är ni med i EgMet ska en extern, oberoende mätkonsult mäta och beräkna utsläppen minst vart tredje år."
+    },
+    {
       "question": "Undersöks alla komponenter?",
       "answer": "Omfattningen behöver avtalas. Åtkomst och säkerhet kan begränsa vad som går att undersöka med drönare."
     },

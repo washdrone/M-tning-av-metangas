@@ -83,6 +83,15 @@ const terms: GlossaryTerm[] = [
     links: [{ label: 'Så ersätter mätdata schabloner', href: '/compliance/miljorapportering' }],
   },
   {
+    id: 'emissionsmatning',
+    term: 'Emissionsmätning (utsläppsmätning)',
+    definition:
+      'Emissionsmätning är mätning av vad en verksamhet släpper ut till luft, som halt eller som mängd per timme.',
+    context:
+      'Utsläpp från en skorsten mäts oftast i kanalen. Diffusa utsläpp från ytor, tankar och rör kräver andra metoder, till exempel mätning från drönare.',
+    links: [{ label: 'Utsläppsmätning med drönare', href: '/tjanster/utslappsmating-dronare' }],
+  },
+  {
     id: 'esrs-e1',
     term: 'ESRS E1 (klimatstandarden i CSRD)',
     definition:
@@ -140,7 +149,7 @@ const terms: GlossaryTerm[] = [
     id: 'metan',
     term: 'Metan (CH₄)',
     definition:
-      'Metan är en växthusgas och huvudkomponenten i naturgas och biogas, med GWP 28 över 100 år enligt IPCC AR5. Metan läcker bland annat från deponier, biogasanläggningar, avloppsrening samt olje- och gasinfrastruktur.',
+      'Metan är en växthusgas och huvudkomponenten i naturgas och biogas, med GWP 28 över 100 år enligt IPCC AR5. Metan är också brandfarligt och kan bilda en explosiv blandning med luft. Gasen läcker bland annat från deponier, biogasanläggningar, avloppsrening samt olje- och gasinfrastruktur.',
     context:
       'Eftersom metan är både en klimatgas och en säljbar produkt innebär metanläckor från biogas- och gasanläggningar även direkta produktionsförluster.',
     links: [

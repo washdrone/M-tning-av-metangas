@@ -22,7 +22,7 @@ const sectors = [
 export default function HomePage() {
   return <>
     <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'EcoDrone', url: SITE_URL, logo: SITE_LOGO_URL, description, email: 'info@ecodrone.se', ...(COMPANY ? { legalName: COMPANY.legalName, identifier: COMPANY.orgNr } : {}), areaServed: { '@type': 'Country', name: 'Sweden' } }} />
-    <Hero large imagePath="/branscher/deponier" title={title} subtitle="Hitta förhöjda metanhalter och få underlag för kontroll, åtgärder och uppföljning. EcoDrone kartlägger utsläpp med drönare för deponier, biogasanläggningar och industri i Sverige. Vi utgår från frågan ni behöver besvara och anpassar mätupplägget därefter." ctaText="Begär mätupplägg" secondaryCtaText="Se rapporter och leveranser" secondaryCtaHref="/tjanster/leveranser" trustItems={['Kartor och mätunderlag', 'Upplägg efter anläggningens behov', 'Uppdrag i Sverige']} />
+    <Hero large imagePath="/branscher/deponier" title={title} subtitle="Hitta förhöjda metanhalter och få underlag för kontroll, åtgärder och uppföljning. EcoDrone kartlägger utsläpp med drönare för deponier, biogasanläggningar och industri i Sverige. Vi utgår från frågan ni behöver besvara och anpassar mätupplägget därefter." ctaText="Begär mätupplägg" secondaryCtaText="Se rapporter och leveranser" secondaryCtaHref="/tjanster/leveranser" trustItems={['Kartor och mätunderlag', 'Upplägg efter anläggningens behov', 'Hela Sverige, med bas i Göteborg']} />
     <section className="section-padding section-muted"><div className="container-wide">
       <h2 className="text-2xl sm:text-3xl">Vad behöver ni få svar på?</h2>
       <div className="mt-8 grid gap-5 md:grid-cols-3">

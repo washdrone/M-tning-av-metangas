@@ -74,6 +74,12 @@ const page: BuyerContent = {
       "title": "Förordning (EU) 2024/1787 – särskilt artikel 1, artikel 14 och bilaga I"
     }
   ],
+  "faq": [
+    {
+      "question": "Kan ni göra LDAR-inspektion med OGI-kamera?",
+      "answer": "Ja. Vi söker läckor med OGI-kamera och lasersensor från drönare. Delar som inte går att nå från luften kan behöva kontrolleras från marken."
+    }
+  ],
   "service": true,
   "interest": "ldar",
   "cta": "Begär upplägg för läcksökning"

@@ -38,6 +38,22 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
+      name: 'Hur mäts lustgas på ett reningsverk?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Drönaren mäter halten över bassänger och processytor och visar var lustgasen är förhöjd. Vill ni veta varför den bildas kan mätningen behöva kompletteras med mätning direkt i processen.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Är lustgas en växthusgas?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Ja. Lustgas värmer klimatet ungefär 265 gånger mer än koldioxid per kilo, räknat över 100 år.',
+      },
+    },
+    {
+      '@type': 'Question',
       name: 'Varför behöver reningsverk mäta sina utsläpp av metan och lustgas?',
       acceptedAnswer: {
         '@type': 'Answer',

@@ -43,6 +43,12 @@ const page: BuyerContent = {
       ]
     }
   ],
+  "faq": [
+    {
+      "question": "Vad är skillnaden mellan läcksökning och kvantifiering?",
+      "answer": "Läcksökning visar var gas läcker ut. Kvantifiering beräknar hur mycket som släpps ut, till exempel i kg/h. Kvantifiering kräver vinddata och ett särskilt mätupplägg."
+    }
+  ],
   "related": [
     {
       "href": "/tjanster/metodik",

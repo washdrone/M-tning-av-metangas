@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Branscher – hubbsida
     { url: `${baseUrl}/branscher`, lastModified: '2026-12-22', changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/branscher/deponier`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/branscher/deponier`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/branscher/biogas`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/branscher/reningsverk`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/branscher/olja-gas`, changeFrequency: 'monthly', priority: 0.8 },

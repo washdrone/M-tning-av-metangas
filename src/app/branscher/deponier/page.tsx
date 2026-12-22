@@ -5,6 +5,7 @@ const page: BuyerContent = {
   "title": "Metanmätning på deponier med drönare",
   "description": "Kartlägg förhöjda metanhalter på deponier. Få kartor och rapport för kontroll och uppföljning. Beskriv er anläggning för ett anpassat mätupplägg.",
   "intro": "Få en bild av var metanhalterna är förhöjda över deponin. EcoDrone kartlägger området med drönare och redovisar resultat i kartor och rapport. Upplägget anpassas efter om ni vill undersöka misstänkta läckor, följa upp åtgärder eller ta fram underlag för fortsatt utsläppsbedömning.",
+  "updated": "22 december 2026",
   "sections": [
     {
       "heading": "Välj områden för närmare kontroll",
@@ -16,6 +17,24 @@ const page: BuyerContent = {
         "Dokumentera ett mättillfälle före en planerad åtgärd.",
         "Följ upp förändringar i täckning eller gasinsamling.",
         "Identifiera var kompletterande kontroll behövs."
+      ]
+    },
+    {
+      "heading": "Vilken metod passar för att mäta utsläpp från en deponi?",
+      "paragraphs": [
+        "Det beror på om ni vill hitta läckor eller veta hur mycket som släpps ut. Avfall Sverige räknar drönarbaserad plymmätning till de två mest tillämpbara metoderna i Sverige för att räkna fram utsläppet från en deponi. Den andra är spårgasmätning.",
+        "EcoDrone kartlägger var halterna är förhöjda och beräknar utsläppet i kg/h när mätförhållandena tillåter det."
+      ]
+    },
+    {
+      "heading": "Vad ska mätas på en deponi enligt reglerna?",
+      "paragraphs": [
+        "Deponigas ska mätas under hela den aktiva fasen, alltså både under drift och efterbehandling. Naturvårdsverkets föreskrifter anger hur ofta. Ert tillstånd kan ställa fler krav.",
+        "En drönarmätning ersätter inte dessa mätningar. Den visar det som läcker ut vid sidan av gassystemet."
+      ],
+      "items": [
+        "Varje månad: uttaget av metan, koldioxid och syre.",
+        "Var sjätte månad: hur effektivt gasutvinningssystemet är."
       ]
     },
     {
@@ -70,7 +89,25 @@ const page: BuyerContent = {
   "service": true,
   "interest": "deponi",
   "cta": "Begär mätupplägg för er deponi",
+  "sources": [
+    {
+      "href": "https://www.avfallsverige.se/rapporter-utveckling/rapporter/202412matning-av-ytemissioner-fran-avfallsanlaggningar/",
+      "title": "Avfall Sverige, rapport 2024:12: Mätning av ytemissioner från avfallsanläggningar"
+    },
+    {
+      "href": "https://lagen.nu/nfs/2004:10",
+      "title": "Naturvårdsverkets föreskrifter NFS 2004:10, 42 §"
+    },
+    {
+      "href": "https://data.riksdagen.se/dokument/sfs-2001-512.text",
+      "title": "Förordning (2001:512) om deponering av avfall, 30 §"
+    }
+  ],
   "faq": [
+    {
+      "question": "Hur hittar man metanläckor på en deponi?",
+      "answer": "Börja med en översikt från drönare som visar var halterna är förhöjda. Kontrollera sedan de områdena på marken för att hitta orsaken, till exempel i täckningen eller vid en gasbrunn."
+    },
     {
       "question": "Kan hela deponin undersökas?",
       "answer": "Mätområdet bestäms utifrån yta, terräng, åtkomst och flygförutsättningar. Begränsningar ska framgå av mätplanen."
