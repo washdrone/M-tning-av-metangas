@@ -284,7 +284,7 @@ export default function VaxthusgasmatningPage() {
 
       <RelatedContent items={[
         { title: 'Gasdetektion med drönare', href: '/tjanster/gasdetektion', description: 'Bred gasdetektion av VOC, H₂S och NH₃ – komplement till växthusgasmätning.' },
-        { title: 'CSRD Scope 1 – verifierade utsläppsdata', href: '/compliance/csrd', description: 'Växthusgasdata i ton CO₂e för er hållbarhetsrapportering enligt ESRS E1.' },
+        { title: 'CSRD & Scope 1 – välj mätunderlag', href: '/compliance/csrd', description: 'Växthusgasdata i ton CO₂e för er hållbarhetsrapportering enligt ESRS E1.' },
         { title: 'Utsläppsmätning vid reningsverk', href: '/branscher/reningsverk', description: 'Metan och lustgas från biologiska processer – vår vanligaste växthusgasmätning.' },
       ]} />
     </>

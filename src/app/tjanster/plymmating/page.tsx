@@ -4,7 +4,7 @@ const page: BuyerContent = {
   "path": "/tjanster/plymmating",
   "title": "Plymmätning och beräkning av utsläppsflöde",
   "description": "Förstå hur koncentrations- och vinddata kan användas för att beräkna utsläpp i kg/h. Se förutsättningar, osäkerhet och underlag inför plymmätning.",
-  "intro": "Behöver ni undersöka ett utsläppsflöde från en anläggning? Plymmätning kombinerar mätningar i en utsläppsplym med vinddata och en dokumenterad beräkning. Mätupplägget behöver bedömas mot platsens och driftens förutsättningar.",
+  "intro": "Behöver ni veta hur mycket er anläggning släpper ut? EcoDrone beräknar utsläppet i kg/h när mätförhållandena tillåter det. Plymmätning kombinerar mätningar i en utsläppsplym med vinddata och en dokumenterad beräkning. Mätupplägget behöver bedömas mot platsens och driftens förutsättningar.",
   "sections": [
     {
       "heading": "Från koncentration till kg/h",

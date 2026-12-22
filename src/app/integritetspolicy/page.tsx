@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { FaqAccordion } from '@/components/FaqAccordion'
+import { COMPANY } from '@/site-config'
 
 export const metadata: Metadata = {
   title: 'Integritetspolicy & dataskydd',
@@ -29,7 +30,7 @@ export default function IntegritetspolicyPage() {
 
           <h2>1. Personuppgiftsansvarig</h2>
           <p>
-            EcoDrone är personuppgiftsansvarig för behandlingen
+            {COMPANY ? `${COMPANY.legalName} (org.nr ${COMPANY.orgNr})` : 'EcoDrone'} är personuppgiftsansvarig för behandlingen
             av personuppgifter som samlas in via denna webbplats.
           </p>
           <p>Kontakt: <a href="mailto:info@ecodrone.se">info@ecodrone.se</a></p>

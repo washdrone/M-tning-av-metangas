@@ -7,13 +7,13 @@ import Link from 'next/link'
 import { OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Mätuppdrag – drönarbaserad utsläppsmätning',
+  title: 'Exempel på mätuppdrag med drönare',
   description:
     'Mätuppdrag för deponier och biogasanläggningar. Läs om frågeställningar, mätupplägg och leveranser inför beställning.',
   alternates: { canonical: '/case' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Mätuppdrag – drönarbaserad utsläppsmätning | EcoDrone',
+    title: 'Exempel på mätuppdrag med drönare | EcoDrone',
     description: 'Se hur drönarbaserad mätning kan se ut: deponi-metankartering, biogasläcksökning och mer.',
     url: '/case',
   },
@@ -41,7 +41,7 @@ const cases = [
 const caseListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Mätuppdrag – drönarbaserad utsläppsmätning',
+  name: 'Exempel på mätuppdrag med drönare',
   itemListElement: [
     {
       '@type': 'ListItem',
@@ -71,7 +71,7 @@ export default function CasePage() {
 
       <section className="section-padding">
         <div className="container-narrow">
-          <h1 className="text-3xl font-bold sm:text-4xl">Mätuppdrag</h1>
+          <h1 className="text-3xl font-bold sm:text-4xl">Exempel på mätuppdrag</h1>
           <p className="mt-5 max-w-2xl text-lg text-slate-700">
             Mätupplägg för deponier och biogasanläggningar.
             Läs om vilka frågor en mätning kan besvara och vilket underlag ni kan beställa.

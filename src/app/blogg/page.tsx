@@ -7,7 +7,7 @@ import { OG_IMAGE } from '@/site-config'
 const description = 'Guider om metanmätning för deponi och biogas: metodval, pris och offert, mätresultat och uppföljning av läckor. Få stöd inför nästa mätuppdrag.'
 
 export const metadata: Metadata = {
-  title: 'Kunskapsbank om metanmätning – guider för beställare',
+  title: 'Kunskapsbank om metanmätning – guider',
   description,
   alternates: { canonical: '/blogg' },
   openGraph: {

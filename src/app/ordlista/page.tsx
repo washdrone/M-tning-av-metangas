@@ -65,6 +65,15 @@ const terms: GlossaryTerm[] = [
     ],
   },
   {
+    id: 'egmet',
+    term: 'EgMet (Egenkontroll metanemissioner)',
+    definition:
+      'EgMet är Avfall Sveriges och Svenskt Vattens frivilliga system för att hitta och minska metanutsläpp från biogasanläggningar, avloppsreningsverk och uppgraderingsanläggningar.',
+    context:
+      'Hela anläggningen läcksöks minst en gång per år. Utsläppen mäts och beräknas minst vart tredje år av en extern, oberoende mätkonsult.',
+    links: [{ label: 'EgMet på biogasanläggningar', href: '/branscher/biogas#egmet' }],
+  },
+  {
     id: 'emissionsfaktor',
     term: 'Emissionsfaktor (schablon)',
     definition:

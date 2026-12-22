@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { LogoFull } from './Logo'
+import { COMPANY } from '@/site-config'
 
 const tjanstLinks = [
   { name: 'Utsläppsmätning med drönare', href: '/tjanster/utslappsmating-dronare' },
@@ -119,7 +120,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-8 sm:flex-row">
-          <p className="text-xs text-slate-600">&copy; {new Date().getFullYear()} EcoDrone. Alla rättigheter förbehållna.</p>
+          <p className="text-xs text-slate-600">&copy; {new Date().getFullYear()} EcoDrone. Alla rättigheter förbehållna.{COMPANY && ` ${COMPANY.legalName}, org.nr ${COMPANY.orgNr}, säte ${COMPANY.seat}.`}</p>
           <Link href="/integritetspolicy" className="text-xs text-slate-600 hover:text-slate-700 transition-colors">
             Integritetspolicy
           </Link>

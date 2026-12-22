@@ -4,7 +4,7 @@ const page: BuyerContent = {
   "path": "/tjanster/ldar-inspektion",
   "title": "LDAR-inspektion och drönarbaserad läcksökning",
   "description": "Planera läcksökning med tydlig omfattning, dokumentation och uppföljning. Ange om inspektionen ska ingå i ett LDAR-program med särskilda metodkrav.",
-  "intro": "Hitta misstänkta gasläckor och ge driftteamet underlag för fortsatt kontroll. EcoDrone erbjuder drönarbaserad inspektion där metod och omfattning anpassas efter anläggningen. Ange om arbetet ska stödja ett föreskrivet LDAR-program redan vid förfrågan.",
+  "intro": "Hitta misstänkta gasläckor och ge driftteamet underlag för fortsatt kontroll. EcoDrone söker läckor från drönare med OGI-kamera och lasersensor (TDLAS). Ange om arbetet ska stödja ett föreskrivet LDAR-program redan vid förfrågan.",
   "sections": [
     {
       "heading": "Vad betyder LDAR?",

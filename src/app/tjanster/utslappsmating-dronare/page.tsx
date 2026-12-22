@@ -297,7 +297,7 @@ export default function UtslappsmatningDronarePage() {
             egenkontroll och rapportering av utsläpp till luft.
           </p>
           <p className="mt-4 text-slate-600 leading-relaxed">
-            Drönarbaserad utsläppsmätning ger er det underlag ni behöver för att uppfylla dessa
+            Drönarbaserad utsläppsmätning ger er underlag för arbetet med dessa
             krav. Rapporterna är utformade för att fungera vid tillsyn, i miljörapporter och som
             grund för klimatbokslut enligt GHG Protocol eller ISO 14064.
           </p>
@@ -316,7 +316,7 @@ export default function UtslappsmatningDronarePage() {
       <RelatedContent items={[
         { title: 'Metanmätning med TDLAS-sensor', href: '/tjanster/metanmatning', description: 'Kvantitativ metanmätning med hög precision – vår mest efterfrågade mättjänst.' },
         { title: 'Metodik och kvalitetssäkring', href: '/tjanster/metodik', description: 'Dokumenterad process från kalibrering till leverans med fullständig spårbarhet.' },
-        { title: 'CSRD Scope 1 – verifierade utsläppsdata', href: '/compliance/csrd', description: 'Drönarbaserad mätning ger verifierade Scope 1-data för CSRD-rapportering.' },
+        { title: 'CSRD & Scope 1 – välj mätunderlag', href: '/compliance/csrd', description: 'När mätning kan komplettera beräknade utsläpp.' },
       ]} />
     </>
   )

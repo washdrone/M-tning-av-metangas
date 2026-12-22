@@ -115,7 +115,7 @@ export default function OljaGasPage() {
 
       <Hero
         title="Gasdetektion för olja, gas och raffinaderier"
-        subtitle="Drönarbaserad LDAR och metandetektion för Sveriges olje- och gasindustri. Uppfyll EU:s metanförordning och OGMP 2.0 med snabbare, säkrare och mer heltäckande inspektioner."
+        subtitle="Drönarbaserad LDAR och metandetektion för Sveriges olje- och gasindustri. Få underlag för arbetet med EU:s metanförordning och OGMP 2.0."
         ctaText="Boka LDAR-inspektion"
         ctaHref="/kontakt"
         trustItems={['LDAR-kompatibel', 'OGMP 2.0 nivå 4', 'OGI + TDLAS']}
@@ -284,7 +284,7 @@ export default function OljaGasPage() {
 
       <CtaBand
         heading="Behöver ni LDAR-inspektion eller gasdetektion?"
-        description="Kontakta oss för att diskutera hur vi kan hjälpa er uppfylla kraven i EU:s metanförordning och OGMP 2.0."
+        description="Kontakta oss för att diskutera hur vi kan stödja ert arbete med EU:s metanförordning och OGMP 2.0."
         ctaText="Kontakta oss"
         ctaHref="/kontakt"
       />

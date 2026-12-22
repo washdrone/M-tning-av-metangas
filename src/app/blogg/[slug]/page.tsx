@@ -23,12 +23,12 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!post) return {}
 
   return {
-    title: post.title,
+    title: post.metaTitle || post.title,
     description: post.excerpt,
     alternates: { canonical: `/blogg/${post.slug}` },
     openGraph: {
       images: [OG_IMAGE],
-      title: `${post.title} | EcoDrone`,
+      title: `${post.metaTitle || post.title} | EcoDrone`,
       description: post.excerpt,
       url: `/blogg/${post.slug}`,
       type: 'article',

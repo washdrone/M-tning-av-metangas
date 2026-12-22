@@ -11,7 +11,7 @@ import { LastUpdated } from '@/components/LastUpdated'
 import { SITE_URL, SITE_LOGO_URL, ORG_REF, OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Miljörapportering SMP metandata – Naturvårdsverket',
+  title: 'Miljörapportering i SMP – mätdata för metan',
   description:
     'Leverera faktisk metandata till SMP och Naturvårdsverket. Ersätt schabloner med drönarbaserad mätning. Utsläppsrapportering för tillståndspliktiga verksamheter.',
   alternates: { canonical: '/compliance/miljorapportering' },

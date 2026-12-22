@@ -26,7 +26,7 @@ const faqItems = [
   },
   {
     question: 'Vilka gaser kan EcoDrone mäta?',
-    answer: 'EcoDrone mäter primärt metan (CH₄) med TDLAS-sensorer, men kan även mäta lustgas (N₂O), koldioxid (CO₂) och flyktiga organiska ämnen (VOC) beroende på uppdrag. Vi klargör sensorkapacitet vid uppdragsplaneringen.',
+    answer: 'EcoDrone mäter primärt metan (CH₄) med TDLAS-sensorer, och kan även mäta lustgas (N₂O), koldioxid (CO₂), flyktiga organiska ämnen (VOC), svavelväte (H₂S) och ammoniak (NH₃). Vi klargör sensorkapacitet vid uppdragsplaneringen.',
   },
   {
     question: 'Hur exakt är drönarbaserad gasmätning?',
@@ -34,7 +34,7 @@ const faqItems = [
   },
   {
     question: 'Kan resultaten användas för CSRD Scope 1-rapportering?',
-    answer: 'Ja, EcoDrones rapporter innehåller dokumenterad metodik och mätosäkerhet enligt ESRS E1:s krav på verifierade Scope 1-utsläppsdata. Data levereras i format som revisorer kan granska direkt.',
+    answer: 'Ja, de kan ingå i underlaget. CSRD kräver inte direktmätning, men mätdata kan göra osäkra poster säkrare. Våra rapporter visar metod och mätosäkerhet. Stäm av med den som ansvarar för er rapportering vilka uppgifter som behövs.',
   },
   {
     question: 'Uppfyller mätningen EU-metanförordningens LDAR-krav?',
@@ -65,8 +65,12 @@ const faqItems = [
     answer: 'Ja, genom att använda samma flygmönster, protokoll och referenspunkter kan vi jämföra resultat mellan mättillfällen och visa trender. Det gör det möjligt att verifiera om åtgärder haft önskad effekt.',
   },
   {
+    question: 'Kan mätningen användas inom EgMet?',
+    answer: 'Drönare och OGI-kamera kan stödja den årliga läcksökningen. Kvantifieringen, minst vart tredje år, ska göras av en extern och oberoende mätkonsult enligt EgMets handbok. Skriv i förfrågan att resultatet ska användas inom EgMet, så stämmer vi av metod och krav innan ni beställer.',
+  },
+  {
     question: 'Finns det lagkrav på att mäta utsläpp i Sverige?',
-    answer: 'Ja, lagkraven ökar: CSRD kräver verifierade Scope 1-data, EU:s metanförordning kräver LDAR-inspektioner och svenska SMP kräver årlig miljörapportering för tillståndspliktiga verksamheter. Kontakta oss för en bedömning av er situation.',
+    answer: 'Det beror på verksamheten. Tillståndspliktiga verksamheter lämnar en årlig miljörapport i SMP och följer sina egna villkor. EU:s metanförordning ställer krav på läcksökning (LDAR) i bland annat olje- och gassektorn. CSRD kräver att utsläpp redovisas, men inte att de mäts direkt.',
   },
 ]
 
@@ -113,6 +117,12 @@ export default function FaqPage() {
             </Link>
             <Link href="/compliance" className="text-teal-800 font-medium hover:text-teal-800 transition-colors">
               Compliance & regelverk →
+            </Link>
+            <Link href="/blogg/vad-kostar-metanmatning-dronare" className="text-teal-800 font-medium hover:text-teal-800 transition-colors">
+              Vad kostar metanmätning? →
+            </Link>
+            <Link href="/tjanster/ogi-kamera" className="text-teal-800 font-medium hover:text-teal-800 transition-colors">
+              OGI-kamera på drönare →
             </Link>
             <Link href="/ordlista" className="text-teal-800 font-medium hover:text-teal-800 transition-colors">
               Ordlista – alla begrepp förklarade →

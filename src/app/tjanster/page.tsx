@@ -246,7 +246,7 @@ export default function TjansterHub() {
             />
             <ServiceCard
               title="LDAR-inspektion"
-              description="Leak Detection and Repair med drönare. Uppfyll EU:s metanförordning med effektiv screening av fugitiva emissioner."
+              description="Leak Detection and Repair med drönare. Sök läckor med OGI-kamera och lasersensor och få underlag för åtgärder."
               href="/tjanster/ldar-inspektion"
               icon={<LdarIcon />}
             />

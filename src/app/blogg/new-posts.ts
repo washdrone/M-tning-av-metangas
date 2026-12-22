@@ -3,6 +3,7 @@ import type { BlogPost } from './posts'
 export const newBlogPosts: BlogPost[] = [
   {
     "slug": "ppm-ppm-meter-kg-per-timme",
+    "metaTitle": "Ppm, ppm·m och kg/h vid metanmätning",
     "title": "Ppm, ppm·m och kg/h – förstå metanmätningens enheter",
     "excerpt": "Vad visar ppm, ppm·m och kg/h vid metanmätning? Lär dig skilja koncentration från utsläppsflöde och jämföra rätt uppgifter i rapporten.",
     "category": "Förstå mätresultat",
@@ -88,6 +89,7 @@ export const newBlogPosts: BlogPost[] = [
       }
     ],
     "relatedLinks": [
+      { "title": "Vad kostar metanmätning med drönare?", "href": "/blogg/vad-kostar-metanmatning-dronare", "description": "Se vad som styr priset inför en offert." },
       {
         "title": "Mätning för deponier",
         "href": "/branscher/deponier",
@@ -155,6 +157,7 @@ export const newBlogPosts: BlogPost[] = [
   },
   {
     "slug": "ogi-tdlas-valja-metod",
+    "metaTitle": "OGI eller TDLAS – rätt metod för metanmätning",
     "title": "OGI eller TDLAS – vilken metanmätning passar frågan?",
     "excerpt": "Jämför OGI och TDLAS inför läcksökning och metanmätning. Förstå vilken leverans metoderna kan stödja och vilka frågor du bör ställa i offerten.",
     "category": "Metodval",
@@ -311,6 +314,7 @@ export const newBlogPosts: BlogPost[] = [
   },
   {
     "slug": "vad-kostar-metanmatning-dronare",
+    "metaTitle": "Vad kostar metanmätning med drönare?",
     "title": "Vad kostar metanmätning med drönare? Så jämför du offerter",
     "excerpt": "Vad påverkar priset på metanmätning? Jämför omfattning, metod, leverans och återbesök med en konkret checklista inför offertförfrågan.",
     "category": "Beställa mätning",
@@ -359,6 +363,7 @@ export const newBlogPosts: BlogPost[] = [
   },
   {
     "slug": "ldar-uppfoljning-efter-reparation",
+    "metaTitle": "LDAR – följ upp läckor efter reparation",
     "title": "LDAR: följ upp läckor från observation till återkontroll",
     "excerpt": "Gör läcksökningen användbar för underhållet. Så knyter du observation, åtgärd och återkontroll till samma punkt i ett LDAR-arbete.",
     "category": "Uppföljning",
@@ -436,6 +441,7 @@ export const newBlogPosts: BlogPost[] = [
       }
     ],
     "relatedLinks": [
+      { "title": "Beräkna utsläpp i kg/h", "href": "/tjanster/plymmating", "description": "Plymmätning för uppföljning över tid." },
       {
         "title": "Mätmetodik",
         "href": "/tjanster/metodik",
@@ -484,6 +490,7 @@ export const newBlogPosts: BlogPost[] = [
       }
     ],
     "relatedLinks": [
+      { "title": "Mät svavelväte och ammoniak", "href": "/tjanster/gasdetektion", "description": "Gasdetektion när frågan gäller lukt." },
       {
         "title": "Metanmätning på deponier",
         "href": "/branscher/deponier",

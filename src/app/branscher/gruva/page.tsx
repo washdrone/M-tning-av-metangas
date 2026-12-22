@@ -229,7 +229,7 @@ export default function GruvaPage() {
             {[
               { title: 'Miljöbalken & kontrollprogram', desc: 'Gruvor med miljötillstånd har kontrollprogram som ofta specificerar emissionsmätning. Drönarbaserad mätning ger den datakvalitet som tillsynsmyndigheter förväntar sig.' },
               { title: 'SMP-rapportering', desc: 'Årlig rapportering till Naturvårdsverkets miljörapporteringsportal kräver emissionsdata. Verifierade mätningar ger bättre precision än schablonbaserade beräkningar.' },
-              { title: 'CSRD & hållbarhetsrapportering', desc: 'Stora gruvbolag omfattas av CSRD och ska rapportera enligt ESRS E1. Scope 1-utsläpp från gruvdriften kräver verifierade mätdata för trovärdig rapportering.' },
+              { title: 'CSRD & hållbarhetsrapportering', desc: 'Stora gruvbolag omfattas av CSRD och ska rapportera enligt ESRS E1. Mätdata kan ge ett säkrare underlag för Scope 1 än schabloner.' },
               { title: 'Industriutsläppsdirektivet (IED)', desc: 'Anrikningsverk och processindustri kopplad till gruvdrift kan omfattas av IED:s krav på bästa tillgängliga teknik (BAT) för emissionskontroll.' },
             ].map((item) => (
               <div key={item.title} className="card-surface p-5">
@@ -310,7 +310,7 @@ export default function GruvaPage() {
       <RelatedContent items={[
         { title: 'Gasdetektion med drönare', href: '/tjanster/gasdetektion', description: 'Bred gasdetektion av VOC, H₂S, NH₃ och andra gaser vid gruvdrift och industri.' },
         { title: 'SMP-rapportering till Naturvårdsverket', href: '/compliance/miljorapportering', description: 'Mätdata för miljörapportering vid tillståndspliktiga gruvverksamheter.' },
-        { title: 'CSRD Scope 1 – verifierade utsläppsdata', href: '/compliance/csrd', description: 'Gruvdrift med diffusa emissioner behöver verifierade Scope 1-data för CSRD.' },
+        { title: 'CSRD & Scope 1 – välj mätunderlag', href: '/compliance/csrd', description: 'När mätning kan komplettera beräknade utsläpp.' },
       ]} />
     </>
   )

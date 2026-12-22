@@ -10,7 +10,7 @@ import Link from 'next/link'
 import { ORG_REF, OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Metanläcka reningsverk – lustgasmätning avlopp',
+  title: 'Mät metan och lustgas på reningsverk',
   description:
     'Mät metan- och lustgasutsläpp från ert reningsverk med drönare. Ersätt schabloner med verkliga mätvärden. Lustgasmätning avloppsreningsverk – EcoDrone Sverige.',
   alternates: { canonical: '/branscher/reningsverk' },
@@ -73,7 +73,7 @@ const faqSchema = {
       name: 'Hur påverkas reningsverk av CSRD och kommande klimatkrav?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'VA-bolag som omfattas av CSRD behöver rapportera Scope 1-utsläpp med verifierad data. Metan och lustgas från reningsprocessen är Scope 1-utsläpp. Drönarbaserad mätning ger det dataunderlag som krävs för revisionsbar rapportering enligt ESRS E1.',
+        text: 'VA-bolag som omfattas av CSRD behöver rapportera Scope 1-utsläpp från egna processer, dit metan och lustgas hör. CSRD kräver inte direktmätning, men mätdata kan ge ett säkrare underlag än schabloner.',
       },
     },
     {
@@ -81,7 +81,7 @@ const faqSchema = {
       name: 'Hur lång tid tar en mätning vid ett reningsverk?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Mätningens längd beror på anläggningens storlek och komplexitet. Mätningen sker utan avbrott i er drift. Kontakta oss för en bedömning av ert specifika uppdrag.',
+        text: 'Mätningens längd beror på anläggningens storlek och komplexitet. Kontakta oss för en bedömning av ert specifika uppdrag.',
       },
     },
     {
@@ -119,7 +119,7 @@ export default function ReningsverkPage() {
         subtitle="Lustgas har ca 265 gånger starkare växthuseffekt än CO₂. Med drönarmätning ersätter ni grova schabloner med verkliga mätvärden – och ser var åtgärder ger störst effekt."
         ctaText="Boka mätning"
         ctaHref="/kontakt"
-        trustItems={['Metan (CH₄)', 'Lustgas N₂O (tillägg)', 'Klimatbokslut-redo']}
+        trustItems={['Metan (CH₄)', 'Lustgas (N₂O)', 'Underlag för klimatbokslut']}
       />
       <IndustryImage path="/branscher/reningsverk" />
 
@@ -245,15 +245,31 @@ export default function ReningsverkPage() {
           </p>
           <p className="mt-4 text-slate-600 leading-relaxed">
             Med CSRD och skärpta klimatmål behöver VA-bolag allt mer detaljerad utsläppsdata.
-            Drönarmätning ger er den kvalitet och detaljnivå som krävs för att ersätta osäkra
-            schabloner med verifierbara mätvärden – och för att visa att ni aktivt arbetar med
+            Drönarmätning kan ge er mätvärden där ni i dag använder osäkra
+            schabloner – och hjälpa er att visa att ni aktivt arbetar med
             att minska era klimatutsläpp.
           </p>
         </div>
       </section>
 
-      {/* VA-branschens utmaningar */}
+      {/* EgMet */}
       <section className="section-padding">
+        <div className="container-narrow">
+          <h2 className="text-2xl font-bold sm:text-3xl text-slate-900">Är ert reningsverk med i EgMet?</h2>
+          <p className="mt-4 text-slate-700 leading-relaxed">
+            EgMet (Egenkontroll metanemissioner) gäller även avloppsreningsverk med biogasproduktion. Systemet drivs av
+            Avfall Sverige och Svenskt Vatten. Hela anläggningen läcksöks minst en gång per år, och utsläppen mäts
+            minst vart tredje år av en oberoende mätkonsult.
+          </p>
+          <div className="mt-6 flex flex-wrap gap-6">
+            <Link href="/branscher/biogas#egmet" className="text-teal-800 underline underline-offset-4">Se vad EgMet kräver</Link>
+            <a href="https://www.avfallsverige.se/media/1lknc1xy/egmet-systembeskrivning-2025_final.pdf" className="text-teal-800 underline underline-offset-4">Källa: EgMets systembeskrivning 2025 (PDF)</a>
+          </div>
+        </div>
+      </section>
+
+      {/* VA-branschens utmaningar */}
+      <section className="section-padding section-muted">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold sm:text-3xl text-slate-900">
             VA-branschens klimatutmaning
@@ -285,7 +301,7 @@ export default function ReningsverkPage() {
       <RelatedContent items={[
         { title: 'Växthusgasmätning för industri', href: '/tjanster/vaxthusgasmatning', description: 'Mätning av metan, lustgas och koldioxid – de gaser som dominerar reningsverkens utsläppsprofil.' },
         { title: 'Metanmätning med TDLAS-sensor', href: '/tjanster/metanmatning', description: 'Kvantitativ metanmätning vid slamhantering, rötkammare och processbassänger.' },
-        { title: 'CSRD Scope 1 – verifierade utsläppsdata', href: '/compliance/csrd', description: 'Ersätt osäkra schabloner med faktiska mätvärden för er hållbarhetsrapportering.' },
+        { title: 'CSRD & Scope 1 – välj mätunderlag', href: '/compliance/csrd', description: 'Ersätt osäkra schabloner med faktiska mätvärden för er hållbarhetsrapportering.' },
         { title: 'SMP-rapportering till Naturvårdsverket', href: '/compliance/miljorapportering', description: 'Mätdata för miljörapportering – konsekvent med CSRD och tillsynskrav.' },
       ]} />
     </>

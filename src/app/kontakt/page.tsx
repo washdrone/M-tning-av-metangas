@@ -2,10 +2,10 @@ import type { Metadata } from 'next'
 import { Breadcrumbs } from '@/components/Breadcrumbs'
 import { ContactForm } from '@/components/ContactForm'
 import { JsonLd } from '@/components/JsonLd'
-import { ORG_REF, OG_IMAGE } from '@/site-config'
+import { ORG_REF, OG_IMAGE, COMPANY } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Begär mätupplägg – begär offert för utsläppsmätning',
+  title: 'Begär offert på utsläppsmätning med drönare',
   description:
     'Kontakta EcoDrone för att boka en genomgång eller begära offert för drönarbaserad utsläppsmätning. Beskriv ert behov så hjälper vi er välja upplägg.',
   alternates: { canonical: '/kontakt' },
@@ -80,6 +80,7 @@ export default function KontaktPage() {
                   <span className="text-xs font-semibold uppercase tracking-wider text-slate-600">Verksamhetsområde</span>
                   <p className="mt-1 font-medium text-slate-900">Hela Sverige</p>
                   <p className="mt-0.5 text-sm text-slate-600">Baserade i Göteborg / Västra Götaland</p>
+                  {COMPANY && <p className="mt-0.5 text-sm text-slate-600">{COMPANY.legalName}, org.nr {COMPANY.orgNr}</p>}
                 </div>
               </div>
             </div>

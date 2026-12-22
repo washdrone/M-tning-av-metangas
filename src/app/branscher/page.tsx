@@ -80,7 +80,7 @@ const industries = [
   {
     title: 'Deponier & avfallsanläggningar',
     href: '/branscher/deponier',
-    description: 'Ytemissionsmätning och hotspot-identifiering av metanutsläpp genom täckskikt. Uppfyll krav från Avfallsdirektivet och stärk er SMP-rapportering.',
+    description: 'Ytemissionsmätning och hotspot-identifiering av metanutsläpp genom täckskikt. Få underlag för egenkontroll och SMP-rapportering.',
     tags: ['Avfall Sverige 2024:12', 'SMP', 'CH₄'],
   },
   {
@@ -98,7 +98,7 @@ const industries = [
   {
     title: 'Olja, gas & raffinaderier',
     href: '/branscher/olja-gas',
-    description: 'LDAR-kompatibel gasdetektion och kvantifiering. Uppfyll krav från EU:s metanförordning och OGMP 2.0 med drönarburen OGI och TDLAS.',
+    description: 'LDAR-kompatibel gasdetektion och kvantifiering. Få underlag för EU:s metanförordning och OGMP 2.0 med OGI och TDLAS från drönare.',
     tags: ['LDAR', 'OGMP 2.0', 'EU-metanförordning'],
   },
   {
@@ -217,7 +217,7 @@ export default function BranscherPage() {
       <section className="section-padding section-muted">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold sm:text-3xl text-slate-900">
-            Regulatoriska krav vi hjälper er uppfylla
+            Regelverk där mätdata kan ge stöd
           </h2>
           <p className="mt-4 text-slate-700 leading-relaxed">
             Kraven varierar med verksamhet, tillstånd och rapporteringsår. CSRD har ändrats på EU-nivå under 2026. EU:s metanförordning gäller avgränsade delar av olje-, fossilgas- och kolsektorn. Utgå från er anläggnings faktiska krav inför beställning.

@@ -3,6 +3,8 @@ import { newBlogPosts } from './new-posts'
 export interface BlogPost {
   slug: string
   title: string
+  /** Kortare titel för träfflistan. H1 är alltid title. */
+  metaTitle?: string
   excerpt: string
   category?: string
   summary?: string
@@ -73,6 +75,7 @@ Det gör det lättare att jämföra offerter. Be leverantören beskriva vad som 
     ],
     tags: ['Schabloner', 'Mätdata', 'Emissionsfaktorer', 'CSRD', 'Klimatbokslut'],
     relatedLinks: [
+      { "title": "Beräkna utsläpp i kg/h", "href": "/tjanster/plymmating", "description": "Plymmätning när en schablon inte räcker." },
       { title: 'Från kg/h till årsutsläpp', href: '/blogg/metan-kg-timme-till-arsutslapp', description: 'Vilka uppgifter behövs för en längre tidsperiod?' },
       { title: 'Diffusa utsläpp – guide', href: '/blogg/diffusa-utslapp-guide', description: 'Varför diffusa utsläpp är svåra att mäta och hur de klassificeras.' },
       { title: 'CSRD & Scope 1 – välj mätunderlag', href: '/compliance/csrd', description: 'Vad ESRS E1 kräver av er Scope 1-rapportering.' },
@@ -82,6 +85,7 @@ Det gör det lättare att jämföra offerter. Be leverantören beskriva vad som 
   },
   {
     slug: 'hur-dronarbaserad-metanmatning-fungerar',
+    "metaTitle": "Så går en metanmätning med drönare till",
     category: 'Beställa mätning',
     summary: 'Börja med vilket beslut mätningen ska stödja. Avgränsa sedan område, metod och leverans och dokumentera de förhållanden som påverkar resultatet.',
     title: "Hur en drönarbaserad metanmätning går till – steg för steg",
@@ -138,6 +142,7 @@ Bestäm vid behov hur återbesök ska genomföras. För jämförelser behövs do
   },
   {
     slug: 'diffusa-utslapp-guide',
+    "metaTitle": "Diffusa utsläpp – så mäts och följs de upp",
     category: 'Metodval',
     summary: 'Diffusa utsläpp kan förekomma över ytor och vid komponenter. Kartläggning, läcksökning och kvantifiering besvarar olika frågor och behöver avgränsas i mätplanen.',
     title: "Diffusa utsläpp – avgränsning, mätning och uppföljning",

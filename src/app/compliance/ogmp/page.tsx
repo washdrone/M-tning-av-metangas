@@ -2,7 +2,7 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/compliance/ogmp",
-  "title": "OGMP 2.0 – avgränsa underlaget för metanrapportering",
+  "title": "OGMP 2.0 – mätunderlag för metanrapportering",
   "description": "Planera mätunderlag för OGMP 2.0 med tydlig omfattning, dokumenterade metoder och ansvar för rapportering. Diskutera datakraven med EcoDrone.",
   "intro": "Ska mätningen stödja er rapportering enligt OGMP 2.0? Ange vilka källor, rapporteringsnivåer och jämförelser underlaget ska omfatta. En sensortyp eller en enstaka mätning är inte i sig bevis på att rapporteringsramverket är uppfyllt.",
   "sections": [

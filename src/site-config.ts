@@ -41,6 +41,14 @@ export const ORG_ID = `${SITE_URL}/#organization` as const
 export const WEBSITE_ID = `${SITE_URL}/#website` as const
 
 /**
+ * Bolagsuppgifter enligt aktiebolagslagen 28 kap. 5 §: namn, säte och org.nr.
+ * Null tills Johan har bekräftat bolaget. Fylls det i här syns det i sidfot,
+ * kontaktsida, integritetspolicy och strukturerad data samtidigt.
+ */
+export interface CompanyInfo { legalName: string; orgNr: string; seat: string }
+export const COMPANY = null as CompanyInfo | null
+
+/**
  * Standardreferens till organisationen för provider/publisher/author-fält.
  * Det synliga varumärket används tills juridiskt bolagsnamn har verifierats.
  */
