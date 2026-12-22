@@ -112,7 +112,7 @@ const page: BuyerContent = {
     {
       "heading": "Vad gör EcoDrone?",
       "paragraphs": [
-        "EcoDrone söker metanläckor och kvantifierar utsläpp med laser, gaskamera, handinstrument och plymmätning. Vi arbetar i hela Sverige. Krävs en ackrediterad mätning i skorsten tar vi in ett ackrediterat laboratorium som partner."
+        "EcoDrone söker metanläckor och kvantifierar utsläpp med laser, gaskamera, handinstrument och plymmätning. Vi arbetar i hela Sverige. Vi gör inte ackrediterade skorstensmätningar, och säger till när en annan aktör passar er bättre."
       ],
       "links": [
         {

@@ -50,8 +50,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-3 lg:col-span-1">
             <LogoFull className="h-9 sm:h-10 w-auto" />
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-slate-600">
-              Drönarbaserad utsläppsmätning av metan och miljöfarliga ämnen för industriell
-              ESG- och compliance-rapportering.
+              Vi söker metanläckor och mäter utsläpp på deponier, biogasanläggningar, reningsverk och industri. Från drönare och från marken, i hela Sverige.
             </p>
           </div>
 

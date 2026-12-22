@@ -11,10 +11,6 @@ const page: BuyerContent = {
       "Emissionsmätning av diffusa utsläpp till luft"
     ],
     [
-      "Skorsten",
-      "Tillsammans med ackrediterat laboratorium"
-    ],
-    [
       "Mäter",
       "Metan, lustgas, VOC, H₂S, NH₃, CO₂, CO, SO₂, NOₓ, partiklar, SF₆"
     ],
@@ -59,7 +55,7 @@ const page: BuyerContent = {
           ],
           [
             "Görs av",
-            "Ackrediterat laboratorium, som vi tar in som partner",
+            "Ackrediterat laboratorium",
             "EcoDrone"
           ],
           [
@@ -161,7 +157,7 @@ const page: BuyerContent = {
       "id": "ackrediterad",
       "heading": "Måste mätningen göras av ett ackrediterat laboratorium?",
       "paragraphs": [
-        "Ibland. Står det i villkoret att mätningen ska vara ackrediterad, vilket är vanligt för skorstenar, tar vi in ett ackrediterat laboratorium som partner. Laboratoriet gör mätningen i kanalen och svarar för den.",
+        "Ibland. Står det i villkoret att mätningen ska vara ackrediterad, vilket är vanligt för skorstenar, anlitar ni ett laboratorium ur Swedacs register.",
         "Står det inget om ackreditering, eller gäller frågan diffusa utsläpp och läckor, gör EcoDrone mätningen. Är ni osäkra avgör er tillsynsmyndighet."
       ],
       "links": [

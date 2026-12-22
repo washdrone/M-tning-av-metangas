@@ -21,7 +21,7 @@ const page: BuyerContent = {
       "id": "emissionsmatning",
       "heading": "Gör ni emissionsmätning i Göteborg?",
       "paragraphs": [
-        "Ja. Diffusa utsläpp från ytor, tankar, bassänger och läckor mäter vi själva. Ska mätningen göras i en skorsten av ett ackrediterat laboratorium tar vi in ett som partner."
+        "Ja, av diffusa utsläpp från ytor, tankar, bassänger och läckor. Kräver villkoret en ackrediterad mätning i skorsten anlitar ni ett laboratorium ur Swedacs register."
       ],
       "links": [
         {
