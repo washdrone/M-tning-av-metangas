@@ -26,7 +26,7 @@ export default function IntegritetspolicyPage() {
       <article className="section-padding">
         <div className="container-narrow max-w-3xl [&_h2]:mt-10 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-slate-900 [&_p]:mt-3 [&_p]:text-slate-700 [&_p]:leading-relaxed [&_ul]:mt-3 [&_ul]:space-y-1.5 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:text-slate-700 [&_a]:text-teal-800 [&_a:hover]:text-teal-800">
           <h1 className="text-3xl font-bold sm:text-4xl">Integritetspolicy</h1>
-          <p className="!text-slate-600 text-sm">Senast uppdaterad: 2026-09-10</p>
+          <p className="!text-slate-600 text-sm">Senast uppdaterad: 2026-12-22</p>
 
           <h2>1. Personuppgiftsansvarig</h2>
           <p>
