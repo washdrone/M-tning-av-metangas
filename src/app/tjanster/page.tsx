@@ -405,7 +405,7 @@ export default function TjansterHub() {
 
       <CtaBand
         heading="Redo att kartlägga era emissioner?"
-        description="Kontakta oss för en kostnadsfri behovsanalys. Vi identifierar rätt mättjänst och planerar uppdraget utifrån er anläggning."
+        description="Skriv var anläggningen ligger och vad ni vill veta. Vi föreslår metod och återkommer med ett upplägg."
         ctaText="Kontakta oss"
         ctaHref="/kontakt"
       />

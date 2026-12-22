@@ -36,6 +36,7 @@ const aboutLinks = [
   { name: 'Metodik & kvalitet', href: '/tjanster/metodik' },
   { name: 'Vanliga frågor', href: '/faq' },
   { name: 'Fakta om metangas', href: '/fakta/metangas' },
+  { name: 'Välja mätföretag', href: '/fakta/valja-matforetag' },
   { name: 'Ordlista', href: '/ordlista' },
 ]
 

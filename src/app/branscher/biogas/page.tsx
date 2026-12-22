@@ -2,36 +2,91 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/branscher/biogas",
-  "title": "Läcksökning av metan vid biogasanläggningar",
-  "description": "Undersök metanläckor vid biogasanläggningar och få underlag för kontroll, åtgärder och uppföljning. Kontakta EcoDrone om ett anpassat mätupplägg.",
-  "intro": "Misstänker ni metanläckor vid rötkammare, gaslager eller uppgradering? EcoDrone söker läckor med drönare, handinstrument och OGI-kamera och redovisar var förhöjda halter har upptäckts. Resultatet ger er underlag för vidare kontroll, åtgärder och uppföljande mätning.",
+  "title": "Metanmätning och läcksökning på biogasanläggningar",
+  "description": "Årlig läcksökning av metan på biogasanläggningar med gaskamera, laser och handinstrument. Ni får en läcklista för drift, egenkontroll och EgMet.",
+  "intro": "EcoDrone söker igenom hela biogasanläggningen efter metanläckor: rötkammare, gaslager, rörbryggor och uppgradering. Gaskameran visar läckan på bild, lasern når tak och höga delar och handinstrumentet pekar ut punkten. Ni får en läcklista att åtgärda efter.",
   "updated": "22 december 2026",
   "sections": [
     {
-      "heading": "Ge driftteamet ett tydligt nästa steg",
+      "heading": "Var läcker en biogasanläggning?",
       "paragraphs": [
-        "Utgå från anläggningsdelarna där en läcka misstänks och vad personalen behöver för att kontrollera den. Drönaren ger överblick. Handinstrument eller handhållen OGI-kamera används nära utrustningen för att bekräfta var läckan sitter."
+        "På toppen av rötkammaren, i fläns- och ventilförband, i uppgraderingen och i rötrestlagret. EgMets systembeskrivning pekar ut de punkterna. Höga delar är svåra att nå från marken, och där gör drönaren mest nytta."
+      ],
+      "table": {
+        "caption": "Vad vi kontrollerar och hur",
+        "head": [
+          "Del",
+          "Vanliga läckställen",
+          "Metod"
+        ],
+        "rows": [
+          [
+            "Rötkammare",
+            "Säkerhetsventil, bräddavlopp, manluckor, omrörarens tätning",
+            "Gaskamera och laser från drönare"
+          ],
+          [
+            "Gaslager",
+            "Duk, infästningar och ventiler",
+            "Gaskamera från drönare och mark"
+          ],
+          [
+            "Ledningar och fläktar",
+            "Flänsförband och ventiler",
+            "Handinstrument och gaskamera"
+          ],
+          [
+            "Uppgradering",
+            "Restgas, kompressorer, flänsar på rörliga rör",
+            "Handinstrument och gaskamera"
+          ],
+          [
+            "Rötrestlager",
+            "Öppna ytor, tankar och avluftning",
+            "Laser från drönare"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hur går läcksökningen till?",
+      "paragraphs": [
+        "Mätningen planeras utifrån er drift. Vi följer era säkerhetszoner och går igenom dem med er innan vi börjar."
       ],
       "items": [
-        "Rötkammare och anslutande utrustning.",
-        "Gaslager och ledningsstråk.",
-        "Uppgradering och andra överenskomna processdelar.",
-        "Områden där driftteamet observerat avvikelser."
+        "1. Vi går igenom gassystemet på ritning och bestämmer ordningen.",
+        "2. Drönaren söker av tak, lager och ytor.",
+        "3. Vi bekräftar varje misstänkt läcka från marken.",
+        "4. Ni får läcklistan med bild, plats och uppmätt halt.",
+        "5. När ni har tätat mäter vi samma punkter igen om ni vill."
       ]
     },
     {
-      "heading": "Från observation till uppföljning",
+      "id": "egmet",
+      "heading": "Vad kräver EgMet av er anläggning?",
       "paragraphs": [
-        "Mätplanen ska skilja mellan att hitta förhöjda halter, bekräfta en komponentläcka och beräkna läckans storlek. OGI (Optical Gas Imaging) och TDLAS kan ha olika roller beroende på utrustning och mätförhållanden.",
-        "En observationslista och karta ger er ett underlag att arbeta vidare med. Ansvar för komponentkontroll, reparation och eventuell uppföljningsmätning behöver vara tydligt i beställningen. En inspektion innebär inte att reparation ingår."
+        "EgMet (Egenkontroll metanemissioner) är Avfall Sveriges och Svenskt Vattens frivilliga system för biogas- och uppgraderingsanläggningar. Tre saker återkommer: täta egna kontroller, en noggrann läcksökning varje år och en mätning av utsläppen vart tredje år.",
+        "EcoDrone hjälper er med den årliga läcksökningen. Enligt mäthandboken från 2025 kan det vara en fördel att ta in någon utifrån, så att man inte blir hemmablind. Utsläppsmätningen vart tredje år beställer ni av en oberoende mätkonsult på Avfall Sveriges lista."
+      ],
+      "items": [
+        "Varje månad: kontroll av utvalda punkter, i första hand av egen personal.",
+        "Varje år: noggrann läcksökning av hela anläggningen.",
+        "Minst vart tredje år: utsläppen mäts och beräknas av en extern, oberoende mätkonsult.",
+        "Inom tre månader efter mätningen: dokumentationen skickas till EgMets kansli."
+      ],
+      "links": [
+        {
+          "href": "https://www.avfallsverige.se/fakta-statistik/avfallsbehandling/biologisk-atervinning/egenkontroll-metanemissioner/",
+          "label": "Avfall Sveriges lista över mätkonsulter"
+        }
       ]
     },
     {
       "id": "miljotillstand",
       "heading": "Kräver ert miljötillstånd läcksökning av metan?",
       "paragraphs": [
-        "Ett vanligt villkor är att anläggningen ska söka metanläckor systematiskt och åtgärda dem som hittas. Hur ofta och på vilket sätt bestäms ofta i kontrollprogrammet. Läs därför både villkoret och programmet innan ni beställer.",
-        "EcoDrone söker igenom de delar ni anger och lämnar en lista ni kan använda i egenkontrollen. Er egen personal kan göra de tätare kontrollerna däremellan."
+        "Ett vanligt villkor är att anläggningen ska söka metanläckor systematiskt och åtgärda dem som hittas. Hur ofta och hur står ofta i kontrollprogrammet.",
+        "EcoDrone söker igenom anläggningen och lämnar en lista som går rakt in i egenkontrollen. Er personal gör de tätare kontrollerna däremellan."
       ],
       "items": [
         "Vad: skissa gassystemet och märk ut punkter som kan läcka.",
@@ -41,42 +96,27 @@ const page: BuyerContent = {
       ]
     },
     {
-      "id": "egmet",
-      "heading": "Vad kräver EgMet av er anläggning?",
+      "heading": "Vad är läckan värd?",
       "paragraphs": [
-        "EgMet (Egenkontroll metanemissioner) är Avfall Sveriges och Svenskt Vattens frivilliga system för biogas- och uppgraderingsanläggningar. Anläggningar som är med söker läckor regelbundet och låter en oberoende mätkonsult mäta utsläppen.",
-        "Drönare och OGI-kamera kan hjälpa er vid den årliga genomgången av hela anläggningen. Ska resultatet användas inom EgMet: skriv det i förfrågan, så stämmer vi av metod och krav innan ni beställer."
+        "Det går att räkna ut när läckan är mätt i kg per timme. Multiplicera med drifttiden och ert gaspris. En uppmätt halt räcker inte, för den säger inget om mängden. Säg till i förfrågan om ni vill ha mängden med."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/plymmating",
+          "label": "Så mäts kg per timme"
+        }
+      ]
+    },
+    {
+      "heading": "Vad behöver vi veta för att lämna offert?",
+      "paragraphs": [
+        "Några rader räcker."
       ],
       "items": [
-        "Varje månad: kontroll av utvalda punkter, i första hand av egen personal.",
-        "Varje år: noggrann läcksökning av hela anläggningen.",
-        "Minst vart tredje år: utsläppen mäts och beräknas av en extern, oberoende mätkonsult.",
-        "Inom tre månader efter mätningen: dokumentationen skickas till EgMets kansli."
-      ]
-    },
-    {
-      "heading": "Hur bedöms den ekonomiska betydelsen?",
-      "paragraphs": [
-        "En uppmätt halt är inte ett mått på förlorad produktion. En ekonomisk bedömning behöver en underbyggd läckmängd, relevant tidsperiod, gasens sammansättning och anläggningens egna pris- och driftuppgifter.",
-        "All gas som läcker kan inte automatiskt återvinnas och säljas. Åtgärdens kostnad och genomförbarhet behöver ingå. Därför finns ingen generell besparing eller återbetalningstid som gäller för alla anläggningar."
-      ]
-    },
-    {
-      "heading": "Förbered plats och säkerhet",
-      "paragraphs": [
-        "Beskriv tillgänglighet, säkerhetszoner, aktuellt driftläge och pågående arbeten. Behov av avspärrning, samordning eller driftanpassning måste bedömas för platsen; mätning utan driftstopp kan inte lovas generellt."
-      ],
-      "items": [
-        "Plats och vilka anläggningsdelar ni vill undersöka.",
-        "Kända läckor, tidigare resultat och genomförda åtgärder.",
-        "Önskad tidsram och tillgänglig kontaktperson på plats.",
-        "Om ni behöver lokalisering, kvantifiering eller jämförelse över tid."
-      ]
-    },
-    {
-      "heading": "Planera återbesök så att resultaten går att jämföra",
-      "paragraphs": [
-        "Vid uppföljning behöver drift, väder, täckning och metod dokumenteras. Ett lägre mätvärde vid ett senare besök behöver tolkas tillsammans med dessa förhållanden innan slutsatsen kan dras att läckan har minskat. Bestäm redan från början vilka punkter som ska kontrolleras igen."
+        "Var anläggningen ligger och vilka delar som ska med.",
+        "Kända läckor och tidigare resultat.",
+        "Om villkor, kontrollprogram eller EgMet styr kontrollen.",
+        "Önskad tid och kontaktperson på plats."
       ]
     }
   ],
@@ -89,27 +129,27 @@ const page: BuyerContent = {
     {
       "href": "/blogg/metanlackage-biogas-kontrollpunkter",
       "title": "Kontrollpunkter för metanläckage",
-      "description": "Se vilka delar av anläggningen som kan behöva kontrolleras och hur observationer kan följas upp efter en åtgärd."
+      "description": "Lista för er egen rondering."
     },
     {
-      "href": "/tjanster/metanmatning",
-      "title": "Metanmätning med drönare",
-      "description": "Kartlägg metan och planera vidare kontroll."
+      "href": "/tjanster/ogi-kamera",
+      "title": "Gaskamera (OGI)",
+      "description": "Så ser en läcka ut på bild."
+    },
+    {
+      "href": "/fakta/valja-matforetag",
+      "title": "Så väljer ni mätföretag",
+      "description": "Laboratorium, mätkonsult eller drönare: vem gör vad?"
     },
     {
       "href": "/tjanster/ldar-inspektion",
       "title": "LDAR och läcksökning",
-      "description": "Avgränsa inspektion, reparation och uppföljning."
-    },
-    {
-      "href": "/tjanster/metodik",
-      "title": "Metod och mätosäkerhet",
-      "description": "Förstå skillnaden mellan detektion, koncentration och beräknat utsläppsflöde."
+      "description": "För industri och gasanläggningar."
     },
     {
       "href": "/tjanster/leveranser",
       "title": "Rapport, karta och resultatlista",
-      "description": "Välj ett underlag som fungerar för drift, uppföljning och rapportering."
+      "description": "Se vad ni får efter mätningen."
     }
   ],
   "sources": [
@@ -118,26 +158,52 @@ const page: BuyerContent = {
       "title": "Avfall Sverige och Svenskt Vatten: Egenkontroll metanemissioner, systembeskrivning 2025 (PDF)"
     },
     {
+      "href": "https://www.avfallsverige.se/media/kwmfdftb/egmet-ma-thandbok-2025_final.pdf",
+      "title": "EgMet rapport 2:2025: Mäthandbok, avsnittet om läcksökning (PDF)"
+    },
+    {
       "href": "https://www.naturvardsverket.se/4ac460/contentassets/e54a650ab51a46dbbe614cfdcb077d6a/2020-11-25-mpd-halland.pdf",
       "title": "Exempel på tillståndsvillkor om läcksökning, Miljöprövningsdelegationen i Halland 2020 (PDF)"
     }
   ],
   "service": true,
   "interest": "biogas",
-  "cta": "Begär upplägg för läcksökning",
+  "cta": "Begär offert på läcksökning",
   "faq": [
     {
       "question": "Kan vi mäta metanutsläppen själva?",
       "answer": "Ja, den löpande läcksökningen görs i första hand av er egen personal. Är ni med i EgMet ska en extern, oberoende mätkonsult mäta och beräkna utsläppen minst vart tredje år."
     },
     {
-      "question": "Undersöks alla komponenter?",
-      "answer": "Omfattningen behöver avtalas. Åtkomst och säkerhet kan begränsa vad som går att undersöka, både från luften och från marken."
+      "question": "Hur ofta ska en biogasanläggning läcksökas?",
+      "answer": "Noggrant en gång per år, och med tätare egna kontroller däremellan, enligt EgMet. Ert tillstånd kan kräva mer."
     },
     {
-      "question": "Vem reparerar en upptäckt läcka?",
-      "answer": "Ansvar och genomförande av reparation behöver avtalas separat från mätningen. Driftteamet kan använda observationslistan för fortsatt hantering."
+      "question": "Lagar ni läckan också?",
+      "answer": "Nej. Vi hittar och dokumenterar den. Er driftpersonal eller er leverantör tätar, och vi kan mäta igen efteråt."
     }
+  ],
+  "facts": [
+    [
+      "Gör",
+      "Årlig läcksökning och uppföljning efter åtgärd"
+    ],
+    [
+      "Delar",
+      "Rötkammare, gaslager, ledningar, fackla, uppgradering"
+    ],
+    [
+      "Metoder",
+      "Gaskamera (OGI), laser (TDLAS), handinstrument"
+    ],
+    [
+      "Ni får",
+      "Läcklista med bild, plats och halt, samt rapport"
+    ],
+    [
+      "Område",
+      "Hela Sverige"
+    ]
   ]
 }
 

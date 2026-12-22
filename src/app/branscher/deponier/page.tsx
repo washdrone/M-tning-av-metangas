@@ -2,28 +2,65 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/branscher/deponier",
-  "title": "Metanmätning på deponier med drönare",
-  "description": "Kartlägg förhöjda metanhalter på deponier. Få kartor och rapport för kontroll och uppföljning. Beskriv er anläggning för ett anpassat mätupplägg.",
-  "intro": "Få en bild av var metanhalterna är förhöjda över deponin. EcoDrone mäter med drönare, till fots och i gasbrunnar, och redovisar resultatet i kartor och rapport. Upplägget anpassas efter om ni vill undersöka misstänkta läckor, följa upp åtgärder eller ta fram underlag för fortsatt utsläppsbedömning.",
+  "title": "Metanmätning på deponier med drönare och till fots",
+  "description": "Läcksökning och kvantifiering av metan på deponier. Vi mäter med drönare, till fots och i gasbrunnar och lämnar karta, läcklista och rapport.",
+  "intro": "Var läcker metan ut från deponin, och hur mycket är det? EcoDrone söker av hela ytan med laser från drönare, går över misstänkta punkter till fots och mäter i gasbrunnarna. Ni får en karta, en läcklista och en rapport för både drift och tillsyn.",
   "updated": "22 december 2026",
   "sections": [
     {
-      "heading": "Välj områden för närmare kontroll",
+      "heading": "Var läcker en deponi?",
       "paragraphs": [
-        "Kartläggningen kan ge miljö- och driftansvariga underlag för att prioritera kontroll av täckning, brunnar och gasinsamling. Koppla observationerna till anläggningens karta och aktuella driftläge. Förhöjd koncentration visar inte ensam vilken konstruktion som orsakar utsläppet."
+        "Gasen tar den lättaste vägen ut: genom sprickor och där materialet är mer genomsläppligt. Läckorna kan vara små till ytan. Mäter man bara i utvalda punkter kan resultatet bli fel åt båda håll, beroende på om punkten råkar hamna på en läcka. Därför söker vi av hela ytan först."
       ],
       "items": [
-        "Undersök områden med misstänkt gasläckage.",
-        "Dokumentera ett mättillfälle före en planerad åtgärd.",
-        "Följ upp förändringar i täckning eller gasinsamling.",
-        "Identifiera var kompletterande kontroll behövs."
+        "Sprickor och tunna partier i täckningen.",
+        "Gasbrunnar, genomföringar och kopplingar.",
+        "Ledningar mellan brunnar och fläktstation.",
+        "Slänter och kanter mellan aktiv och sluttäckt del."
       ]
+    },
+    {
+      "heading": "Hur går mätningen till?",
+      "paragraphs": [
+        "Vi börjar brett och slutar exakt. Drönaren visar områdena, handinstrumentet visar punkten och brunnsmätningen visar hur gassystemet mår."
+      ],
+      "table": {
+        "caption": "Tre steg på en deponi",
+        "head": [
+          "Steg",
+          "Vad vi gör",
+          "Svaret ni får"
+        ],
+        "rows": [
+          [
+            "1. Från luften",
+            "Laser från drönare över hela ytan",
+            "Karta med förhöjda halter"
+          ],
+          [
+            "2. På marken",
+            "Går över områdena med handinstrument",
+            "Exakt läckpunkt och trolig orsak"
+          ],
+          [
+            "3. I gassystemet",
+            "Mäter metan, koldioxid och syre i brunnar",
+            "Om gasen är bra eller utspädd av luft"
+          ]
+        ]
+      }
     },
     {
       "heading": "Vilken metod passar för att mäta utsläpp från en deponi?",
       "paragraphs": [
-        "Det beror på om ni vill hitta läckor eller veta hur mycket som släpps ut. Avfall Sverige räknar drönarbaserad plymmätning till de två mest tillämpbara metoderna i Sverige för att räkna fram utsläppet från en deponi. Den andra är spårgasmätning.",
-        "EcoDrone kartlägger var halterna är förhöjda och beräknar utsläppet i kg/h när mätförhållandena tillåter det."
+        "Ska ni hitta läckor räcker laser och handinstrument. Ska ni veta hur mycket deponin släpper ut behövs en metod som fångar hela utsläppet. Avfall Sverige räknar drönarbaserad plymmätning till de två mest tillämpbara i Sverige. Den andra är spårgasmätning.",
+        "EcoDrone gör plymmätning och redovisar utsläppet i kg per timme när vind och terräng tillåter det."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/plymmating",
+          "label": "Så fungerar plymmätning"
+        }
       ]
     },
     {
@@ -60,29 +97,33 @@ const page: BuyerContent = {
       ]
     },
     {
-      "heading": "Vad ska kartan och rapporten visa?",
+      "heading": "Vad får ni?",
       "paragraphs": [
-        "Begär en karta med mätområde, mätstråk, parameter och enhet. Observationer bör kunna kopplas till en kontrollista med läge och föreslaget nästa undersökningssteg. Rapporten behöver också visa datum, vindförhållanden och vilka delar som inte kunde mätas.",
-        "Om syftet är att uppskatta ett totalutsläpp krävs ett separat kvantifieringsupplägg. En karta över koncentration kan inte ensam användas som karta över ytflöde eller som årsutsläpp."
-      ]
-    },
-    {
-      "heading": "Förbered underlaget inför offert",
-      "paragraphs": [
-        "Beskriv deponins yta, terräng och vilka delar som är aktiva eller sluttäckta. Bifoga eller erbjud en anläggningskarta i den fortsatta kontakten. Uppgifter om brunnar, gasuttag, kända problemområden och planerade arbeten hjälper till att avgränsa uppdraget."
+        "Ett underlag som går att arbeta efter. Driften får kartan och listan. Miljöansvarig får rapporten."
       ],
       "items": [
-        "Anläggningens plats och ungefärliga yta.",
-        "Vad ni vill undersöka och vilket beslut resultatet ska stödja.",
-        "Aktuellt driftläge, gasinsamling och kända avvikelser.",
-        "Tillståndsvillkor eller kontrollprogram som leveransen ska förhålla sig till."
+        "Karta med mätt yta och förhöjda halter.",
+        "Läcklista med plats, halt och trolig orsak.",
+        "Rapport med metod, väder, osäkerhet och kalibreringsintyg.",
+        "Utsläpp i kg per timme när kvantifiering ingår."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/leveranser",
+          "label": "Se innehållet i rapporten"
+        }
       ]
     },
     {
-      "heading": "Mätunderlag för tillsyn och uppföljning",
+      "heading": "Vad behöver vi veta för att lämna offert?",
       "paragraphs": [
-        "Utgå från anläggningens tillstånd och kontrollprogram när rapportens innehåll bestäms. Mätunderlag är en del av dokumentationen; det innebär inte automatiskt att en komplett miljörapport eller myndighetsgodkännande ingår.",
-        "Vid återbesök behöver skillnader i väder, drift och mätområde redovisas. Det gör det lättare att bedöma om en skillnad kan knytas till en åtgärd eller om fler mättillfällen behövs."
+        "Det här räcker för ett första förslag. Saknar ni något tar vi det i samtalet."
+      ],
+      "items": [
+        "Var deponin ligger och hur stor den är.",
+        "Vilka delar som är aktiva och vilka som är sluttäckta.",
+        "Om det finns gasbrunnar, fackla eller motor.",
+        "Vad resultatet ska användas till."
       ]
     }
   ],
@@ -94,28 +135,28 @@ const page: BuyerContent = {
     },
     {
       "href": "/tjanster/metanmatning",
-      "title": "Metanmätning med drönare",
-      "description": "Kartlägg metan och planera vidare kontroll."
+      "title": "Så mäter man metangas",
+      "description": "Fem metoder och vad de visar."
+    },
+    {
+      "href": "/blogg/vad-kostar-metanmatning-dronare",
+      "title": "Vad kostar metanmätning?",
+      "description": "Se vad som styr priset och hur ni jämför offerter."
+    },
+    {
+      "href": "/fakta/valja-matforetag",
+      "title": "Så väljer ni mätföretag",
+      "description": "Laboratorium, mätkonsult eller drönare: vem gör vad?"
     },
     {
       "href": "/tjanster/metodik",
       "title": "Metod och mätosäkerhet",
-      "description": "Förstå skillnaden mellan detektion, koncentration och beräknat utsläppsflöde."
-    },
-    {
-      "href": "/tjanster/leveranser",
-      "title": "Rapport, karta och resultatlista",
-      "description": "Välj ett underlag som fungerar för drift, uppföljning och rapportering."
-    },
-    {
-      "href": "/case",
-      "title": "Illustrativa exempeluppdrag",
-      "description": "Se hur en deponifråga kan avgränsas."
+      "description": "Så går vi från mätvärde till resultat."
     }
   ],
   "service": true,
   "interest": "deponi",
-  "cta": "Begär mätupplägg för er deponi",
+  "cta": "Begär offert för er deponi",
   "sources": [
     {
       "href": "https://www.avfallsverige.se/rapporter-utveckling/rapporter/202412matning-av-ytemissioner-fran-avfallsanlaggningar/",
@@ -148,13 +189,35 @@ const page: BuyerContent = {
       "answer": "Börja med en översikt från drönare som visar var halterna är förhöjda. Gå sedan över de områdena till fots med handinstrument för att hitta orsaken, till exempel i täckningen eller vid en gasbrunn. EcoDrone gör båda delarna."
     },
     {
-      "question": "Kan hela deponin undersökas?",
-      "answer": "Mätområdet bestäms utifrån yta, terräng, åtkomst och flygförutsättningar. Begränsningar ska framgå av mätplanen."
+      "question": "Kan ni mäta på en nedlagd deponi?",
+      "answer": "Ja. Vi mäter vid markytan, i brunnar som finns kvar och i gasrör som redan sitter i marken."
     },
     {
       "question": "Kan resultaten användas i miljörapporten?",
-      "answer": "Det beror på vilka uppgifter ni ska redovisa och hur mätningen är genomförd. Ange tillståndsvillkor och önskat rapporteringsändamål före beställning."
+      "answer": "Ja, som underlag för det ni redovisar om diffusa utsläpp. Skicka med tillståndsvillkoret så lägger vi upp mätningen efter det."
     }
+  ],
+  "facts": [
+    [
+      "Gör",
+      "Läcksökning, kvantifiering och mätning i gassystemet"
+    ],
+    [
+      "Deponier",
+      "Aktiva, sluttäckta och gamla kommunala"
+    ],
+    [
+      "Metoder",
+      "Laser från drönare, handinstrument, mätning i brunn och rör, plymmätning"
+    ],
+    [
+      "Ni får",
+      "Karta, läcklista och rapport med kalibreringsintyg"
+    ],
+    [
+      "Område",
+      "Hela Sverige"
+    ]
   ]
 }
 

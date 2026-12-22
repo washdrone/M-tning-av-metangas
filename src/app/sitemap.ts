@@ -48,6 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
 
     // Områden och fakta
+    { url: `${baseUrl}/fakta/valja-matforetag`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/fakta/metangas`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/fakta/deponigas`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/fakta/biogasanlaggningar-sverige`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },

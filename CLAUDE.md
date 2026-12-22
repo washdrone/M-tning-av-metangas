@@ -45,3 +45,11 @@ Följ alltid `src/content-config.ts` vid skapande av nytt innehåll. Nyckelregle
 - EcoDrone tar uppdrag i hela Sverige. Länssidor (`/omraden/<län>`) byggs på egna, källbelagda uppgifter om länets anläggningar. Skriv aldrig att en anläggning är kund. Ingen sida per ort: Google Ads visar ingen mätbar sökvolym på tjänst + ort (mätt 22 december 2026).
 - En sida per sökord: startsidan äger "metanmätning" och "metanmätning drönare", `/tjanster/metanmatning` äger "mäta metangas", `/tjanster/utslappsmating-dronare` äger "utsläppsmätning luft", "emissionsmätning" och "periodisk utsläppsmätning".
 - Google-frågor som besvaras på sajten ska finnas i Googles Relaterade frågor, i sökordsdata eller i Search Console. Hitta inte på egna.
+
+## Språk (efter konkurrentgranskning 22 december 2026)
+
+- Skriv vad EcoDrone gör: "vi mäter", "vi söker", "ni får". AI-svar återger våra egna förbehåll ("kan ingå enligt avtal", "valbart tillägg") som svagheter. Ett förbehåll per sida räcker, där det hör hemma.
+- Använd branschens ord: läcksökning, kvantifiering, metanemissioner, emissionsmätning, diffusa utsläpp, gaskamera (OGI).
+- Tjänstesidor byggs med `BuyerPage` och `facts` (Snabbfakta) direkt under bilden.
+- EgMet: EcoDrone gör den årliga läcksökningen. Mätningen vart tredje år hänvisas till Avfall Sveriges lista tills EcoDrone står där.
+- `/fakta/valja-matforetag` äger "vem mäter metan". Nämn inga konkurrenter vid namn.

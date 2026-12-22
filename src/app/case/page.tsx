@@ -7,9 +7,9 @@ import Link from 'next/link'
 import { OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Exempel på mätuppdrag med drönare',
+  title: 'Exempel på mätuppdrag: deponi, biogas, reningsverk',
   description:
-    'Mätuppdrag för deponier och biogasanläggningar. Läs om frågeställningar, mätupplägg och leveranser inför beställning.',
+    'Så går tre vanliga mätuppdrag till: metan på deponi, årlig läcksökning på biogasanläggning och lustgas på reningsverk. Fråga, metod och resultat.',
   alternates: { canonical: '/case' },
   openGraph: {
     images: [OG_IMAGE],
@@ -21,43 +21,39 @@ export const metadata: Metadata = {
 
 const cases = [
   {
-    title: 'Metankartering av kommunal deponi',
+    title: 'Metanmätning på en kommunal deponi',
     type: 'Deponi',
-    summary:
-      'Kartläggning av diffusa metanutsläpp över en aktiv deponi. Mätningen kan identifiera områden med förhöjda halter, kopplade till brister i täckskiktet. Resultatet används som underlag för åtgärdsplan och uppföljande mätning.',
-    deliverables: ['Koncentrationskarta', 'Hotspot-lista', 'Emissionsrapport', 'GeoJSON'],
+    question: 'Var läcker det genom täckningen, och fungerar gassystemet?',
+    how: 'Drönaren söker av hela ytan med laser. Vi går över områden med förhöjd halt till fots med handinstrument och mäter metan, koldioxid och syre i gasbrunnarna.',
+    result: 'Driften vet var täckningen ska lagas och vilka brunnar som drar in luft. Samma punkter mäts igen efter lagning.',
+    deliverables: ['Karta', 'Läcklista', 'Brunnsvärden', 'Rapport'],
     href: '/branscher/deponier',
   },
   {
-    title: 'Läcksökning vid biogasanläggning',
+    title: 'Årlig läcksökning på en biogasanläggning',
     type: 'Biogas',
-    summary:
-      'Avgränsad läcksökning runt rötkammare, gaslager och uppgraderingsanläggning. Mätningen kan identifiera metanläckor vid flänsförband och tätningar, med potential att minska produktionsförluster.',
-    deliverables: ['Läckagekarta', 'Kvantifiering om avtalad', 'Åtgärdslista', 'Rapport'],
+    question: 'Är rötkammare, gaslager och uppgradering täta?',
+    how: 'Gaskamera och laser från drönare på tak och höga delar. Gaskamera och handinstrument från marken på flänsar, ventiler och kompressorer.',
+    result: 'En numrerad läcklista med bild på varje läcka, klar att föra in i egenkontrollen.',
+    deliverables: ['Läcklista med bild', 'Karta', 'Rapport'],
     href: '/branscher/biogas',
+  },
+  {
+    title: 'Metan och lustgas på ett reningsverk',
+    type: 'Reningsverk',
+    question: 'Vilken bassäng och vilket slamlager släpper ut mest?',
+    how: 'Drönaren mäter lustgas över luftningsbassängerna och metan över slamlager och rötkammare. Vinden loggas samtidigt.',
+    result: 'En jämförelse mellan verkets delar, som visar var en åtgärd gör mest nytta.',
+    deliverables: ['Karta per processdel', 'Jämförelse', 'Rapport'],
+    href: '/branscher/reningsverk',
   },
 ]
 
 const caseListSchema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Exempel på mätuppdrag med drönare',
-  itemListElement: [
-    {
-      '@type': 'ListItem',
-      position: 1,
-      name: 'Metankartering av kommunal deponi',
-      description:
-        'Kartläggning av diffusa metanutsläpp över aktiv deponi med hotspot-identifiering och SMP-underlag.',
-    },
-    {
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Läcksökning vid biogasanläggning',
-      description:
-        'Avgränsad läcksökning runt rötkammare, gaslager och uppgradering med underlag för fortsatt kontroll.',
-    },
-  ],
+  name: 'Exempel på mätuppdrag',
+  itemListElement: cases.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.title, description: c.question })),
 }
 
 export default function CasePage() {
@@ -73,8 +69,7 @@ export default function CasePage() {
         <div className="container-narrow">
           <h1 className="text-3xl font-bold sm:text-4xl">Exempel på mätuppdrag</h1>
           <p className="mt-5 max-w-2xl text-lg text-slate-700">
-            Mätupplägg för deponier och biogasanläggningar.
-            Läs om vilka frågor en mätning kan besvara och vilket underlag ni kan beställa.
+            Så lägger vi upp tre vanliga uppdrag. Det är typexempel som visar metod och resultat, inte genomförda kunduppdrag.
           </p>
         </div>
       </section>
@@ -88,7 +83,9 @@ export default function CasePage() {
                 {c.type}
               </span>
               <h2 className="mt-3 text-xl font-bold text-slate-900">{c.title}</h2>
-              <p className="mt-3 text-slate-700 leading-relaxed">{c.summary}</p>
+              <p className="mt-3 text-slate-700 leading-relaxed"><strong>Fråga:</strong> {c.question}</p>
+              <p className="mt-3 text-slate-700 leading-relaxed"><strong>Så mäter vi:</strong> {c.how}</p>
+              <p className="mt-3 text-slate-700 leading-relaxed"><strong>Resultat:</strong> {c.result}</p>
               <div className="mt-5">
                 <p className="text-sm font-medium text-slate-600">Leveranser:</p>
                 <div className="mt-2 flex flex-wrap gap-2">
@@ -110,7 +107,7 @@ export default function CasePage() {
       <section className="section-padding">
         <div className="container-narrow text-center">
           <p className="text-slate-600">
-            Omfattning, metod och leveranser fastställs utifrån er anläggning och ert behov.{' '}
+            Har ni en annan fråga? Skriv vad ni vill veta.{' '}
             <Link href="/kontakt" className="text-teal-800 underline hover:text-teal-800">Kontakta oss</Link> om
             ni vill veta mer om en specifik uppdragstyp.
           </p>

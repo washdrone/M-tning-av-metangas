@@ -3,8 +3,30 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 const page: BuyerContent = {
   "path": "/tjanster/metanmatning",
   "title": "Mäta metangas: med drönare, till fots och i gasbrunnar",
-  "description": "Så mäter du metangas: laser från drönare, handinstrument till fots, mätning i gasbrunnar och gaskamera. Se vad varje metod visar och vad ni får.",
-  "intro": "Hitta områden med förhöjda metanhalter och få underlag för nästa åtgärd. EcoDrone mäter metan med drönare, till fots och i gasbrunnar, för deponier, biogasanläggningar och industri. Vi söker läckor, följer upp åtgärder och beräknar utsläppsflöde i kg/h när mätförhållandena tillåter det.",
+  "description": "Så mäter du metangas: laser från drönare, handinstrument till fots, mätning i gasbrunnar och gaskamera. Läcksökning och kvantifiering i hela Sverige.",
+  "intro": "EcoDrone söker metanläckor och beräknar hur mycket som släpps ut. Vi mäter med laser från drönare, med handinstrument till fots, i gasbrunnar och med gaskamera. Ni får veta var gasen läcker, hur mycket det rör sig om och vad ni bör kontrollera först.",
+  "facts": [
+    [
+      "Gör",
+      "Läcksökning och kvantifiering av metan"
+    ],
+    [
+      "För",
+      "Deponier, biogasanläggningar, reningsverk och industri"
+    ],
+    [
+      "Metoder",
+      "Laser (TDLAS), gaskamera (OGI), handinstrument, mätning i brunn och rör"
+    ],
+    [
+      "Ni får",
+      "Karta, läcklista och rapport med kalibreringsintyg"
+    ],
+    [
+      "Område",
+      "Hela Sverige"
+    ]
+  ],
   "sections": [
     {
       "id": "hur",
@@ -13,73 +35,125 @@ const page: BuyerContent = {
         "Man mäter halten i luften, halten i gassystemet eller mängden som släpps ut. Valet beror på frågan. Vill ni hitta en läcka räcker halten. Vill ni redovisa utsläppet behövs mängden i kilo per timme."
       ],
       "table": {
-        "caption": "Fyra sätt att mäta metangas",
-        "head": ["Metod", "Visar", "Passar för"],
+        "caption": "Fem sätt att mäta metangas",
+        "head": [
+          "Metod",
+          "Visar",
+          "Passar för"
+        ],
         "rows": [
-          ["Laser från drönare", "Var halten är förhöjd över stora ytor", "Deponier, ledningar, hela anläggningar"],
-          ["Handinstrument till fots", "Exakt punkt för läckan", "Täckning, kopplingar, ventiler"],
-          ["Mätning i gasbrunn och rör", "Hur mycket metan gasen innehåller", "Gassystem på deponier"],
-          ["Gaskamera (OGI)", "Läckan som ett moln på bild", "Tankar, flänsar, tak på rötkammare"]
+          [
+            "Laser från drönare",
+            "Var halten är förhöjd över stora ytor",
+            "Deponier, ledningar, hela anläggningar"
+          ],
+          [
+            "Handinstrument till fots",
+            "Exakt punkt för läckan",
+            "Täckning, kopplingar, ventiler"
+          ],
+          [
+            "Mätning i gasbrunn och rör",
+            "Hur mycket metan gasen innehåller",
+            "Gassystem på deponier"
+          ],
+          [
+            "Gaskamera (OGI)",
+            "Läckan som ett moln på bild",
+            "Tankar, flänsar, tak på rötkammare"
+          ],
+          [
+            "Plymmätning med vinddata",
+            "Utsläppet i kg per timme",
+            "Redovisning och uppföljning"
+          ]
         ]
       },
-      "links": [{ "href": "/fakta/metangas", "label": "Är metangas farligt?" }]
+      "links": [
+        {
+          "href": "/fakta/metangas",
+          "label": "Är metangas farligt?"
+        },
+        {
+          "href": "/tjanster/plymmating",
+          "label": "Så beräknas kg per timme"
+        }
+      ]
     },
     {
-      "heading": "Vad behöver ni få svar på?",
+      "heading": "Läcksökning eller kvantifiering?",
       "paragraphs": [
-        "En orienterande kartläggning och en beräkning av utsläppsmängd är olika uppdrag. Börja med det beslut ni behöver fatta, så kan mätområde och leverans avgränsas."
+        "Läcksökning svarar på var det läcker. Kvantifiering svarar på hur mycket. Många behöver läcksökningen först: hitta och täta läckorna, och mät sedan mängden som är kvar."
       ],
       "items": [
-        "Lokalisera: var finns förhöjda halter som behöver kontrolleras närmare?",
-        "Följa upp: har en åtgärd förändrat mätresultatet under jämförbara förhållanden?",
-        "Kvantifiera: hur stort är utsläppet i kg/h?",
-        "Rapportera: vilka underlag efterfrågas av er miljöansvariga eller rapportör?"
+        "Läcksökning: karta med förhöjda halter och en lista över läckor att åtgärda.",
+        "Kvantifiering: utsläppet i kg per timme, med vinddata och redovisad beräkning.",
+        "Uppföljning: samma punkter mäts igen efter åtgärden.",
+        "Underlag: resultat ni kan använda i egenkontroll, tillsyn och miljörapport."
       ]
     },
     {
       "id": "utan-dronare",
       "heading": "Kan ni mäta metan utan drönare?",
       "paragraphs": [
-        "Ja. Drönaren passar för stora ytor och svåråtkomliga delar. På marken kommer vi närmare och kan mäta inne i gassystemet. Ofta ger en kombination det säkraste svaret."
+        "Ja. Drönaren tar stora ytor och tak. På marken kommer vi närmare och mäter inne i gassystemet. Vi kombinerar dem i samma uppdrag: drönaren visar området, handinstrumentet visar punkten."
       ],
       "items": [
         "Drönare: överblick över hela deponin eller anläggningen.",
-        "Till fots med handinstrument: hittar läckan i täckning, kopplingar och ventiler.",
-        "I gasbrunnar och rör: visar vilka gashalter som finns i systemet.",
-        "Handhållen OGI-kamera: gör läckan synlig på bild nära utrustningen."
+        "Till fots med handinstrument: läckan i täckning, kopplingar och ventiler.",
+        "I gasbrunnar och rör: gashalterna i systemet.",
+        "Handhållen gaskamera: läckan syns på bild nära utrustningen."
       ]
     },
     {
-      "heading": "Vad mäter sensorn – och vad beräknas?",
+      "heading": "Hur går en metanmätning till?",
       "paragraphs": [
-        "TDLAS betyder Tunable Diode Laser Absorption Spectroscopy och använder ljusabsorption för gasdetektion. Mätvärdets enhet beror på instrument och mätgeometri. En punktkoncentration och en koncentration integrerad längs laserstrålen ska inte tolkas som samma storhet.",
-        "Ett koncentrationsvärde är inte ett utsläpp i kg/h. Kvantifiering kräver ett särskilt upplägg med exempelvis vinddata, bakgrundsmätning och en dokumenterad beräkning. Årsutsläpp kräver dessutom underlag om variation över tid och drift."
+        "Ni beskriver anläggningen och vad ni vill veta. Vi väljer metod."
+      ],
+      "items": [
+        "1. Förfrågan: plats, yta, kända problem och vad resultatet ska användas till.",
+        "2. Mätplan: vilka ytor och delar som mäts, med vilken metod.",
+        "3. Mätning på plats: drönaren söker av ytan och vi går över misstänkta punkter från marken.",
+        "4. Rapport: karta, läcklista, metod, väder och kalibreringsintyg."
       ]
     },
     {
       "heading": "Vad får ni efter mätningen?",
       "paragraphs": [
-        "Bestäm leveransen i offerten: en karta som visar var data samlats in, en lista över observationer och en rapport som förklarar metod och begränsningar. Om emissionsberäkning ingår ska den skiljas från de direkt uppmätta värdena."
+        "En karta och en lista som driftpersonalen kan gå efter, och en rapport för den som ansvarar för miljöfrågorna. Uppmätta halter och beräknade utsläpp redovisas var för sig."
       ],
       "items": [
-        "Karta med parameter, enhet, datum och geografisk avgränsning.",
-        "Observationslista som driftteamet kan använda för vidare kontroll.",
-        "Redovisning av relevanta mätförhållanden och osäkerheter.",
-        "Överenskomna digitala format för fortsatt bearbetning."
+        "Karta över mätta ytor och förhöjda halter.",
+        "Läcklista med plats och uppmätt halt.",
+        "Rapport med metod, mätförhållanden, osäkerhet och kalibreringsintyg.",
+        "Data i digitalt format till ert kartsystem."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/leveranser",
+          "label": "Se vad rapporten innehåller"
+        }
       ]
     },
     {
-      "heading": "Vilka förutsättningar påverkar resultatet?",
+      "heading": "Vad kan en metanmätning inte visa?",
       "paragraphs": [
-        "Vind, bakgrundshalter, åtkomst, anläggningens drift och sensorns egenskaper påverkar vad mätningen kan visa. Platser som inte kan undersökas behöver framgå. Frånvaro av ett detekterat utslag bevisar inte att en anläggning är läckfri.",
-        "Beskriv kända utsläppspunkter, områdets storlek, driftläge och säkerhetszoner inför planeringen. Kräver frågan kontroll nära utrustningen kompletterar vi med mätning från marken."
+        "En karta över halter visar inte hur många kilo som släpps ut. Till det behövs vinddata och en beräkning. En mätning visar läget den dagen, och utsläpp varierar med väder och drift. Därför redovisar vi alltid förhållandena, och för årsutsläpp mäter man vid flera tillfällen."
       ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Vad kostar en metanmätning?",
+      "answer": "Priset styrs av ytan, antalet mätpunkter, resan och om ni vill ha läcksökning, kvantifiering eller båda. Skicka plats och ungefärlig yta så får ni en offert."
     },
     {
-      "heading": "Vad påverkar pris och planering?",
-      "paragraphs": [
-        "Områdets storlek, antal mätpunkter, åtkomst, resor, önskade analyser och rapportformat påverkar uppdraget. Beskriv också om ni behöver ett enstaka mättillfälle eller återkommande uppföljning. Framförhållning och villkor vid olämpligt väder behöver framgå i förslaget."
-      ]
+      "question": "Behöver vi välja metod själva?",
+      "answer": "Nej. Beskriv vad ni vill veta och vad resultatet ska användas till, så föreslår vi metod."
+    },
+    {
+      "question": "Kan ni räkna fram hur mycket metan vi släpper ut?",
+      "answer": "Ja, i kg per timme när vinden och platsen tillåter det. Säg till redan i förfrågan, för det kräver ett annat upplägg än läcksökning."
     }
   ],
   "related": [
@@ -89,43 +163,34 @@ const page: BuyerContent = {
       "description": "Se vad som styr priset och hur ni jämför offerter."
     },
     {
-      "href": "/tjanster/ogi-kamera",
-      "title": "OGI-kamera på drönare",
-      "description": "Gör gasläckor synliga på bild."
+      "href": "/fakta/valja-matforetag",
+      "title": "Så väljer ni mätföretag",
+      "description": "Laboratorium, mätkonsult eller drönare: vem gör vad?"
     },
     {
-      "href": "/tjanster/leveranser",
-      "title": "Rapport, karta och resultatlista",
-      "description": "Välj ett underlag som fungerar för drift, uppföljning och rapportering."
+      "href": "/branscher/deponier",
+      "title": "Metanmätning på deponier",
+      "description": "Täckning, brunnar och gassystem."
+    },
+    {
+      "href": "/branscher/biogas",
+      "title": "Metanmätning på biogasanläggningar",
+      "description": "Årlig läcksökning och uppföljning."
+    },
+    {
+      "href": "/tjanster/ogi-kamera",
+      "title": "Gaskamera (OGI)",
+      "description": "Gör gasläckor synliga på bild."
     },
     {
       "href": "/tjanster/metodik",
       "title": "Metod och mätosäkerhet",
-      "description": "Förstå skillnaden mellan detektion, koncentration och beräknat utsläppsflöde."
-    },
-    {
-      "href": "/branscher/deponier",
-      "title": "För deponier",
-      "description": "Täckning, gasinsamling och uppföljning."
-    },
-    {
-      "href": "/branscher/biogas",
-      "title": "För biogas",
-      "description": "Läcksökning och driftuppföljning."
+      "description": "Så går vi från mätvärde till resultat."
     }
   ],
   "service": true,
   "interest": "metan",
-  "faq": [
-    {
-      "question": "Behöver vi välja sensor innan kontakt?",
-      "answer": "Nej. Beskriv vad ni vill veta och vad resultatet ska användas till. Metod och utrustning behöver väljas utifrån den frågan."
-    },
-    {
-      "question": "Kan mätningen ge totalutsläpp?",
-      "answer": "Det kräver separat kvantifiering och lämpliga mätförhållanden. Ange behovet av kg/h eller årsutsläpp redan i förfrågan; en koncentrationskarta räcker inte som sådant underlag."
-    }
-  ]
+  "cta": "Begär offert på metanmätning"
 }
 
 export const metadata = buyerMetadata(page)

@@ -10,9 +10,9 @@ import Link from 'next/link'
 import { ORG_REF, OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Mät metan och lustgas på reningsverk',
+  title: 'Lustgasmätning och metanmätning på reningsverk',
   description:
-    'Mät metan- och lustgasutsläpp från ert reningsverk med drönare. Ersätt schabloner med verkliga mätvärden. Lustgasmätning avloppsreningsverk – EcoDrone Sverige.',
+    'Vi mäter lustgas och metan på avloppsreningsverk med drönare och från marken. Se vilka bassänger och slamlager som släpper ut mest.',
   alternates: { canonical: '/branscher/reningsverk' },
   openGraph: {
     images: [OG_IMAGE],
@@ -65,7 +65,7 @@ const faqSchema = {
       name: 'Vilka gaser kan mätas med drönare vid reningsverk?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Vi mäter primärt metan (CH₄) från slamhantering och förprocesser. Lustgas (N₂O) från biologiska reningssteg erbjuds som valbart tillägg. Sensorkapaciteten klargörs i uppdragsplaneringen.',
+        text: 'Metan (CH₄) från slam, rötkammare och förbehandling, och lustgas (N₂O) från de biologiska reningsstegen. Vi mäter även svavelväte och ammoniak.',
       },
     },
     {
@@ -81,7 +81,7 @@ const faqSchema = {
       name: 'Vad visar forskningen vid Linköpings universitet om reningsverksutsläpp?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Forskning vid Linköpings universitet (LiU) har visat att lustgasutsläpp från avloppsreningsverk kan vara betydligt högre än vad schablonberäkningar anger. Studierna betonar vikten av platssspecifika mätningar framför generella emissionsfaktorer – något som drönarbaserad mätning möjliggör.',
+        text: 'Forskarna mätte metan och lustgas med drönare och fann att utsläppen från många svenska reningsverk kan vara mer än dubbelt så stora som man tidigare trott. Studien är från 2025 och är inte gjord av EcoDrone.',
       },
     },
     {
@@ -131,9 +131,9 @@ export default function ReningsverkPage() {
       ]} />
 
       <Hero
-        title="Mät utsläpp från ert reningsverk"
-        subtitle="Lustgas har ca 265 gånger starkare växthuseffekt än CO₂. Med drönarmätning ersätter ni grova schabloner med verkliga mätvärden – och ser var åtgärder ger störst effekt."
-        ctaText="Boka mätning"
+        title="Lustgasmätning och metanmätning på reningsverk"
+        subtitle="EcoDrone mäter lustgas över luftningsbassängerna och metan från slam och rötkammare. Ni ser vilken del av verket som släpper ut mest och får uppmätta värden i stället för schabloner."
+        ctaText="Begär offert"
         ctaHref="/kontakt"
         trustItems={['Metan (CH₄)', 'Lustgas (N₂O)', 'Underlag för klimatbokslut']}
       />
@@ -164,20 +164,18 @@ export default function ReningsverkPage() {
       <section className="section-padding section-muted">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold sm:text-3xl text-slate-900">
-            Forskning bekräftar behovet av mätning
+            Varför räcker inte schabloner?
           </h2>
           <p className="mt-4 text-slate-700 leading-relaxed">
-            Forskning vid Linköpings universitet (LiU) har visat att lustgasutsläpp från svenska
-            avloppsreningsverk kan vara betydligt högre än vad standardiserade schablonberäkningar anger.
-            Studierna betonar att generella emissionsfaktorer inte fångar den stora variationen mellan
-            anläggningar – och att platssspecifika mätningar är nödvändiga för att förstå de verkliga
-            utsläppen.
+            Forskare vid Linköpings universitet mätte metan och lustgas från svenska reningsverk med drönare.
+            De fann att utsläppen från många verk kan vara mer än dubbelt så stora som man tidigare trott.
+            Schablonen bygger bland annat på hur många hushåll som är anslutna, inte på uppmätta värden.
           </p>
           <p className="mt-4 text-slate-600 leading-relaxed">
-            Liknande resultat har publicerats internationellt: utsläppen varierar kraftigt beroende på
-            processutformning, belastning, temperatur och driftstyrning. Det innebär att varje
-            reningsverk behöver egen mätdata för att kunna rapportera korrekt – och för att veta var
-            insatserna gör störst nytta.
+            I forskarnas pilotstudie i Linköping stod slamlager och kväverening för över 90 procent av
+            utsläppen. Det är därför vi mäter just där.{' '}
+            <a className="text-teal-800 underline underline-offset-4" href="https://liu.se/nyhet/dronare-avslojar-ovantat-hoga-utslapp-fran-reningsverk">LiU, 30 oktober 2025</a>{' '}och{' '}
+            <a className="text-teal-800 underline underline-offset-4" href="https://liu.se/forskning/ovantade-vaxthusgasutslapp-fran-avloppsrening">LiU:s projektsida</a>
           </p>
         </div>
       </section>
@@ -189,7 +187,7 @@ export default function ReningsverkPage() {
           <div className="mt-8 space-y-4">
             {[
               { bold: 'Metan (CH₄)', text: '– från slamhantering, förprocesser och eventuella biogasläckor i rötkammare och gasledningar.' },
-              { bold: 'Lustgas (N₂O)', text: '– framför allt från biologiska reningssteg som nitrifikation/denitrifikation (valbart tillägg).' },
+              { bold: 'Lustgas (N₂O)', text: '– framför allt från biologiska reningssteg som nitrifikation/denitrifikation.' },
               { bold: 'Rumslig koppling', text: '– mätdata knyts till specifika bassänger och processzoner via GPS-koppling.' },
               { bold: 'Processanalys', text: '– identifiering av vilka processteg som bidrar mest till de totala utsläppen.' },
             ].map((item) => (

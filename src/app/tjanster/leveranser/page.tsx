@@ -2,56 +2,71 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/tjanster/leveranser",
-  "title": "Mätrapport, kartor och underlag för åtgärder",
-  "description": "Se vad en leverans från drönarbaserad metanmätning kan innehålla: rapport, karta, observationslista och digitala data. Bestäm omfattningen i offerten.",
-  "intro": "En användbar leverans ska hjälpa er att fatta nästa beslut. Bestäm om ni behöver en karta för driftteamet, en observationslista för fortsatt kontroll eller ett mätunderlag för rapportering. Format och omfattning fastställs i mätupplägget.",
+  "title": "Mätrapport, karta och läcklista: det här får ni",
+  "description": "Se vad ni får efter en metanmätning eller utsläppsmätning: karta, läcklista, rapport med kalibreringsintyg och data till ert kartsystem.",
+  "intro": "Efter mätningen får ni en karta som visar var, en lista som visar vad som ska kontrolleras och en rapport som visar hur vi kom fram till det. Driften och miljöansvarig får varsitt underlag ur samma mätning.",
   "sections": [
     {
-      "heading": "Vad kan leveransen innehålla?",
+      "heading": "Vad innehåller mätrapporten?",
       "paragraphs": [
-        "Välj innehåll efter vem som ska använda det. En sammanfattning för beslutsfattare och ett tekniskt underlag för miljöansvariga fyller olika uppgifter."
+        "Rapporten går att läsa på två sätt. Första sidan räcker för den som ska fatta beslut. Resten är för den som ska granska."
       ],
       "items": [
-        "Rapport: frågeställning, omfattning, metod, observationer, begränsningar och slutsatser.",
-        "Karta: mätstråk och observationer med parameter, enhet, tid och plats.",
-        "Resultatlista: identifierade områden eller punkter för vidare kontroll.",
-        "Digitala data: överenskommet tabell- eller kartformat för era system."
+        "Svaret på er fråga, på första sidan.",
+        "Vad som mättes, var och när.",
+        "Instrument, metod och kalibreringsintyg.",
+        "Vind, väder och drift under mätningen.",
+        "Resultat med osäkerhet, och vad som inte gick att mäta.",
+        "Vad vi föreslår att ni gör först."
       ]
     },
     {
-      "heading": "Så läser ni ett mätunderlag",
+      "heading": "Vem använder vad?",
       "paragraphs": [
-        "Börja med vad som faktiskt har mätts. Kontrollera därefter vad som är beräknat och vilka slutsatser som dras. Håll råa observationer, analyser och förslag till fortsatt arbete åtskilda.",
-        "Nedan visas en läsanvisning för rapportens delar. Den illustrerar struktur och innehåll, inte ett genomfört kunduppdrag eller uppmätta resultat."
+        "Säg till vilka som ska ha materialet, så anpassar vi formatet."
       ],
-      "items": [
-        "Mätområde och datum → visar var och när underlaget gäller.",
-        "Parameter och enhet → skiljer koncentration från beräknat flöde.",
-        "Karta och observations-ID → gör fynd möjliga att lokalisera vid vidare kontroll.",
-        "Mätförhållanden → visar exempelvis driftläge och väder.",
-        "Beräkningar och osäkerheter → förklarar resultatets begränsningar.",
-        "Nästa undersökningssteg → skiljer observation från bekräftad orsak."
+      "table": {
+        "caption": "Tre underlag ur samma mätning",
+        "head": [
+          "Underlag",
+          "Används av",
+          "Till"
+        ],
+        "rows": [
+          [
+            "Läcklista",
+            "Drift och underhåll",
+            "Laga och bocka av"
+          ],
+          [
+            "Karta",
+            "Drift och projektledare",
+            "Hitta rätt på plats"
+          ],
+          [
+            "Rapport",
+            "Miljöansvarig och tillsyn",
+            "Egenkontroll och miljörapport"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Vad är skillnaden mellan halt och utsläpp?",
+      "paragraphs": [
+        "Halten är det instrumentet läser av, till exempel ppm. Utsläppet är mängden, i kg per timme, och räknas fram med vinddata. I rapporten står de var för sig, så att ingen blandar ihop dem."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/plymmating",
+          "label": "Så kvantifieras ett utsläpp"
+        }
       ]
     },
     {
-      "heading": "Behöver ni kg/h eller årsutsläpp?",
+      "heading": "Kan resultatet jämföras nästa år?",
       "paragraphs": [
-        "Kvantifiering ska anges uttryckligen i beställningen. En koncentrationskarta ger inte automatiskt utsläppsflöde. En emissionsberäkning behöver redovisa indata, antaganden och osäkerhet.",
-        "För årsutsläpp behövs också en bedömning av hur mättillfällena representerar anläggningens drift över året. Årsrapportering och inrapportering ingår endast om det uttryckligen avtalas."
-      ]
-    },
-    {
-      "heading": "Digitala format och överlämning",
-      "paragraphs": [
-        "Ange vilka program eller kartverktyg som ska ta emot materialet. Begär vid behov CSV för tabeller eller GeoJSON för kartdata. Koordinatsystem, fältnamn, enheter och hantering av saknade data behöver definieras tillsammans med formatet.",
-        "Om flera personer ska använda leveransen: ange vem som behöver en översikt, teknisk dokumentation respektive underlag för åtgärdsplanering."
-      ]
-    },
-    {
-      "heading": "Planera uppföljning och sekretess",
-      "paragraphs": [
-        "För återkommande kontroll behövs gemensamma observations-ID:n, versionshantering och dokumentation av ändrad drift. Bestäm vilka delar som ska jämföras och när ett nytt mättillfälle är relevant.",
-        "Avtala om hantering av rådata, åtkomst, lagringstid och sekretess för anläggningsuppgifter. Skicka inte känsligt kartmaterial i det första kontaktformuläret; beskriv behovet så kan överföringssätt bestämmas."
+        "Ja, om samma punkter mäts på samma sätt. Därför har varje läcka ett nummer och varje mätyta en gräns på kartan. Vid återbesöket ser ni vad som är åtgärdat, vad som är kvar och vad som är nytt."
       ]
     }
   ],
@@ -76,6 +91,24 @@ const page: BuyerContent = {
       "title": "CSRD och Scope 1",
       "description": "När mätdata kan komplettera klimatrapporteringen."
     }
+  ],
+  "facts": [
+    [
+      "Karta",
+      "Mätt yta och förhöjda halter"
+    ],
+    [
+      "Läcklista",
+      "Nummer, plats, halt och bild"
+    ],
+    [
+      "Rapport",
+      "Metod, resultat, väder, osäkerhet och kalibreringsintyg"
+    ],
+    [
+      "Data",
+      "CSV och GeoJSON till ert system"
+    ]
   ]
 }
 

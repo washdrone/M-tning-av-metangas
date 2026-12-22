@@ -123,6 +123,7 @@ export const siteContentMap: ContentPageConfig[] = [
   { path: '/omraden/ostergotland', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/biogas', '/fakta/biogasanlaggningar-sverige', '/omraden'] },
   { path: '/omraden/kalmar', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/biogas', '/tjanster/metanmatning', '/omraden'] },
   { path: '/omraden/jonkoping', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/deponier', '/fakta/deponigas', '/omraden'] },
+  { path: '/fakta/valja-matforetag', type: 'authority-article', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/tjanster/metanmatning', '/tjanster/utslappsmating-dronare'] },
   { path: '/fakta/metangas', type: 'authority-article', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/tjanster/metanmatning', '/fakta/deponigas'] },
   { path: '/fakta/deponigas', type: 'authority-article', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/deponier', '/fakta/metangas'] },
   { path: '/fakta/biogasanlaggningar-sverige', type: 'authority-article', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/biogas', '/omraden'] },

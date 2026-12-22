@@ -7,29 +7,29 @@ import { Hero } from '@/components/Hero'
 import { CtaBand } from '@/components/CtaBand'
 import { SITE_URL, SITE_LOGO_URL, ORG_ID, OG_IMAGE, COMPANY } from '@/site-config'
 
-const title = 'Metanmätning med drönare för industri och anläggningar'
-const description = 'EcoDrone kartlägger metan med drönare för deponier, biogas och industri i Sverige. Få underlag för läcksökning, kontroll och uppföljning. Begär mätupplägg.'
+const title = 'Metanmätning med drönare: deponi, biogas, reningsverk'
+const description = 'EcoDrone söker metanläckor och kvantifierar utsläpp på deponier, biogasanläggningar, reningsverk och industri. I hela Sverige.'
 export const metadata: Metadata = {
   title, description, alternates: { canonical: '/' },
   openGraph: { title: `${title} | EcoDrone`, description, images: [OG_IMAGE], url: '/' },
 }
 const sectors = [
-  { title: 'Deponier', text: 'Kartlägg förhöjda metanhalter och välj områden för kontroll av täckning och gasinsamling.', href: '/branscher/deponier' },
-  { title: 'Biogasanläggningar', text: 'Undersök misstänkta läckor och ge driftteamet underlag för åtgärder och uppföljning.', href: '/branscher/biogas' },
-  { title: 'Reningsverk', text: 'Avgränsa behovet av mätning vid reningsprocesser och slamhantering.', href: '/branscher/reningsverk' },
-  { title: 'Olja, gas och industri', text: 'Planera läcksökning utifrån komponenter, åtkomst och kontrollprogrammets krav.', href: '/branscher/olja-gas' },
+  { title: 'Deponier', text: 'Läckor i täckning, slänter och brunnar, och utsläppet i kg per timme.', href: '/branscher/deponier' },
+  { title: 'Biogasanläggningar', text: 'Årlig läcksökning av rötkammare, gaslager och uppgradering.', href: '/branscher/biogas' },
+  { title: 'Reningsverk', text: 'Metan från slam och lustgas från kvävereningen, bassäng för bassäng.', href: '/branscher/reningsverk' },
+  { title: 'Olja, gas och industri', text: 'LDAR med gaskamera och laser på flänsar, tankar och rörbryggor.', href: '/branscher/olja-gas' },
 ]
 export default function HomePage() {
   return <>
     <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'EcoDrone', url: SITE_URL, logo: SITE_LOGO_URL, description, email: 'info@ecodrone.se', ...(COMPANY ? { legalName: COMPANY.legalName, identifier: COMPANY.orgNr } : {}), areaServed: { '@type': 'Country', name: 'Sweden' } }} />
-    <Hero large imagePath="/branscher/deponier" title={title} subtitle="Hitta förhöjda metanhalter och få underlag för kontroll, åtgärder och uppföljning. EcoDrone kartlägger utsläpp med drönare för deponier, biogasanläggningar och industri i Sverige. Vi utgår från frågan ni behöver besvara och anpassar mätupplägget därefter." ctaText="Begär mätupplägg" secondaryCtaText="Se rapporter och leveranser" secondaryCtaHref="/tjanster/leveranser" trustItems={['Kartor och mätunderlag', 'Upplägg efter anläggningens behov', 'Hela Sverige, med bas i Göteborg']} />
+    <Hero large imagePath="/branscher/deponier" title={title} subtitle="EcoDrone hittar metanläckor och mäter hur mycket som släpps ut. Vi söker av anläggningen med laser och gaskamera från drönare och går över misstänkta punkter till fots. Ni får karta, läcklista och rapport." ctaText="Begär mätupplägg" secondaryCtaText="Se rapporter och leveranser" secondaryCtaHref="/tjanster/leveranser" trustItems={['Läcksökning och kvantifiering', 'Kalibreringsintyg i rapporten', 'Hela Sverige, med bas i Göteborg']} />
     <section className="section-padding section-muted"><div className="container-wide">
       <h2 className="text-2xl sm:text-3xl">Vad behöver ni få svar på?</h2>
       <div className="mt-8 grid gap-5 md:grid-cols-3">
         {[
-          { title: 'Var behöver vi kontrollera?', text: 'Lokalisera förhöjda metanhalter och områden som behöver undersökas närmare.', href: '/tjanster/metanmatning', label: 'Metanmätning och kartläggning' },
-          { title: 'Finns misstänkta läckor?', text: 'Avgränsa inspektionen och få en observationslista för fortsatt kontroll och uppföljning.', href: '/tjanster/ldar-inspektion', label: 'LDAR och läcksökning' },
-          { title: 'Hur stort är utsläppsflödet?', text: 'Vi beräknar utsläppet i kg/h från uppmätta halter och vinddata när mätförhållandena tillåter det.', href: '/tjanster/plymmating', label: 'Plymmätning och kvantifiering' },
+          { title: 'Var läcker det?', text: 'Laser och handinstrument visar var metan läcker ut.', href: '/tjanster/metanmatning', label: 'Metanmätning och kartläggning' },
+          { title: 'Är komponenterna täta?', text: 'Gaskameran visar läckan på bild. Ni får en numrerad lista att laga efter.', href: '/tjanster/ldar-inspektion', label: 'LDAR och läcksökning' },
+          { title: 'Hur mycket släpps ut?', text: 'Vi beräknar utsläppet i kg/h från uppmätta halter och vinddata när mätförhållandena tillåter det.', href: '/tjanster/plymmating', label: 'Plymmätning och kvantifiering' },
         ].map(item => <Link key={item.href} href={item.href} className="card-surface p-6"><h3 className="text-xl">{item.title}</h3><p className="mt-3 text-slate-700">{item.text}</p><span className="mt-5 block text-teal-800 text-sm">{item.label} →</span></Link>)}
       </div>
     </div></section>
@@ -59,16 +59,16 @@ export default function HomePage() {
       <div className="mt-7 flex flex-wrap gap-6"><Link href="/tjanster/leveranser" className="text-teal-800 underline">Läs om leveransens innehåll</Link><Link href="/case" className="text-teal-800 underline">Se mätuppdrag och leveranser</Link></div>
     </div></section>
     <section className="section-padding section-muted"><div className="container-narrow">
-      <h2 className="text-2xl sm:text-3xl">Från er fråga till ett avgränsat uppdrag</h2>
+      <h2 className="text-2xl sm:text-3xl">Så går en metanmätning till</h2>
       <ol className="mt-8 grid gap-6 sm:grid-cols-3">{[
-        ['1. Beskriv behovet', 'Berätta om anläggningen, platsen och vad resultatet ska användas till. Ni behöver inte välja mätteknik.'],
-        ['2. Stäm av upplägget', 'Avgränsa område, metod, åtkomst, leverans och pris innan arbetet beställs.'],
-        ['3. Planera nästa steg', 'Använd mätunderlaget för vidare kontroll eller uppföljning utifrån resultatets förutsättningar.'],
+        ['1. Ni beskriver', 'Var anläggningen ligger och vad ni vill veta. Vi föreslår metod och lämnar offert.'],
+        ['2. Vi mäter', 'Drönaren söker av ytan. Därefter går vi över misstänkta punkter från marken.'],
+        ['3. Ni åtgärdar', 'Ni får karta, läcklista och rapport. Efter lagning mäter vi samma punkter igen om ni vill.'],
       ].map(([heading,text]) => <li key={heading}><h3 className="text-lg">{heading}</h3><p className="mt-3 text-slate-700">{text}</p></li>)}</ol>
     </div></section>
     <section className="section-padding"><div className="container-narrow">
-      <h2 className="text-2xl sm:text-3xl">Tydligt vad som mäts och vad som beräknas</h2>
-      <p className="mt-5 prose-width text-slate-700 leading-relaxed">Detektion, koncentration och utsläppsflöde besvarar olika frågor. Vind, drift och mätmetod påverkar tolkningen. Om underlaget ska användas i ett kontrollprogram behöver kraven stämmas av före beställning.</p>
+      <h2 className="text-2xl sm:text-3xl">Läcksökning eller kvantifiering?</h2>
+      <p className="mt-5 prose-width text-slate-700 leading-relaxed">Läcksökning visar var gasen kommer ut. Kvantifiering visar hur mycket, i kg per timme. I rapporten står det tydligt vad som är uppmätt och vad som är beräknat.</p>
       <div className="mt-7 flex flex-wrap gap-6"><Link href="/tjanster/metodik" className="text-teal-800 underline">Metod och kvalitet</Link><Link href="/compliance" className="text-teal-800 underline">Regelverk och rapporteringsbehov</Link><Link href="/blogg" className="text-teal-800 underline">Kunskapsbank om utsläppsmätning</Link></div>
     </div></section>
     <section className="section-padding section-muted"><div className="container-narrow">
@@ -81,6 +81,7 @@ export default function HomePage() {
       <h2 className="text-2xl sm:text-3xl">Bra att veta innan ni beställer</h2>
       <ul className="mt-6 space-y-4">{[
         ['/blogg/vad-kostar-metanmatning-dronare', 'Vad kostar metanmätning med drönare?'],
+        ['/fakta/valja-matforetag', 'Vem mäter metan i Sverige?'],
         ['/fakta/metangas', 'Är metangas farligt?'],
         ['/fakta/biogasanlaggningar-sverige', 'Hur många biogasanläggningar finns det i Sverige?'],
         ['/blogg/ogi-tdlas-valja-metod', 'Ska ni välja OGI eller TDLAS?'],
@@ -90,6 +91,6 @@ export default function HomePage() {
         ['/branscher/reningsverk', 'Hur mäts metan och lustgas på reningsverk?'],
       ].map(([href, label]) => <li key={href}><Link href={href} className="text-teal-800 underline underline-offset-4">{label}</Link></li>)}</ul>
     </div></section>
-    <CtaBand heading="Vilken fråga behöver ni få svar på?" description="Beskriv anläggningen och ert behov. Vi hjälper er att avgränsa mätning, leverans och nästa steg." />
+    <CtaBand heading="Vilken fråga behöver ni få svar på?" description="Skriv var anläggningen ligger och vad ni vill veta. Vi föreslår metod och återkommer med ett upplägg." />
   </>
 }

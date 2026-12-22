@@ -2,47 +2,87 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/tjanster/ldar-inspektion",
-  "title": "LDAR-inspektion och drönarbaserad läcksökning",
-  "description": "Planera läcksökning med tydlig omfattning, dokumentation och uppföljning. Ange om inspektionen ska ingå i ett LDAR-program med särskilda metodkrav.",
-  "intro": "Hitta misstänkta gasläckor och ge driftteamet underlag för fortsatt kontroll. EcoDrone söker läckor från drönare med OGI-kamera och lasersensor (TDLAS). Ange om arbetet ska stödja ett föreskrivet LDAR-program redan vid förfrågan.",
+  "title": "LDAR och läcksökning med gaskamera och laser",
+  "description": "LDAR-inspektion och läcksökning av metan och VOC med gaskamera (OGI) och laser, från drönare och mark. Ni får läcklista, bilder och rapport.",
+  "intro": "EcoDrone söker gasläckor på industri- och gasanläggningar med gaskamera och laser. Drönaren tar höga och svåråtkomliga delar, och från marken kontrollerar vi flänsar, ventiler och pumpar. Varje läcka får bild, plats och nummer så att den går att laga och kontrollera igen.",
   "sections": [
     {
       "heading": "Vad betyder LDAR?",
       "paragraphs": [
-        "LDAR står för Leak Detection and Repair: att upptäcka läckor och hantera reparation samt uppföljning. En mätinspektion är en del av arbetet; en komplett LDAR-process omfattar fler ansvar och aktiviteter.",
-        "Bestäm om uppdraget gäller screening av ett område, kontroll av namngivna komponenter eller uppföljning av tidigare fynd. Det gör leveransen lättare att använda i driftarbetet."
-      ]
+        "LDAR står för Leak Detection and Repair: hitta läckor, laga dem och kontrollera att de är täta. EcoDrone gör första och sista steget. Lagningen gör er driftpersonal eller er leverantör."
+      ],
+      "table": {
+        "caption": "Vem gör vad i LDAR",
+        "head": [
+          "Steg",
+          "Vem",
+          "Resultat"
+        ],
+        "rows": [
+          [
+            "Hitta läckan",
+            "EcoDrone",
+            "Numrerad lista med bild"
+          ],
+          [
+            "Laga",
+            "Ni eller er leverantör",
+            "Åtgärd och datum"
+          ],
+          [
+            "Kontrollera igen",
+            "EcoDrone",
+            "Bild på samma punkt efter lagning"
+          ]
+        ]
+      }
     },
     {
-      "heading": "Vad kan drönaren bidra med?",
+      "heading": "Vad kontrolleras?",
       "paragraphs": [
-        "En drönare kan ge överblick och möjlighet att undersöka vissa svårtillgängliga delar. Metodens lämplighet beror på gas, sensor, mätavstånd, väder och anläggningens säkerhetsförutsättningar.",
-        "OGI (Optical Gas Imaging) kan visualisera gas under lämpliga förhållanden. TDLAS använder laserspektroskopi. Ingen av beteckningarna är i sig ett löfte om kvantifiering, full täckning eller regeluppfyllelse."
-      ]
-    },
-    {
-      "heading": "Screening eller föreskriven inspektion?",
-      "paragraphs": [
-        "Om resultatet ska ingå i ett kontrollprogram behöver instrumentets förmåga och uppdragets genomförande bedömas mot kraven. För EU:s metanförordning är artikel 14 och bilaga I relevanta vid kontroll av olje- och fossilgaskomponenter. Intervall och metodvillkor är inte identiska för alla komponenter.",
-        "Drönarmätning kan behöva kompletteras från marken. Ange vilka komponenter som ska kontrolleras och hur sådant som inte går att inspektera ska dokumenteras."
-      ]
-    },
-    {
-      "heading": "Från fynd till uppföljning",
-      "paragraphs": [
-        "Begär en observationslista som kopplar fynd till plats och underlag. Den bör skilja mellan misstänkt läcka, bekräftad läckpunkt och eventuell beräknad läckmängd. För vidare arbete behövs tydlig ansvarsfördelning."
+        "Alla ställen där gas under tryck kan ta sig ut. Drönaren gör att höga delar kan kontrolleras utan ställning eller lift."
       ],
       "items": [
-        "Observation och identifiering av plats.",
-        "Kompletterande kontroll där det behövs.",
-        "Överlämning till ansvarig för reparation.",
-        "Överenskommen uppföljning med jämförbar dokumentation."
+        "Flänsar, ventiler, packningar och kopplingar.",
+        "Pumpar, kompressorer och tätningar.",
+        "Tankar, tankväggar och tak.",
+        "Rörbryggor, facklor och avluftning."
       ]
     },
     {
-      "heading": "Vad behöver ni lämna inför offert?",
+      "heading": "Gaskamera eller laser?",
       "paragraphs": [
-        "Beskriv anläggningen, komponentantal eller område, gaser, kända läckor, åtkomst och önskad tidsram. Ange också kontrollprogram eller myndighetskrav om sådana ska styra uppdraget. Ni behöver inte själva välja sensor innan kontakt."
+        "Gaskameran visar läckan som rörlig bild och är bäst när man ska peka ut en fläns. Lasern mäter metan längs strålen och är bäst för att söka av många meter snabbt. I samma uppdrag kompletterar de varandra."
+      ],
+      "links": [
+        {
+          "href": "/blogg/ogi-tdlas-valja-metod",
+          "label": "Jämför OGI och TDLAS"
+        }
+      ]
+    },
+    {
+      "heading": "Gäller EU:s metanförordning er?",
+      "paragraphs": [
+        "Den gäller olja, fossil gas och kol. Artikel 14 och bilaga I anger hur ofta komponenter ska kontrolleras och vad instrumentet ska klara. Biogasanläggningar, deponier och reningsverk styrs i stället av tillstånd och egenkontroll. Skicka era krav så stämmer vi av metoden mot dem före mätningen."
+      ],
+      "links": [
+        {
+          "href": "/compliance/eu-metanforordning",
+          "label": "Vilka som omfattas och när"
+        }
+      ]
+    },
+    {
+      "heading": "Vad behöver vi veta för att lämna offert?",
+      "paragraphs": [
+        "Ungefärligt antal komponenter eller en ritning räcker långt."
+      ],
+      "items": [
+        "Plats, typ av anläggning och vilka gaser.",
+        "Antal komponenter eller område.",
+        "Säkerhetszoner och tillträdeskrav.",
+        "Tidigare läcklistor, om ni har."
       ]
     }
   ],
@@ -50,22 +90,22 @@ const page: BuyerContent = {
     {
       "href": "/compliance/eu-metanforordning",
       "title": "EU:s metanförordning",
-      "description": "Kontrollera tillämpning och metodkrav inför ett LDAR-uppdrag."
+      "description": "Vem som omfattas och vilka datum som gäller."
     },
     {
-      "href": "/tjanster/metodik",
-      "title": "Metod och mätosäkerhet",
-      "description": "Förstå skillnaden mellan detektion, koncentration och beräknat utsläppsflöde."
+      "href": "/branscher/olja-gas",
+      "title": "Olja, gas och industri",
+      "description": "Läcksökning på raffinaderier och gasanläggningar."
+    },
+    {
+      "href": "/tjanster/ogi-kamera",
+      "title": "Gaskamera (OGI)",
+      "description": "Gör gasläckor synliga på bild."
     },
     {
       "href": "/tjanster/leveranser",
       "title": "Rapport, karta och resultatlista",
-      "description": "Välj ett underlag som fungerar för drift, uppföljning och rapportering."
-    },
-    {
-      "href": "/tjanster/metanmatning",
-      "title": "Metanmätning med drönare",
-      "description": "Kartlägg metan och planera vidare kontroll."
+      "description": "Se vad ni får efter mätningen."
     }
   ],
   "sources": [
@@ -77,12 +117,38 @@ const page: BuyerContent = {
   "faq": [
     {
       "question": "Kan ni göra LDAR-inspektion med OGI-kamera?",
-      "answer": "Ja. Vi söker läckor med OGI-kamera och lasersensor från drönare. Delar som inte går att nå från luften kan behöva kontrolleras från marken."
+      "answer": "Ja, från drönare och med handhållen kamera. Lasersensor används för metan."
+    },
+    {
+      "question": "Måste anläggningen stängas av?",
+      "answer": "Målet är att mäta i drift, eftersom läckor syns när systemet är trycksatt. Era säkerhetsregler avgör vad som går."
     }
   ],
   "service": true,
   "interest": "ldar",
-  "cta": "Begär upplägg för läcksökning"
+  "cta": "Begär offert på läcksökning",
+  "facts": [
+    [
+      "Gör",
+      "Steget Leak Detection: hitta och dokumentera läckor"
+    ],
+    [
+      "Gaser",
+      "Metan, VOC och SF₆"
+    ],
+    [
+      "Metoder",
+      "Gaskamera (OGI) och laser (TDLAS), från drönare och mark"
+    ],
+    [
+      "Ni får",
+      "Numrerad läcklista med bild, plats och datum"
+    ],
+    [
+      "Område",
+      "Hela Sverige"
+    ]
+  ]
 }
 
 export const metadata = buyerMetadata(page)
