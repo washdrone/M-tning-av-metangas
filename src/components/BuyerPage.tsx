@@ -15,7 +15,8 @@ export interface BuyerContent {
   intro: string
   cta?: string
   interest?: string
-  sections: { heading: string; paragraphs: string[]; items?: string[] }[]
+  updated?: string
+  sections: { id?: string; heading: string; paragraphs: string[]; items?: string[] }[]
   faq?: { question: string; answer: string }[]
   related: { href: string; title: string; description: string }[]
   sources?: { href: string; title: string }[]
@@ -41,7 +42,7 @@ export function BuyerPage({ page }: { page: BuyerContent }) {
     <Breadcrumbs items={[{ name: 'Hem', href: '/' }, ...(parent ? [parent] : []), { name: page.title, href: page.path }]} />
     <Hero title={page.title} subtitle={page.intro} ctaText={page.cta || 'Begär mätupplägg'} ctaHref={contact} secondaryCtaText={page.path === "/tjanster/leveranser" ? "Förstå mätmetoden" : "Se vad leveransen kan innehålla"} secondaryCtaHref={page.path === "/tjanster/leveranser" ? "/tjanster/metodik" : "/tjanster/leveranser"} />
     <IndustryImage path={({ "/tjanster/metanmatning": "/branscher/deponier", "/tjanster/ldar-inspektion": "/branscher/biogas", "/tjanster/leveranser": "/branscher/olja-gas" } as Record<string, string>)[page.path] || page.path} />
-    {page.sections.map((section, i) => <section key={section.heading} className={`section-padding ${i % 2 === 0 ? 'section-muted' : ''}`}>
+    {page.sections.map((section, i) => <section key={section.heading} id={section.id} className={`section-padding ${i % 2 === 0 ? 'section-muted' : ''}`}>
       <div className="container-narrow">
         <h2 className="text-2xl sm:text-3xl">{section.heading}</h2>
         <div className="prose-width space-y-4 mt-5 text-slate-700 leading-relaxed">
@@ -53,7 +54,7 @@ export function BuyerPage({ page }: { page: BuyerContent }) {
     {!!page.faq?.length && <FaqAccordion items={page.faq} heading="Frågor inför beställning" />}
     {!!page.sources?.length && <section className="section-padding"><div className="container-narrow">
       <h2 className="text-xl">Källor och vidare läsning</h2>
-      <p className="mt-3 text-sm text-slate-600">Text uppdaterad 10 september 2026. Kontrollera tillämplig regelversion och ert rapporteringsår inför beställning.</p>
+      <p className="mt-3 text-sm text-slate-600">Text uppdaterad {page.updated || '10 september 2026'}. Kontrollera tillämplig regelversion och ert rapporteringsår inför beställning.</p>
       <ul className="mt-4 space-y-3">{page.sources.map(source => <li key={source.href}><a href={source.href} className="text-teal-800 underline underline-offset-4">{source.title}</a></li>)}</ul>
     </div></section>}
     <section className="section-padding section-muted"><div className="container-narrow">

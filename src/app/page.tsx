@@ -29,16 +29,25 @@ export default function HomePage() {
         {[
           { title: 'Var behöver vi kontrollera?', text: 'Lokalisera förhöjda metanhalter och områden som behöver undersökas närmare.', href: '/tjanster/metanmatning', label: 'Metanmätning och kartläggning' },
           { title: 'Finns misstänkta läckor?', text: 'Avgränsa inspektionen och få en observationslista för fortsatt kontroll och uppföljning.', href: '/tjanster/ldar-inspektion', label: 'LDAR och läcksökning' },
-          { title: 'Hur stort är utsläppsflödet?', text: 'Bedöm om kvantifiering kan genomföras med koncentrationsdata, vinddata och dokumenterad beräkning.', href: '/tjanster/plymmating', label: 'Plymmätning och kvantifiering' },
+          { title: 'Hur stort är utsläppsflödet?', text: 'Vi beräknar utsläppet i kg/h från uppmätta halter och vinddata när mätförhållandena tillåter det.', href: '/tjanster/plymmating', label: 'Plymmätning och kvantifiering' },
         ].map(item => <Link key={item.href} href={item.href} className="card-surface p-6"><h3 className="text-xl">{item.title}</h3><p className="mt-3 text-slate-700">{item.text}</p><span className="mt-5 block text-teal-800 text-sm">{item.label} →</span></Link>)}
       </div>
     </div></section>
     <section className="section-padding"><div className="container-wide">
+      <h2 className="text-2xl sm:text-3xl">Vad kan EcoDrone mäta?</h2>
+      <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{[
+        { title: 'Metan med laser', text: 'Lasersensorn (TDLAS) visar var metanhalten är förhöjd.', href: '/tjanster/metanmatning', label: 'Metanmätning' },
+        { title: 'Läckor på bild', text: 'OGI-kameran gör gasläckor synliga, så att ni ser var de sitter.', href: '/tjanster/ogi-kamera', label: 'OGI-kamera' },
+        { title: 'Utsläpp i kg/h', text: 'Vi räknar om mätdata och vind till ett utsläppsflöde.', href: '/tjanster/plymmating', label: 'Plymmätning' },
+        { title: 'Fler gaser', text: 'Lustgas, VOC, svavelväte och ammoniak, efter ert behov.', href: '/tjanster/gasdetektion', label: 'Gasdetektion' },
+      ].map(item => <Link key={item.href} href={item.href} className="card-surface p-6"><h3 className="text-xl">{item.title}</h3><p className="mt-3 text-sm text-slate-700">{item.text}</p><span className="mt-5 block text-teal-800 text-sm">{item.label} →</span></Link>)}</div>
+    </div></section>
+    <section className="section-padding section-muted"><div className="container-wide">
       <h2 className="text-2xl sm:text-3xl">Mätupplägg för er anläggning</h2>
       <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{sectors.map(item => <Link key={item.href} href={item.href} className="card-surface p-6"><IndustryImage path={item.href} card sizes="(min-width: 1280px) 239px, (min-width: 1024px) calc(25vw - 81px), (min-width: 640px) calc(50vw - 84px), calc(100vw - 90px)" /><h3 className="text-xl">{item.title}</h3><p className="mt-3 text-sm text-slate-700">{item.text}</p><span className="mt-5 block text-teal-800">Se mätupplägg →</span></Link>)}</div>
       <Link className="mt-6 inline-block text-teal-800 underline" href="/branscher">Se samtliga branscher</Link>
     </div></section>
-    <section className="section-padding section-muted"><div className="container-narrow">
+    <section className="section-padding"><div className="container-narrow">
       <h2 className="text-2xl sm:text-3xl">Ett underlag som går att arbeta vidare med</h2>
       <p className="mt-5 max-w-3xl text-slate-700 leading-relaxed">Bestäm leveransen efter vem som ska använda resultatet. Driftteamet kan behöva en karta och en observationslista. Miljöansvariga kan behöva metodbeskrivning och underlag för vidare beräkning. Omfattning och format fastställs i förslaget.</p>
       <div className="mt-8 grid gap-5 sm:grid-cols-3">{[
@@ -48,7 +57,7 @@ export default function HomePage() {
       ].map(([heading,text]) => <div className="card-surface p-6" key={heading}><h3 className="text-lg">{heading}</h3><p className="mt-3 text-sm text-slate-700">{text}</p></div>)}</div>
       <div className="mt-7 flex flex-wrap gap-6"><Link href="/tjanster/leveranser" className="text-teal-800 underline">Läs om leveransens innehåll</Link><Link href="/case" className="text-teal-800 underline">Se mätuppdrag och leveranser</Link></div>
     </div></section>
-    <section className="section-padding"><div className="container-narrow">
+    <section className="section-padding section-muted"><div className="container-narrow">
       <h2 className="text-2xl sm:text-3xl">Från er fråga till ett avgränsat uppdrag</h2>
       <ol className="mt-8 grid gap-6 sm:grid-cols-3">{[
         ['1. Beskriv behovet', 'Berätta om anläggningen, platsen och vad resultatet ska användas till. Ni behöver inte välja mätteknik.'],
@@ -56,12 +65,21 @@ export default function HomePage() {
         ['3. Planera nästa steg', 'Använd mätunderlaget för vidare kontroll eller uppföljning utifrån resultatets förutsättningar.'],
       ].map(([heading,text]) => <li key={heading}><h3 className="text-lg">{heading}</h3><p className="mt-3 text-slate-700">{text}</p></li>)}</ol>
     </div></section>
-    <section className="section-padding section-muted"><div className="container-narrow">
+    <section className="section-padding"><div className="container-narrow">
       <h2 className="text-2xl sm:text-3xl">Tydligt vad som mäts och vad som beräknas</h2>
       <p className="mt-5 prose-width text-slate-700 leading-relaxed">Detektion, koncentration och utsläppsflöde besvarar olika frågor. Vind, drift och mätmetod påverkar tolkningen. Om underlaget ska användas i ett kontrollprogram behöver kraven stämmas av före beställning.</p>
       <div className="mt-7 flex flex-wrap gap-6"><Link href="/tjanster/metodik" className="text-teal-800 underline">Metod och kvalitet</Link><Link href="/compliance" className="text-teal-800 underline">Regelverk och rapporteringsbehov</Link><Link href="/blogg" className="text-teal-800 underline">Kunskapsbank om utsläppsmätning</Link></div>
     </div></section>
     <DeliveryFeature />
+    <section className="section-padding"><div className="container-narrow">
+      <h2 className="text-2xl sm:text-3xl">Bra att veta innan ni beställer</h2>
+      <ul className="mt-6 space-y-4">{[
+        ['/blogg/vad-kostar-metanmatning-dronare', 'Vad kostar metanmätning med drönare?'],
+        ['/blogg/ogi-tdlas-valja-metod', 'Ska ni välja OGI eller TDLAS?'],
+        ['/branscher/biogas#egmet', 'Vad kräver EgMet av en biogasanläggning?'],
+        ['/branscher/reningsverk', 'Hur mäts metan och lustgas på reningsverk?'],
+      ].map(([href, label]) => <li key={href}><Link href={href} className="text-teal-800 underline underline-offset-4">{label}</Link></li>)}</ul>
+    </div></section>
     <CtaBand heading="Vilken fråga behöver ni få svar på?" description="Beskriv anläggningen och ert behov. Vi hjälper er att avgränsa mätning, leverans och nästa steg." />
   </>
 }

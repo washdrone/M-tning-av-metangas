@@ -4,7 +4,7 @@ const page: BuyerContent = {
   "path": "/tjanster/metanmatning",
   "title": "Metanmätning med drönare och läcksökning",
   "description": "Hitta förhöjda metanhalter och planera rätt mätning. Läs om metod, mätförutsättningar och leveranser eller begär ett mätupplägg från EcoDrone.",
-  "intro": "Hitta områden med förhöjda metanhalter och få underlag för nästa åtgärd. EcoDrone kartlägger metan med drönare för deponier, biogasanläggningar och industri. Mätupplägget anpassas efter om ni vill söka läckor, följa upp åtgärder eller undersöka utsläppsflöden.",
+  "intro": "Hitta områden med förhöjda metanhalter och få underlag för nästa åtgärd. EcoDrone kartlägger metan med drönare för deponier, biogasanläggningar och industri. Vi söker läckor, följer upp åtgärder och beräknar utsläppsflöde i kg/h när mätförhållandena tillåter det.",
   "sections": [
     {
       "heading": "Vad behöver ni få svar på?",
@@ -14,7 +14,7 @@ const page: BuyerContent = {
       "items": [
         "Lokalisera: var finns förhöjda halter som behöver kontrolleras närmare?",
         "Följa upp: har en åtgärd förändrat mätresultatet under jämförbara förhållanden?",
-        "Kvantifiera: går det att beräkna ett utsläppsflöde med den valda metoden?",
+        "Kvantifiera: hur stort är utsläppet i kg/h?",
         "Rapportera: vilka underlag efterfrågas av er miljöansvariga eller rapportör?"
       ]
     },
@@ -52,6 +52,16 @@ const page: BuyerContent = {
     }
   ],
   "related": [
+    {
+      "href": "/blogg/vad-kostar-metanmatning-dronare",
+      "title": "Vad kostar metanmätning?",
+      "description": "Se vad som styr priset och hur ni jämför offerter."
+    },
+    {
+      "href": "/tjanster/ogi-kamera",
+      "title": "OGI-kamera på drönare",
+      "description": "Gör gasläckor synliga på bild."
+    },
     {
       "href": "/tjanster/leveranser",
       "title": "Rapport, karta och resultatlista",

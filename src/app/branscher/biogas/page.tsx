@@ -5,6 +5,7 @@ const page: BuyerContent = {
   "title": "Läcksökning av metan vid biogasanläggningar",
   "description": "Undersök metanläckor vid biogasanläggningar och få underlag för kontroll, åtgärder och uppföljning. Kontakta EcoDrone om ett anpassat mätupplägg.",
   "intro": "Misstänker ni metanläckor vid rötkammare, gaslager eller uppgradering? EcoDrone undersöker anläggningen med ett anpassat mätupplägg och redovisar var förhöjda halter har upptäckts. Resultatet ger er underlag för vidare kontroll, åtgärder och uppföljande mätning.",
+  "updated": "22 december 2026",
   "sections": [
     {
       "heading": "Ge driftteamet ett tydligt nästa steg",
@@ -23,6 +24,20 @@ const page: BuyerContent = {
       "paragraphs": [
         "Mätplanen ska skilja mellan att hitta förhöjda halter, bekräfta en komponentläcka och beräkna läckans storlek. OGI (Optical Gas Imaging) och TDLAS kan ha olika roller beroende på utrustning och mätförhållanden.",
         "En observationslista och karta ger er ett underlag att arbeta vidare med. Ansvar för komponentkontroll, reparation och eventuell uppföljningsmätning behöver vara tydligt i beställningen. En inspektion innebär inte att reparation ingår."
+      ]
+    },
+    {
+      "id": "egmet",
+      "heading": "Vad kräver EgMet av er anläggning?",
+      "paragraphs": [
+        "EgMet (Egenkontroll metanemissioner) är Avfall Sveriges och Svenskt Vattens frivilliga system för biogas- och uppgraderingsanläggningar. Anläggningar som är med söker läckor regelbundet och låter en oberoende mätkonsult mäta utsläppen.",
+        "Drönare och OGI-kamera kan hjälpa er vid den årliga genomgången av hela anläggningen. Ska resultatet användas inom EgMet: skriv det i förfrågan, så stämmer vi av metod och krav innan ni beställer."
+      ],
+      "items": [
+        "Varje månad: kontroll av utvalda punkter, i första hand av egen personal.",
+        "Varje år: noggrann läcksökning av hela anläggningen.",
+        "Minst vart tredje år: utsläppen mäts och beräknas av en extern, oberoende mätkonsult.",
+        "Inom tre månader efter mätningen: dokumentationen skickas till EgMets kansli."
       ]
     },
     {
@@ -76,6 +91,12 @@ const page: BuyerContent = {
       "href": "/tjanster/leveranser",
       "title": "Rapport, karta och resultatlista",
       "description": "Välj ett underlag som fungerar för drift, uppföljning och rapportering."
+    }
+  ],
+  "sources": [
+    {
+      "href": "https://www.avfallsverige.se/media/1lknc1xy/egmet-systembeskrivning-2025_final.pdf",
+      "title": "Avfall Sverige och Svenskt Vatten: Egenkontroll metanemissioner, systembeskrivning 2025 (PDF)"
     }
   ],
   "service": true,
