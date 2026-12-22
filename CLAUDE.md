@@ -36,3 +36,10 @@ Följ alltid `src/content-config.ts` vid skapande av nytt innehåll. Nyckelregle
 6. **Schema**: Alla `areaServed` ska använda `name: 'Sweden'`. Author-typ ska vara `Organization` (inte Person) för redaktionellt innehåll.
 7. **Intern länkning**: Använd `RelatedContent`-komponenten. Hämta relationer från `content-config.ts`.
 8. **Bloggregler**: Inga blogginlägg som duplicerar compliance- eller tjänstesidor. Varje artikel ska ha unikt djup och perspektiv.
+
+## Beslut (22 december 2026)
+
+- Bekräftad mätförmåga: metan med laser (TDLAS), OGI-kamera, kvantifiering i kg/h, lustgas, VOC, H₂S, NH₃, CO₂, CO, SO₂, NO₂/NOx, partiklar (PM2.5 och PM10), SF₆ med OGI-kamera och kalibreringsintyg i rapporten.
+- Ej bekräftat, skriv inte: priser, detektionsgränser, mätosäkerhet i siffror, kundreferenser och mätning enligt EgMets handbok.
+- Bolagsuppgifter fylls i via `COMPANY` i `src/site-config.ts` först när bolaget är beslutat.
+- Inga ortssidor. En ort får en sida först när det finns ett utfört jobb där.
