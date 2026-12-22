@@ -66,7 +66,7 @@ const page: BuyerContent = {
       "heading": "Vad kräver EgMet av er anläggning?",
       "paragraphs": [
         "EgMet (Egenkontroll metanemissioner) är Avfall Sveriges och Svenskt Vattens frivilliga system för biogas- och uppgraderingsanläggningar. Tre saker återkommer: täta egna kontroller, en noggrann läcksökning varje år och en mätning av utsläppen vart tredje år.",
-        "EcoDrone hjälper er med den årliga läcksökningen. Enligt mäthandboken från 2025 kan det vara en fördel att ta in någon utifrån, så att man inte blir hemmablind. Utsläppsmätningen vart tredje år beställer ni av en oberoende mätkonsult på Avfall Sveriges lista."
+        "EcoDrone hjälper er med den årliga läcksökningen. Enligt mäthandboken från 2025 kan det vara en fördel att ta in någon utifrån, så att man inte blir hemmablind. Vi mäter även metan med FID, huvudmetoden i EgMets mäthandbok. Utsläppsmätningen vart tredje år beställer ni av en oberoende mätkonsult på Avfall Sveriges lista."
       ],
       "items": [
         "Varje månad: kontroll av utvalda punkter, i första hand av egen personal.",
@@ -194,7 +194,7 @@ const page: BuyerContent = {
     ],
     [
       "Metoder",
-      "Gaskamera (OGI), laser (TDLAS), handinstrument"
+      "Gaskamera (OGI), laser (TDLAS), FID, handinstrument"
     ],
     [
       "Ni får",

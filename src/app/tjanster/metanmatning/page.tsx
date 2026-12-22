@@ -16,7 +16,7 @@ const page: BuyerContent = {
     ],
     [
       "Metoder",
-      "Laser (TDLAS), gaskamera (OGI), handinstrument, mätning i brunn och rör"
+      "Laser (TDLAS), gaskamera (OGI), FID, handinstrument, mätning i brunn och rör"
     ],
     [
       "Ni får",
@@ -96,7 +96,7 @@ const page: BuyerContent = {
       "id": "utan-dronare",
       "heading": "Kan ni mäta metan utan drönare?",
       "paragraphs": [
-        "Ja. Drönaren tar stora ytor och tak. På marken kommer vi närmare och mäter inne i gassystemet. Vi kombinerar dem i samma uppdrag: drönaren visar området, handinstrumentet visar punkten."
+        "Ja. Drönaren tar stora ytor och tak. På marken kommer vi närmare och mäter inne i gassystemet. Vi kombinerar dem i samma uppdrag: drönaren visar området, handinstrumentet visar punkten. Vi mäter även metan med FID, huvudmetoden i EgMets mäthandbok."
       ],
       "items": [
         "Drönare: överblick över hela deponin eller anläggningen.",
