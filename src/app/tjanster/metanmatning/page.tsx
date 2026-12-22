@@ -145,7 +145,7 @@ const page: BuyerContent = {
   "faq": [
     {
       "question": "Vad kostar en metanmätning?",
-      "answer": "Priset styrs av ytan, antalet mätpunkter, resan och om ni vill ha läcksökning, kvantifiering eller båda. Skicka plats och ungefärlig yta så får ni en offert."
+      "answer": "Läcksökning av metan kostar från 25 000 kr. Ska vi även räkna fram utsläppet i kg per timme kostar det från 50 000 kr. Priserna är exklusive moms och resa. Skicka plats och ungefärlig yta så får ni en offert."
     },
     {
       "question": "Behöver vi välja metod själva?",

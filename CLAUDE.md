@@ -41,7 +41,8 @@ Följ alltid `src/content-config.ts` vid skapande av nytt innehåll. Nyckelregle
 
 - Bekräftad mätförmåga: metan med laser (TDLAS), OGI-kamera, kvantifiering i kg/h, lustgas, VOC, H₂S, NH₃, CO₂, CO, SO₂, NO₂/NOx, partiklar (PM2.5 och PM10), SF₆ med OGI-kamera och kalibreringsintyg i rapporten. Mätning görs även utan drönare: till fots med handinstrument, i gasbrunnar och rör, och med handhållen OGI-kamera.
 - EcoDrone har FID för metan (bekräftat 22 december 2026). Det betyder inte att EcoDrone står på EgMet-listan.
-- Ej bekräftat, skriv inte: priser, detektionsgränser, mätosäkerhet i siffror, kundreferenser och mätning enligt EgMets handbok.
+- Priser: skriv bara frånpris, aldrig spann. Läcksökning av metan från 25 000 kr, med kvantifiering i kg/h från 50 000 kr, exklusive moms och resa. Lova inte vad som ingår (22 december 2026).
+- Ej bekräftat, skriv inte: andra priser, detektionsgränser, mätosäkerhet i siffror, kundreferenser och mätning enligt EgMets handbok.
 - Bolagsuppgifter fylls i via `COMPANY` i `src/site-config.ts` först när bolaget är beslutat.
 - EcoDrone tar uppdrag i hela Sverige. Länssidor (`/omraden/<län>`) byggs på egna, källbelagda uppgifter om länets anläggningar. Skriv aldrig att en anläggning är kund. Ingen sida per ort: Google Ads visar ingen mätbar sökvolym på tjänst + ort (mätt 22 december 2026).
 - En sida per sökord: startsidan äger "metanmätning" och "metanmätning drönare", `/tjanster/metanmatning` äger "mäta metangas", `/tjanster/utslappsmating-dronare` äger "utsläppsmätning luft", "emissionsmätning" och "periodisk utsläppsmätning".
