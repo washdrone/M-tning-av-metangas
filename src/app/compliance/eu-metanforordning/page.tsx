@@ -5,12 +5,27 @@ const page: BuyerContent = {
   "title": "EU:s metanförordning och LDAR – välj rätt upplägg",
   "description": "Läs om tillämpningen av EU:s metanförordning 2024/1787 och vad som behöver kontrolleras innan drönarbaserad läcksökning används i ett LDAR-program.",
   "intro": "Ska mätningen ingå i ett lagstyrt kontrollprogram? Beskriv anläggningen, komponenterna och det konkreta kravet innan metod väljs. Drönarbaserad kartläggning och föreskriven komponentinspektion är inte automatiskt samma sak.",
+  "updated": "22 december 2026",
   "sections": [
     {
       "heading": "Vilka verksamheter berörs?",
       "paragraphs": [
         "Förordning (EU) 2024/1787 gäller metanutsläpp inom de delar av olje-, fossilgas- och kolsektorn som anges i dess tillämpningsområde. Den är inte ett generellt LDAR-krav för alla deponier, biogasanläggningar eller gruvor.",
         "Kontrollera artikel 1 mot den egna verksamheten. En anläggning kan även omfattas av andra tillståndsvillkor och krav som behöver hanteras separat."
+      ]
+    },
+    {
+      "id": "gasnat",
+      "heading": "Vem kan söka läckor och mäta på ett gasnät?",
+      "paragraphs": [
+        "Gasnätets ägare eller operatör har ansvaret men kan anlita hjälp. Operatören ska ha ett program för läcksökning och reparation (LDAR), lämna det till Naturvårdsverket och redovisa metanutsläppen varje år.",
+        "EcoDrone kan söka läckor med drönare, handinstrument och OGI-kamera och ta fram mätdata till er redovisning. Innan ni beställer behöver metoden stämmas av mot ert LDAR-program. Rapporten ska dessutom granskas av en oberoende kontrollör, och den rollen har inte EcoDrone."
+      ],
+      "items": [
+        "Första försöket att laga en läcka: inom 5 dagar.",
+        "Färdig reparation: inom 30 dagar.",
+        "Hinner ni inte: meddela Naturvårdsverket inom 12 dagar från att läckan hittades.",
+        "Årsrapport: senast den 31 maj för anläggningar ni själva kontrollerar."
       ]
     },
     {
@@ -63,6 +78,10 @@ const page: BuyerContent = {
     {
       "href": "https://eur-lex.europa.eu/eli/reg/2024/1787/oj/eng",
       "title": "Förordning (EU) 2024/1787 – särskilt artikel 1, artikel 14 och bilaga I"
+    },
+    {
+      "href": "https://www.naturvardsverket.se/vagledning-och-stod/luft-och-klimat/utslapp-av-metan-fran-energisektorn/verksamheter-gasnat",
+      "title": "Naturvårdsverket: Verksamheter som driver gasnät"
     }
   ],
   "interest": "ldar"

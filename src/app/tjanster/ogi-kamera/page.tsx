@@ -108,6 +108,11 @@ const faqItems = [
       'Drönarmonterad OGI ger åtkomst till svårtillgängliga komponenter utan ställning, skylift eller kranarbete. Drönaren kan inspektera fackelstackar, rörbryggor, kolonntoppar och tankytor som annars kräver kostsam och tidskrävande åtkomstlösning. Flygperspektivet ger dessutom bredare överblick som kan avslöja läckor som missas från marknivå.',
   },
   {
+    question: 'Kan ni använda OGI-kameran utan drönare?',
+    answer:
+      'Ja. Med handhållen OGI-kamera undersöker vi ventiler, flänsar och kopplingar på nära håll. Det passar inomhus, där drönaren inte kommer åt och när en misstänkt läcka ska bekräftas.',
+  },
+  {
     question: 'Kan OGI-kameran kvantifiera gasläckor?',
     answer:
       'Standard OGI ger kvalitativ detektion – den visar var en läcka finns men inte dess exakta storlek. För kvantifiering kombinerar vi OGI-detektionen med TDLAS-mätning nedvinds eller använder kalibrerad OGI (qOGI) för uppskattade emissionsflöden. Vi rekommenderar alltid kvantitativ uppföljning av de mest signifikanta läckorna.',

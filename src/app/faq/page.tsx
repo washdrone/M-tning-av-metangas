@@ -29,6 +29,10 @@ const faqItems = [
     answer: 'EcoDrone mäter primärt metan (CH₄) med TDLAS-sensorer, och kan även mäta lustgas (N₂O), koldioxid (CO₂), flyktiga organiska ämnen (VOC), svavelväte (H₂S) och ammoniak (NH₃). Vi klargör sensorkapacitet vid uppdragsplaneringen.',
   },
   {
+    question: 'Mäter ni även utan drönare?',
+    answer: 'Ja. Vi mäter till fots med handinstrument, i gasbrunnar och rör, och med handhållen OGI-kamera. Drönaren ger överblick över stora ytor, och mätningen på marken visar var läckan sitter.',
+  },
+  {
     question: 'Hur exakt är drönarbaserad gasmätning?',
     answer: 'TDLAS-baserade sensorer ger hög precision med dokumenterad mätosäkerhet som redovisas i varje rapport. Exakt osäkerhet beror på vädret, sensor och flygmönster, och vi anger alltid vad resultaten kan användas till.',
   },

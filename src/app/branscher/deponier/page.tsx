@@ -4,7 +4,7 @@ const page: BuyerContent = {
   "path": "/branscher/deponier",
   "title": "Metanmätning på deponier med drönare",
   "description": "Kartlägg förhöjda metanhalter på deponier. Få kartor och rapport för kontroll och uppföljning. Beskriv er anläggning för ett anpassat mätupplägg.",
-  "intro": "Få en bild av var metanhalterna är förhöjda över deponin. EcoDrone kartlägger området med drönare och redovisar resultat i kartor och rapport. Upplägget anpassas efter om ni vill undersöka misstänkta läckor, följa upp åtgärder eller ta fram underlag för fortsatt utsläppsbedömning.",
+  "intro": "Få en bild av var metanhalterna är förhöjda över deponin. EcoDrone mäter med drönare, till fots och i gasbrunnar, och redovisar resultatet i kartor och rapport. Upplägget anpassas efter om ni vill undersöka misstänkta läckor, följa upp åtgärder eller ta fram underlag för fortsatt utsläppsbedömning.",
   "updated": "22 december 2026",
   "sections": [
     {
@@ -35,6 +35,28 @@ const page: BuyerContent = {
       "items": [
         "Varje månad: uttaget av metan, koldioxid och syre.",
         "Var sjätte månad: hur effektivt gasutvinningssystemet är."
+      ]
+    },
+    {
+      "id": "fackla",
+      "heading": "Gasfacklan brinner dåligt. Finns det gas kvar?",
+      "paragraphs": [
+        "Ta reda på det innan ni byter eller stänger gassystemet. En fackla som brinner dåligt betyder inte säkert att gasen är slut. Luft kan ha läckt in i deponin och spätt ut gasen, eller så kan en brunn eller ledning vara skadad.",
+        "EcoDrone mäter gashalter i brunnar och rör och söker läckor över deponins yta. Tillsammans med flödesdata från ert gassystem ger det ett underlag för beslutet. Bildas det för lite gas för att samla in kan metanoxidation vara ett alternativ: bakterier i täckskiktet omvandlar då metan till koldioxid."
+      ],
+      "items": [
+        "Metan, koldioxid och syre i varje brunn. Mycket syre tyder på att luft läcker in.",
+        "Gasflödet från brunnarna till facklan.",
+        "Läckor i täckning, brunnar och ledningar.",
+        "Flera mättillfällen, eftersom utsläppen varierar med bland annat väder."
+      ]
+    },
+    {
+      "id": "bygga",
+      "heading": "Ska ni bygga nära en gammal deponi?",
+      "paragraphs": [
+        "Undersök deponigasen tidigt. Gasen kan röra sig utanför deponin, till exempel längs ledningsgravar, och samlas i brunnar och dåligt ventilerade utrymmen. Metan kan explodera och gasen kan orsaka kvävning.",
+        "EcoDrone kan mäta gas vid markytan, i brunnar och i gasrör som redan finns i marken. Riskbedömningen för bygget görs av en miljökonsult eller geotekniker i dialog med kommunen. Statens geotekniska institut avråder normalt från bostäder på en deponi."
       ]
     },
     {
@@ -99,6 +121,18 @@ const page: BuyerContent = {
       "title": "Naturvårdsverkets föreskrifter NFS 2004:10, 42 §"
     },
     {
+      "href": "https://www.sgi.se/vara-expertomraden/fororenade-omraden/deponier",
+      "title": "Statens geotekniska institut: Deponier"
+    },
+    {
+      "href": "https://www.sysav.se/media/pr1iyt4a/m%C3%A4tmetoder-f%C3%B6r-ytemissioner-av-deponigas.pdf",
+      "title": "Mätmetoder för ytemissioner av deponigas, fallstudie på Filborna (PDF)"
+    },
+    {
+      "href": "https://www.lu.se/lup/publication/8626185",
+      "title": "Lunds universitet: Deponigas, mätmetoder och passiva gashanteringssystem"
+    },
+    {
       "href": "https://data.riksdagen.se/dokument/sfs-2001-512.text",
       "title": "Förordning (2001:512) om deponering av avfall, 30 §"
     }
@@ -106,7 +140,7 @@ const page: BuyerContent = {
   "faq": [
     {
       "question": "Hur hittar man metanläckor på en deponi?",
-      "answer": "Börja med en översikt från drönare som visar var halterna är förhöjda. Kontrollera sedan de områdena på marken för att hitta orsaken, till exempel i täckningen eller vid en gasbrunn."
+      "answer": "Börja med en översikt från drönare som visar var halterna är förhöjda. Gå sedan över de områdena till fots med handinstrument för att hitta orsaken, till exempel i täckningen eller vid en gasbrunn. EcoDrone gör båda delarna."
     },
     {
       "question": "Kan hela deponin undersökas?",

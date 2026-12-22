@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/tjanster/utslappsmating-dronare`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/metanmatning`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/ldar-inspektion`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/tjanster/ogi-kamera`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/tjanster/ogi-kamera`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/plymmating`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/tjanster/vaxthusgasmatning`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/tjanster/gasdetektion`, changeFrequency: 'monthly', priority: 0.7 },
@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Compliance – hubbsida
     { url: `${baseUrl}/compliance`, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/compliance/csrd`, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/compliance/eu-metanforordning`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/compliance/eu-metanforordning`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/compliance/ogmp`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/compliance/miljorapportering`, changeFrequency: 'monthly', priority: 0.8 },
 
@@ -49,7 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Övrigt
     { url: `${baseUrl}/ordlista`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${baseUrl}/om-oss`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/om-oss`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/kontakt`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/faq`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/case`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.6 },

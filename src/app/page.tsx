@@ -37,10 +37,11 @@ export default function HomePage() {
       <h2 className="text-2xl sm:text-3xl">Vad kan EcoDrone mäta?</h2>
       <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">{[
         { title: 'Metan med laser', text: 'Lasersensorn (TDLAS) visar var metanhalten är förhöjd.', href: '/tjanster/metanmatning', label: 'Metanmätning' },
-        { title: 'Läckor på bild', text: 'OGI-kameran gör gasläckor synliga, så att ni ser var de sitter.', href: '/tjanster/ogi-kamera', label: 'OGI-kamera' },
+        { title: 'Läckor på bild', text: 'OGI-kameran gör gasläckor synliga, från drönare eller i handen.', href: '/tjanster/ogi-kamera', label: 'OGI-kamera' },
         { title: 'Utsläpp i kg/h', text: 'Vi räknar om mätdata och vind till ett utsläppsflöde.', href: '/tjanster/plymmating', label: 'Plymmätning' },
         { title: 'Fler gaser', text: 'Lustgas, VOC, svavelväte och ammoniak, efter ert behov.', href: '/tjanster/gasdetektion', label: 'Gasdetektion' },
       ].map(item => <Link key={item.href} href={item.href} className="card-surface p-6"><h3 className="text-xl">{item.title}</h3><p className="mt-3 text-sm text-slate-700">{item.text}</p><span className="mt-5 block text-teal-800 text-sm">{item.label} →</span></Link>)}</div>
+      <p className="mt-8 max-w-3xl text-slate-700 leading-relaxed">Vi mäter också utan drönare: till fots med handinstrument, i gasbrunnar och rör, och med handhållen OGI-kamera. <Link href="/tjanster/metanmatning#utan-dronare" className="text-teal-800 underline underline-offset-4">Så väljer vi sätt att mäta</Link></p>
     </div></section>
     <section className="section-padding section-muted"><div className="container-wide">
       <h2 className="text-2xl sm:text-3xl">Mätupplägg för er anläggning</h2>
@@ -76,6 +77,8 @@ export default function HomePage() {
       <ul className="mt-6 space-y-4">{[
         ['/blogg/vad-kostar-metanmatning-dronare', 'Vad kostar metanmätning med drönare?'],
         ['/blogg/ogi-tdlas-valja-metod', 'Ska ni välja OGI eller TDLAS?'],
+        ['/branscher/deponier#fackla', 'Gasfacklan brinner dåligt. Finns det gas kvar i deponin?'],
+        ['/branscher/biogas#miljotillstand', 'Kräver ert miljötillstånd läcksökning av metan?'],
         ['/branscher/biogas#egmet', 'Vad kräver EgMet av en biogasanläggning?'],
         ['/branscher/reningsverk', 'Hur mäts metan och lustgas på reningsverk?'],
       ].map(([href, label]) => <li key={href}><Link href={href} className="text-teal-800 underline underline-offset-4">{label}</Link></li>)}</ul>

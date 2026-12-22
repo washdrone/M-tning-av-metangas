@@ -4,7 +4,7 @@ const page: BuyerContent = {
   "path": "/om-oss",
   "title": "Om EcoDrone – drönarbaserad utsläppsmätning",
   "description": "EcoDrone erbjuder drönarbaserad utsläppsmätning för anläggningar och industri i Sverige. Läs om inriktningen och kontakta oss om ert mätbehov.",
-  "intro": "EcoDrone erbjuder drönarbaserad utsläppsmätning för anläggningar och industri i Sverige. Målet är att göra mätresultaten användbara för kontroll, åtgärdsplanering och uppföljning.",
+  "intro": "EcoDrone mäter utsläpp från anläggningar och industri i hela Sverige, med drönare och från marken. Målet är att göra mätresultaten användbara för kontroll, åtgärdsplanering och uppföljning.",
   "sections": [
     {
       "heading": "Vilka behov arbetar vi med?",

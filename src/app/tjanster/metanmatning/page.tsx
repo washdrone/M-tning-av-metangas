@@ -4,7 +4,7 @@ const page: BuyerContent = {
   "path": "/tjanster/metanmatning",
   "title": "Metanmätning med drönare och läcksökning",
   "description": "Hitta förhöjda metanhalter och planera rätt mätning. Läs om metod, mätförutsättningar och leveranser eller begär ett mätupplägg från EcoDrone.",
-  "intro": "Hitta områden med förhöjda metanhalter och få underlag för nästa åtgärd. EcoDrone kartlägger metan med drönare för deponier, biogasanläggningar och industri. Vi söker läckor, följer upp åtgärder och beräknar utsläppsflöde i kg/h när mätförhållandena tillåter det.",
+  "intro": "Hitta områden med förhöjda metanhalter och få underlag för nästa åtgärd. EcoDrone mäter metan med drönare, till fots och i gasbrunnar, för deponier, biogasanläggningar och industri. Vi söker läckor, följer upp åtgärder och beräknar utsläppsflöde i kg/h när mätförhållandena tillåter det.",
   "sections": [
     {
       "heading": "Vad behöver ni få svar på?",
@@ -16,6 +16,19 @@ const page: BuyerContent = {
         "Följa upp: har en åtgärd förändrat mätresultatet under jämförbara förhållanden?",
         "Kvantifiera: hur stort är utsläppet i kg/h?",
         "Rapportera: vilka underlag efterfrågas av er miljöansvariga eller rapportör?"
+      ]
+    },
+    {
+      "id": "utan-dronare",
+      "heading": "Kan ni mäta metan utan drönare?",
+      "paragraphs": [
+        "Ja. Drönaren passar för stora ytor och svåråtkomliga delar. På marken kommer vi närmare och kan mäta inne i gassystemet. Ofta ger en kombination det säkraste svaret."
+      ],
+      "items": [
+        "Drönare: överblick över hela deponin eller anläggningen.",
+        "Till fots med handinstrument: hittar läckan i täckning, kopplingar och ventiler.",
+        "I gasbrunnar och rör: visar vilka gashalter som finns i systemet.",
+        "Handhållen OGI-kamera: gör läckan synlig på bild nära utrustningen."
       ]
     },
     {
@@ -41,7 +54,7 @@ const page: BuyerContent = {
       "heading": "Vilka förutsättningar påverkar resultatet?",
       "paragraphs": [
         "Vind, bakgrundshalter, åtkomst, anläggningens drift och sensorns egenskaper påverkar vad mätningen kan visa. Platser som inte kan undersökas behöver framgå. Frånvaro av ett detekterat utslag bevisar inte att en anläggning är läckfri.",
-        "Beskriv kända utsläppspunkter, områdets storlek, driftläge och säkerhetszoner inför planeringen. Om frågan kräver komponentnära kontroll kan markbaserad komplettering behövas."
+        "Beskriv kända utsläppspunkter, områdets storlek, driftläge och säkerhetszoner inför planeringen. Kräver frågan kontroll nära utrustningen kompletterar vi med mätning från marken."
       ]
     },
     {
