@@ -11,7 +11,7 @@ import { OG_IMAGE } from '@/site-config'
 export const metadata: Metadata = {
   title: 'Branscher vi mäter utsläpp åt',
   description:
-    'Drönarbaserad utsläppsmätning för deponier, biogas, reningsverk, olja & gas, gruvor och hamnar. EcoDrone levererar mätmätunderlag anpassat till ett avtalat rapporteringsändamål.',
+    'Vi mäter metan och andra utsläpp på deponier, biogasanläggningar, reningsverk, raffinaderier, gruvor och i hamnar. Se upplägget för er anläggning.',
   alternates: { canonical: '/branscher' },
   openGraph: {
     images: [OG_IMAGE],

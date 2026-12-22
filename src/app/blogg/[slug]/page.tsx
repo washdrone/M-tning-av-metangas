@@ -43,9 +43,11 @@ function countWords(text: string): number {
   return text.split(/\s+/).filter(Boolean).length
 }
 
-/** Renderar **fet text** i ett textavsnitt som <strong>-element. */
+/** Renderar **fet text** och [interna länkar](/adress) i ett textavsnitt som <strong>-element. */
 function renderBold(text: string, strongClass: string) {
-  return text.split(/(\*\*[^*]+\*\*)/g).map((part, j) => {
+  return text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\(\/[^)]+\))/g).map((part, j) => {
+    const link = part.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/)
+    if (link) return <Link key={j} href={link[2]} className="text-teal-800 underline underline-offset-4">{link[1]}</Link>
     if (part.startsWith('**') && part.endsWith('**')) {
       return <strong key={j} className={strongClass}>{part.slice(2, -2)}</strong>
     }

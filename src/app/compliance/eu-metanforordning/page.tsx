@@ -30,10 +30,12 @@ const page: BuyerContent = {
         "EcoDrone kan söka läckor med drönare, handinstrument och OGI-kamera och ta fram mätdata till er redovisning. Innan ni beställer behöver metoden stämmas av mot ert LDAR-program. Rapporten ska dessutom granskas av en oberoende kontrollör, och den rollen har inte EcoDrone."
       ],
       "items": [
+        "Nytt gasnät: lämna LDAR-programmet till Naturvårdsverket inom sex månader från start.",
         "Första försöket att laga en läcka: inom 5 dagar.",
         "Färdig reparation: inom 30 dagar.",
         "Hinner ni inte: meddela Naturvårdsverket inom 12 dagar från att läckan hittades.",
-        "Årsrapport: senast den 31 maj för anläggningar ni själva kontrollerar."
+        "Årsrapport: senast den 31 maj för anläggningar ni själva kontrollerar.",
+        "Anläggningar som ni inte kontrollerar: första rapporten senast den 5 augusti 2028, därefter den 31 maj varje år."
       ]
     },
     {
@@ -83,8 +85,14 @@ const page: BuyerContent = {
     }
   ],
   "sources": [
-    {"href": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/", "title": "EU:s ministerråd: ändringar i metanförordningen, 10 december 2026"},
-    {"href": "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en", "title": "EU-kommissionen: metanutsläpp"},
+    {
+      "href": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+      "title": "EU:s ministerråd: ändringar i metanförordningen, 10 december 2026"
+    },
+    {
+      "href": "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en",
+      "title": "EU-kommissionen: metanutsläpp"
+    },
     {
       "href": "https://eur-lex.europa.eu/eli/reg/2024/1787/oj/eng",
       "title": "Förordning (EU) 2024/1787 – särskilt artikel 1, artikel 14 och bilaga I"

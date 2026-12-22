@@ -69,9 +69,22 @@ const page: BuyerContent = {
     },
     {
       "id": "vaxthusgas",
-      "heading": "Är metan en växthusgas?",
+      "heading": "Varför är metan dåligt för miljön?",
       "paragraphs": [
-        "Ja. Naturvårdsverket räknar med att ett ton metan påverkar klimatet lika mycket som 28 ton koldioxid under hundra år. Metan försvinner samtidigt ur atmosfären på ungefär 8–10 år, enligt SMHI. En lagad läcka ger därför effekt snabbt."
+        "Metan är en stark växthusgas. Naturvårdsverket räknar med att ett ton metan påverkar klimatet lika mycket som 28 ton koldioxid under hundra år. Metan försvinner samtidigt ur atmosfären på ungefär 8–10 år, enligt SMHI. En lagad läcka ger därför effekt snabbt."
+      ]
+    },
+    {
+      "id": "forbranning",
+      "heading": "Vad händer när metan förbränns i luft?",
+      "paragraphs": [
+        "Metan och syre blir koldioxid och vatten, och det frigörs värme. Koldioxid värmer klimatet mindre än metan. Därför facklas gas från deponier och biogasanläggningar när den inte går att använda."
+      ],
+      "links": [
+        {
+          "href": "/branscher/deponier#fackla",
+          "label": "När gasfacklan brinner dåligt"
+        }
       ]
     },
     {

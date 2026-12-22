@@ -42,8 +42,8 @@ export default function BloggPage() {
             Ska ni beställa en mätning, tolka en rapport eller följa upp en misstänkt läcka?
             Här får ni praktiska svar för deponier, biogasanläggningar och andra verksamheter med behov av metanmätning.
           </p>
-          <Link href="/blogg/hur-dronarbaserad-metanmatning-fungerar" className="mt-6 inline-block font-semibold text-teal-800 underline underline-offset-4">
-            Ny inför mätning? Börja med vår guide steg för steg →
+          <Link href="/tjanster/metanmatning-dronare" className="mt-6 inline-block font-semibold text-teal-800 underline underline-offset-4">
+            Så går en metanmätning med drönare till →
           </Link>
           <nav aria-label="Kunskapsbankens ämnen" className="mt-8 flex flex-wrap gap-3">
             {categories.map((category) => (

@@ -9,37 +9,38 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: baseUrl, lastModified: '2026-12-22', changeFrequency: 'weekly', priority: 1.0 },
 
     // Tjänster – hubbsida
-    { url: `${baseUrl}/tjanster`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/tjanster`, lastModified: '2026-12-22', changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/tjanster/utslappsmating-dronare`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/metanmatning`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/tjanster/metanmatning-dronare`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/ldar-inspektion`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/ogi-kamera`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/plymmating`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/tjanster/vaxthusgasmatning`, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/tjanster/gasdetektion`, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/tjanster/luftkvalitet`, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/tjanster/leveranser`, changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${baseUrl}/tjanster/metodik`, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/tjanster/vaxthusgasmatning`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/tjanster/gasdetektion`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/tjanster/luftkvalitet`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/tjanster/leveranser`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/tjanster/metodik`, lastModified: '2026-09-10', changeFrequency: 'monthly', priority: 0.6 },
 
     // Branscher – hubbsida
     { url: `${baseUrl}/branscher`, lastModified: '2026-12-22', changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/branscher/deponier`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/branscher/biogas`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/branscher/reningsverk`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/branscher/olja-gas`, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/branscher/gruva`, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/branscher/hamnar`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/branscher/olja-gas`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/branscher/gruva`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/branscher/hamnar`, lastModified: '2026-09-11', changeFrequency: 'monthly', priority: 0.7 },
 
     // Compliance – hubbsida
-    { url: `${baseUrl}/compliance`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/compliance/csrd`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/compliance`, lastModified: '2026-09-10', changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/compliance/csrd`, lastModified: '2026-09-10', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/compliance/eu-metanforordning`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/compliance/ogmp`, changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/compliance/miljorapportering`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/compliance/ogmp`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/compliance/miljorapportering`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
 
     // Blogg – artiklarna hämtas från posts.ts så att sitemap aldrig
     // driftar mot faktiskt publicerade inlägg
-    { url: `${baseUrl}/blogg`, changeFrequency: 'weekly', priority: 0.7 },
+    { url: `${baseUrl}/blogg`, lastModified: '2026-12-22', changeFrequency: 'weekly', priority: 0.7 },
     ...blogPosts.map((post) => ({
       url: `${baseUrl}/blogg/${post.slug}`,
       lastModified: post.dateModified,
@@ -63,9 +64,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Övrigt
     { url: `${baseUrl}/ordlista`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/om-oss`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/kontakt`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/kontakt`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
     { url: `${baseUrl}/faq`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.6 },
     { url: `${baseUrl}/case`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${baseUrl}/integritetspolicy`, changeFrequency: 'yearly', priority: 0.3 },
+    { url: `${baseUrl}/integritetspolicy`, lastModified: '2026-12-22', changeFrequency: 'yearly', priority: 0.3 },
   ]
 }

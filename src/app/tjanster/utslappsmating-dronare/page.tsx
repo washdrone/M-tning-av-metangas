@@ -11,6 +11,10 @@ const page: BuyerContent = {
       "Emissionsmätning av diffusa utsläpp till luft"
     ],
     [
+      "Skorsten",
+      "Tillsammans med ackrediterat laboratorium"
+    ],
+    [
       "Mäter",
       "Metan, lustgas, VOC, H₂S, NH₃, CO₂, CO, SO₂, NOₓ, partiklar, SF₆"
     ],
@@ -55,7 +59,7 @@ const page: BuyerContent = {
           ],
           [
             "Görs av",
-            "Ackrediterat laboratorium",
+            "Ackrediterat laboratorium, som vi tar in som partner",
             "EcoDrone"
           ],
           [
@@ -146,13 +150,19 @@ const page: BuyerContent = {
           "href": "/branscher/biogas#egmet",
           "label": "Vad EgMet kräver"
         }
+      ],
+      "items": [
+        "Hur ofta: läs villkoren i tillståndet och kontrollprogrammet.",
+        "Vad: samma källor och samma metod varje gång.",
+        "Efteråt: jämför med förra mätningen och skriv vad som ändrats i driften."
       ]
     },
     {
       "id": "ackrediterad",
       "heading": "Måste mätningen göras av ett ackrediterat laboratorium?",
       "paragraphs": [
-        "Ibland. Står det i villkoret att mätningen ska vara ackrediterad, vilket är vanligt för skorstenar, anlitar ni ett laboratorium ur Swedacs register. Står det inget om ackreditering, eller gäller frågan diffusa utsläpp och läckor, kan EcoDrone göra mätningen. Är ni osäkra avgör er tillsynsmyndighet."
+        "Ibland. Står det i villkoret att mätningen ska vara ackrediterad, vilket är vanligt för skorstenar, tar vi in ett ackrediterat laboratorium som partner. Laboratoriet gör mätningen i kanalen och svarar för den.",
+        "Står det inget om ackreditering, eller gäller frågan diffusa utsläpp och läckor, gör EcoDrone mätningen. Är ni osäkra avgör er tillsynsmyndighet."
       ],
       "links": [
         {
@@ -175,6 +185,23 @@ const page: BuyerContent = {
         "2. Ni får en mätplan med ytor, metod och tid.",
         "3. Vi mäter från luften och från marken och loggar vind och väder.",
         "4. Ni får karta, resultat per källa och rapport med osäkerhet och kalibreringsintyg."
+      ]
+    },
+    {
+      "id": "dronare",
+      "heading": "Hur fungerar utsläppsmätning med drönare?",
+      "paragraphs": [
+        "Drönaren bär en gassensor och flyger ett bestämt mönster över området. Varje mätvärde får position och tid. Resultatet blir en karta som visar var halterna är förhöjda. Drönaren passar för ytor, tankar och tak. Nära en ventil eller i ett rör mäter vi från marken."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/metanmatning-dronare",
+          "label": "Metanmätning med drönare"
+        },
+        {
+          "href": "/tjanster/gasdetektion",
+          "label": "Gasmätning med drönare"
+        }
       ]
     },
     {
@@ -203,11 +230,7 @@ const page: BuyerContent = {
   "faq": [
     {
       "question": "Vad kostar en utsläppsmätning?",
-      "answer": "Det beror på ytan, antalet gaser, resan och om ni vill ha halter eller mängd per timme. Skicka plats och vad ni ska mäta så får ni en offert."
-    },
-    {
-      "question": "Hur fungerar utsläppsmätning med drönare?",
-      "answer": "Drönaren bär en gassensor och flyger ett bestämt mönster över området. Varje mätvärde får position och tid. Resultatet blir en karta som visar var halterna är förhöjda."
+      "answer": "Gäller det metan kostar läcksökning från 25 000 kr, exklusive moms och resa. För andra gaser styr ytan, antalet ämnen och resan. Skicka plats och vad ni ska mäta så får ni en offert."
     },
     {
       "question": "Kan ni mäta i dåligt väder?",

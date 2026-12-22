@@ -3,7 +3,7 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 const page: BuyerContent = {
   "path": "/branscher/biogas",
   "title": "Metanmätning och läcksökning på biogasanläggningar",
-  "description": "Årlig läcksökning av metan på biogasanläggningar med gaskamera, laser och handinstrument. Ni får en läcklista för drift, egenkontroll och EgMet.",
+  "description": "Läcksökning och metanmätning på biogasanläggningar, från 25 000 kr. Se var det läcker, vad EgMet kräver varje år och vad ni får.",
   "intro": "EcoDrone söker igenom hela biogasanläggningen efter metanläckor: rötkammare, gaslager, rörbryggor och uppgradering. Gaskameran visar läckan på bild, lasern når tak och höga delar och handinstrumentet pekar ut punkten. Ni får en läcklista att åtgärda efter.",
   "updated": "22 december 2026",
   "sections": [
@@ -49,9 +49,9 @@ const page: BuyerContent = {
       }
     },
     {
-      "heading": "Hur går läcksökningen till?",
+      "heading": "Hur hittar man läckor på en biogasanläggning?",
       "paragraphs": [
-        "Mätningen planeras utifrån er drift. Vi följer era säkerhetszoner och går igenom dem med er innan vi börjar."
+        "Gå igenom gassystemet del för del med gaskamera, laser och handinstrument, och bekräfta varje träff på nära håll. Vi planerar efter er drift och går igenom säkerhetszonerna med er innan vi börjar."
       ],
       "items": [
         "1. Vi går igenom gassystemet på ritning och bestämmer ordningen.",
@@ -59,7 +59,8 @@ const page: BuyerContent = {
         "3. Vi bekräftar varje misstänkt läcka från marken.",
         "4. Ni får läcklistan med bild, plats och uppmätt halt.",
         "5. När ni har tätat mäter vi samma punkter igen om ni vill."
-      ]
+      ],
+      "id": "hitta"
     },
     {
       "id": "egmet",
@@ -72,7 +73,8 @@ const page: BuyerContent = {
         "Varje månad: kontroll av utvalda punkter, i första hand av egen personal.",
         "Varje år: noggrann läcksökning av hela anläggningen.",
         "Minst vart tredje år: utsläppen mäts och beräknas av en extern, oberoende mätkonsult.",
-        "Inom tre månader efter mätningen: dokumentationen skickas till EgMets kansli."
+        "Inom tre månader efter mätningen: dokumentationen skickas till EgMets kansli.",
+        "Inför besöket: ta fram ritning på gassystemet, förra läcklistan och vad som har åtgärdats."
       ],
       "links": [
         {
@@ -117,6 +119,12 @@ const page: BuyerContent = {
         "Kända läckor och tidigare resultat.",
         "Om villkor, kontrollprogram eller EgMet styr kontrollen.",
         "Önskad tid och kontaktperson på plats."
+      ],
+      "links": [
+        {
+          "href": "/blogg/vad-kostar-metanmatning-dronare",
+          "label": "Vad kostar metanmätning?"
+        }
       ]
     }
   ],
@@ -142,9 +150,9 @@ const page: BuyerContent = {
       "description": "Laboratorium, mätkonsult eller drönare: vem gör vad?"
     },
     {
-      "href": "/tjanster/ldar-inspektion",
-      "title": "LDAR och läcksökning",
-      "description": "För industri och gasanläggningar."
+      "href": "/blogg/vad-kostar-metanmatning-dronare",
+      "title": "Vad kostar metanmätning?",
+      "description": "Frånpriser och vad som styr dem."
     },
     {
       "href": "/tjanster/leveranser",
@@ -199,6 +207,10 @@ const page: BuyerContent = {
     [
       "Ni får",
       "Läcklista med bild, plats och halt, samt rapport"
+    ],
+    [
+      "Pris",
+      "Läcksökning från 25 000 kr, exklusive moms och resa"
     ],
     [
       "Område",

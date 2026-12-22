@@ -5,8 +5,8 @@ const page: BuyerContent = {
   "interest": "metan",
   "updated": "22 december 2026",
   "service": true,
-  "title": "Metanmätning i Göteborg och Västra Götaland",
-  "description": "Vi mäter metan, lustgas och gasläckor i Göteborg, Borås, Skaraborg och hela Västra Götaland. För deponier, reningsverk, biogas och industri.",
+  "title": "Metanmätning och emissionsmätning i Göteborg",
+  "description": "Metanmätning, läcksökning och emissionsmätning i Göteborg och Västra Götaland. Vi utgår från Göteborg och mäter på deponier, biogas, reningsverk och industri.",
   "intro": "EcoDrone har sin bas i Göteborg. Härifrån når vi reningsverk, deponier, raffinaderier och gårdsanläggningar i länet utan långa resor.",
   "image": "/branscher/olja-gas",
   "sections": [
@@ -15,6 +15,23 @@ const page: BuyerContent = {
       "paragraphs": [
         "Västra Götaland har 52 biogasanläggningar, flest i landet. De gav 463 GWh under 2025, en ökning med 92 GWh på ett år. Till det kommer hamnen, raffinaderierna och den kemiska industrin på västkusten.",
         "I Göteborg ligger också Tagene, en av de deponier som redovisas i Naturvårdsverkets utsläppsregister."
+      ]
+    },
+    {
+      "id": "emissionsmatning",
+      "heading": "Gör ni emissionsmätning i Göteborg?",
+      "paragraphs": [
+        "Ja. Diffusa utsläpp från ytor, tankar, bassänger och läckor mäter vi själva. Ska mätningen göras i en skorsten av ett ackrediterat laboratorium tar vi in ett som partner."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/utslappsmating-dronare",
+          "label": "Emissionsmätning: skorsten eller diffusa utsläpp"
+        },
+        {
+          "href": "/blogg/vad-kostar-metanmatning-dronare",
+          "label": "Vad kostar metanmätning?"
+        }
       ]
     },
     {

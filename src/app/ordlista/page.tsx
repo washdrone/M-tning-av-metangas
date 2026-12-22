@@ -86,9 +86,7 @@ const terms: GlossaryTerm[] = [
     id: 'emissionsmatning',
     term: 'Emissionsmätning (utsläppsmätning)',
     definition:
-      'Emissionsmätning är mätning av vad en verksamhet släpper ut till luft, som halt eller som mängd per timme.',
-    context:
-      'Utsläpp från en skorsten mäts oftast i kanalen. Diffusa utsläpp från ytor, tankar och rör kräver andra metoder, till exempel mätning från drönare.',
+      'Emissionsmätning är mätning av vad en verksamhet släpper ut till luft.',
     links: [{ label: 'Vad är emissionsmätning?', href: '/tjanster/utslappsmating-dronare#emissionsmatning' }],
   },
   {
@@ -130,13 +128,8 @@ const terms: GlossaryTerm[] = [
     id: 'ldar',
     term: 'LDAR (Leak Detection and Repair)',
     definition:
-      'LDAR är ett systematiskt arbetssätt för att detektera, kvantifiera, reparera och följa upp gasläckor i industrianläggningar. Ett LDAR-program omfattar återkommande inspektioner, dokumentation av funna läckor och verifiering av att reparationer haft effekt.',
-    context:
-      'EU:s metanförordning gör LDAR obligatoriskt för energisektorn med fastställda inspektionsintervall. LDAR-inspektioner utförs bland annat med OGI-kameror och TDLAS-sensorer.',
-    links: [
-      { label: 'LDAR och läcksökning', href: '/tjanster/ldar-inspektion' },
-      { label: 'EU:s metanförordning', href: '/compliance/eu-metanforordning' },
-    ],
+      'LDAR betyder att hitta gasläckor, laga dem och kontrollera att de är täta.',
+    links: [{ label: 'LDAR och läcksökning av gas', href: '/tjanster/ldar-inspektion' }],
   },
   {
     id: 'lustgas',
@@ -189,10 +182,8 @@ const terms: GlossaryTerm[] = [
     id: 'plymmatning',
     term: 'Plymmätning (massbalansmetod)',
     definition:
-      'Plymmätning är en metod där gaskoncentrationer mäts i ett tvärsnitt nedvinds om en anläggning och kombineras med vinddata för att beräkna det totala utsläppsflödet, vanligen i kg per timme. Metoden kallas även massbalans- eller flux wall-mätning.',
-    context:
-      'Plymmätning fångar anläggningens samlade utsläpp inklusive källor som är svåra att hitta individuellt, och används bland annat för mätbaserad verifiering enligt OGMP 2.0 nivå 5.',
-    links: [{ label: 'Plymmätning med drönare', href: '/tjanster/plymmating' }],
+      'Plymmätning är ett sätt att räkna ut en anläggnings utsläpp i kg per timme från uppmätt halt och vind.',
+    links: [{ label: 'Så fungerar plymmätning', href: '/tjanster/plymmating#plymmatning' }],
   },
   {
     id: 'ppm',

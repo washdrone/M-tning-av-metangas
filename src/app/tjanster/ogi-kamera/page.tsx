@@ -11,15 +11,15 @@ import Link from 'next/link'
 import { ORG_REF, OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'OGI-kamera på drönare – gasvisualisering',
+  title: 'OGI-kamera: gaskameran som visar läckor',
   description:
-    'OGI-kamera (Optical Gas Imaging) monterad på drönare. Visualisera gasläckor i realtid med infraröd teknik. Inspektion av svårtillgängliga komponenter.',
+    'En OGI-kamera är en gaskamera som gör läckor synliga på bild. Se vilka gaser den visar, vad den inte visar och hur vi använder den från drönare och till fots.',
   alternates: { canonical: '/tjanster/ogi-kamera' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'OGI-kamera på drönare – gasvisualisering | EcoDrone',
+    title: 'OGI-kamera: gaskameran som visar läckor | EcoDrone',
     description:
-      'Se gasläckor som annars är osynliga. OGI-kamera på drönare ger realtidsvisualisering av kolväten, metan och VOC.',
+      'Gaskameran visar metan, VOC och SF₆ på bild. Vi använder den från drönare och till fots.',
     url: '/tjanster/ogi-kamera',
   },
 }
@@ -27,10 +27,10 @@ export const metadata: Metadata = {
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'OGI-kamera på drönare',
+  name: 'Läcksökning med OGI-kamera',
   provider: ORG_REF,
   description:
-    'Drönarbaserad OGI-inspektion (Optical Gas Imaging) med infraröd kamera för visuell identifiering av gasläckor vid industriella anläggningar.',
+    'Läcksökning med gaskamera (OGI) från drönare och till fots vid industriella anläggningar.',
   areaServed: { '@type': 'Country', name: 'Sweden' },
   serviceType: 'OGI-inspektion',
 }
@@ -54,7 +54,7 @@ const steps = [
   {
     title: 'Kvantifiering (tillval)',
     description:
-      'Signifikanta läckor kvantifieras med TDLAS-traversmätning eller Hi-Flow-teknik. Emissionsflöden dokumenteras i gram eller kilogram per timme.',
+      'Vill ni veta hur mycket som läcker kompletterar vi med lasermätning och vinddata. Resultatet anges i kg per timme.',
   },
   {
     title: 'Rapportering',
@@ -87,7 +87,7 @@ const deliverables = [
   {
     title: 'Emissionskvantifiering (tillval)',
     description:
-      'Kvantifierade emissionsflöden för de mest signifikanta läckorna. Baserat på TDLAS-traversmätning eller kalibrerad OGI-analys.',
+      'Kvantifierade emissionsflöden för de mest signifikanta läckorna. Baserat på lasermätning och vinddata.',
   },
 ]
 
@@ -115,7 +115,7 @@ const faqItems = [
   {
     question: 'Kan OGI-kameran kvantifiera gasläckor?',
     answer:
-      'Standard OGI ger kvalitativ detektion – den visar var en läcka finns men inte dess exakta storlek. För kvantifiering kombinerar vi OGI-detektionen med TDLAS-mätning nedvinds eller använder kalibrerad OGI (qOGI) för uppskattade emissionsflöden. Vi rekommenderar alltid kvantitativ uppföljning av de mest signifikanta läckorna.',
+      'Standard OGI ger kvalitativ detektion – den visar var en läcka finns men inte dess exakta storlek. Vill ni veta mängden kompletterar vi med lasermätning och vinddata.',
   },
 ]
 
@@ -144,8 +144,8 @@ export default function OgiKameraPage() {
       ]} />
 
       <Hero
-        title="OGI-kamera på drönare"
-        subtitle="Se gasläckor som annars är osynliga. Vår OGI-kamera (Optical Gas Imaging) monterad på drönare visualiserar kolväten och VOC i realtid – från marknivå till skorstenstopp."
+        title="OGI-kamera: gaskameran som visar läckor"
+        subtitle="Gaskameran gör osynliga gasläckor synliga på bild. Vi använder den i handen nära ventiler och flänsar, och från drönare vid tankar, tak och rörbryggor."
         ctaText="Boka OGI-inspektion"
         ctaHref="/kontakt"
         trustItems={[
@@ -166,11 +166,10 @@ export default function OgiKameraPage() {
             mänskliga ögat framträder tydligt som rörliga moln i kamerabilden.
           </p>
           <p className="mt-4 text-slate-600 leading-relaxed">
-            Genom att montera OGI-kameran på en drönare tar vi tekniken till nästa nivå.
+            På marken går vi nära ventiler och flänsar med kameran i handen.
             Drönaren ger åtkomst till svårtillgängliga komponenter utan ställning eller
             kranarbete, och flygperspektivet ger en bredare överblick som avslöjar läckor
-            som kan missas från marknivå. Det gör inspektionen snabbare, säkrare och mer
-            heltäckande.
+            som kan missas från marknivå.
           </p>
         </div>
       </section>

@@ -2,9 +2,9 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/tjanster/ldar-inspektion",
-  "title": "LDAR och läcksökning med gaskamera och laser",
-  "description": "LDAR-inspektion och läcksökning av metan och VOC med gaskamera (OGI) och laser, från drönare och mark. Ni får läcklista, bilder och rapport.",
-  "intro": "EcoDrone söker gasläckor på industri- och gasanläggningar med gaskamera och laser. Drönaren tar höga och svåråtkomliga delar, och från marken kontrollerar vi flänsar, ventiler och pumpar. Varje läcka får bild, plats och nummer så att den går att laga och kontrollera igen.",
+  "title": "LDAR och läcksökning av gas i industrin",
+  "description": "Läcksökning av metan, VOC och SF₆ i industrin. Vi hittar läckorna, ni lagar och vi kontrollerar igen. Se metod per gas och vad LDAR kräver.",
+  "intro": "EcoDrone söker gasläckor på industri- och gasanläggningar. Varje läcka får bild, plats och nummer, så att den går att laga och kontrollera igen. Vi arbetar från marken vid flänsar, ventiler och pumpar och tar höga delar med drönare.",
   "sections": [
     {
       "heading": "Vad betyder LDAR?",
@@ -50,7 +50,7 @@ const page: BuyerContent = {
       ]
     },
     {
-      "heading": "Gaskamera eller laser?",
+      "heading": "Vilken metod passar för vilken gas?",
       "paragraphs": [
         "Gaskameran visar läckan som rörlig bild och är bäst när man ska peka ut en fläns. Lasern mäter metan längs strålen och är bäst för att söka av många meter snabbt. I samma uppdrag kompletterar de varandra."
       ],
@@ -59,7 +59,32 @@ const page: BuyerContent = {
           "href": "/blogg/ogi-tdlas-valja-metod",
           "label": "Jämför OGI och TDLAS"
         }
-      ]
+      ],
+      "table": {
+        "caption": "Metod per gas",
+        "head": [
+          "Gas",
+          "Metod",
+          "Visar"
+        ],
+        "rows": [
+          [
+            "Metan",
+            "Laser och gaskamera",
+            "Var halten är förhöjd, och läckan på bild"
+          ],
+          [
+            "VOC",
+            "Gaskamera",
+            "Läckan på bild"
+          ],
+          [
+            "SF₆",
+            "Gaskamera",
+            "Läckan på bild vid ställverk och brytare"
+          ]
+        ]
+      }
     },
     {
       "heading": "Gäller EU:s metanförordning er?",
@@ -106,6 +131,11 @@ const page: BuyerContent = {
       "href": "/tjanster/leveranser",
       "title": "Rapport, karta och resultatlista",
       "description": "Se vad ni får efter mätningen."
+    },
+    {
+      "href": "/blogg/ldar-uppfoljning-efter-reparation",
+      "title": "Följ upp efter lagning",
+      "description": "Så håller ni ihop läcka, åtgärd och ny kontroll."
     }
   ],
   "sources": [
@@ -148,7 +178,8 @@ const page: BuyerContent = {
       "Område",
       "Hela Sverige"
     ]
-  ]
+  ],
+  "updated": "22 december 2026"
 }
 
 export const metadata = buyerMetadata(page)

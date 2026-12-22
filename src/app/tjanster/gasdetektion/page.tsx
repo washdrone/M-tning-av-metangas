@@ -11,13 +11,13 @@ import Link from 'next/link'
 import { ORG_REF, OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Gasdetektion med drönare – VOC, H₂S, NH₃',
+  title: 'Gasmätning med drönare: VOC, H₂S och NH₃',
   description:
-    'Gasdetektion med drönare för VOC, H₂S, NH₃ och andra gaser. Screening av stora ytor och svårtillgängliga områden. Snabb och säker kartläggning.',
+    'Gasmätning med drönare av VOC, svavelväte, ammoniak, CO, SO₂ och NO₂. Se vilken metod som passar varje gas och när vi mäter från marken.',
   alternates: { canonical: '/tjanster/gasdetektion' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Gasdetektion med drönare | EcoDrone Sverige',
+    title: 'Gasmätning med drönare: VOC, H₂S och NH₃ | EcoDrone',
     description:
       'Drönarbaserad gasdetektion av VOC, svavelväte, ammoniak och andra industriella gaser. Effektiv screening utan driftstopp.',
     url: '/tjanster/gasdetektion',
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'Gasdetektion med drönare',
+  name: 'Gasmätning med drönare',
   provider: ORG_REF,
   description:
     'Drönarbaserad gasdetektion för screening och kartläggning av VOC, H₂S, NH₃ och andra industriella gaser vid anläggningar och miljöobjekt.',
@@ -144,7 +144,7 @@ export default function GasdetektionPage() {
       ]} />
 
       <Hero
-        title="Gasdetektion med drönare"
+        title="Gasmätning med drönare: VOC, H₂S och NH₃"
         subtitle="Bred gasdetektion av VOC, H₂S, NH₃ och andra industriella gaser med drönare. Screena stora ytor och svårtillgängliga områden snabbt och säkert – utan att exponera personal."
         ctaText="Boka gasdetektion"
         ctaHref="/kontakt"
@@ -222,8 +222,16 @@ export default function GasdetektionPage() {
         </div>
       </section>
 
+      {/* Metod per gas */}
+      <section className="section-padding section-muted"><div className="container-narrow">
+        <h2 className="text-2xl font-bold sm:text-3xl">Vilken gas mäts var?</h2>
+        <p className="mt-5 text-slate-700 leading-relaxed">Drönaren visar var halten är förhöjd över en yta. På marken kommer vi närmare källan. Vi gör båda, och skriver i rapporten hur varje värde är uppmätt.</p>
+        <div className="my-7 overflow-x-auto"><table className="w-full text-left text-sm text-slate-700"><caption className="mb-3 text-left text-sm text-slate-600">Var vi mäter varje gas</caption><thead><tr>{["Gas", "Från drönare", "Från marken"].map(h => <th key={h} scope="col" className="border-b border-slate-300 py-2 pr-4 font-semibold text-slate-900">{h}</th>)}</tr></thead><tbody>{[["VOC", "Tankar, lager, process", "Ventiler och flänsar"], ["Svavelväte (H₂S)", "Bassänger och slam", "Brunnar och byggnader"], ["Ammoniak (NH₃)", "Gödsel, slam, process", "Vid källan"], ["CO, SO₂ och NO₂", "Runt förbränning och process", "Vid källan"], ["Metan", "Stora ytor och tak", "Läckpunkt, brunn och rör"]].map(r => <tr key={r[0]}>{r.map((c, n) => <td key={n} className={`border-b border-slate-200 py-2 pr-4 ${n === 0 ? 'font-medium' : ''}`}>{c}</td>)}</tr>)}</tbody></table></div>
+        <p className="flex flex-wrap gap-x-6 gap-y-3"><Link href="/tjanster/metanmatning-dronare" className="text-teal-800 underline underline-offset-4">Metanmätning med drönare</Link><Link href="/tjanster/utslappsmating-dronare" className="text-teal-800 underline underline-offset-4">Utsläppsmätning till luft</Link></p>
+      </div></section>
+
       {/* Tillämpningar */}
-      <section className="section-padding section-muted">
+      <section className="section-padding">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold sm:text-3xl">Tillämpningar</h2>
           <ul className="mt-6 space-y-3 text-slate-700">
@@ -247,9 +255,9 @@ export default function GasdetektionPage() {
       </section>
 
       {/* Fördelar */}
-      <section className="section-padding">
+      <section className="section-padding section-muted">
         <div className="container-narrow">
-          <h2 className="text-2xl font-bold sm:text-3xl">Fördelar med drönarbaserad gasdetektion</h2>
+          <h2 className="text-2xl font-bold sm:text-3xl">Varför gasmätning med drönare?</h2>
           <div className="mt-8 grid gap-6 sm:grid-cols-2">
             {[
               {
@@ -279,7 +287,7 @@ export default function GasdetektionPage() {
       </section>
 
       {/* Teknik */}
-      <section className="section-padding section-muted">
+      <section className="section-padding">
         <div className="container-narrow">
           <h2 className="text-2xl font-bold sm:text-3xl">Sensorteknik</h2>
           <p className="mt-5 text-slate-700 leading-relaxed">
@@ -317,10 +325,10 @@ export default function GasdetektionPage() {
         </div>
       </section>
 
-      <ProcessSteps steps={steps} heading="Så genomför vi gasdetektionen" />
+      <ProcessSteps steps={steps} heading="Så genomför vi gasmätningen" />
       <DeliverablesList items={deliverables} heading="Leveranser" />
 
-      <FaqAccordion items={faqItems} heading="Vanliga frågor om gasdetektion" />
+      <FaqAccordion items={faqItems} heading="Vanliga frågor om gasmätning" />
 
       <CtaBand
         heading="Behöver ni kartlägga gasmiljön?"

@@ -212,7 +212,7 @@ const page: BuyerContent = {
     },
     {
       "id": "risker",
-      "heading": "Vilka är riskerna med biogas?",
+      "heading": "Vad är negativt med biogas?",
       "paragraphs": [
         "Biogas är brandfarlig och kan explodera när den blandas med luft. Rågasen kan också innehålla svavelväte, som är giftigt. För klimatet är risken att metan läcker ut i stället för att användas."
       ]

@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   alternates: { canonical: '/branscher/reningsverk' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Metanläcka reningsverk – lustgasmätning | EcoDrone',
-    description: 'Drönarbaserad mätning av metan- och lustgasutsläpp från reningsverk i Sverige.',
+    title: 'Lustgasmätning och metanmätning på reningsverk | EcoDrone',
+    description: 'Vi mäter lustgas och metan på avloppsreningsverk och visar vilken del som släpper ut mest.',
     url: '/branscher/reningsverk',
   },
 }
@@ -138,6 +138,14 @@ export default function ReningsverkPage() {
         trustItems={['Metan (CH₄)', 'Lustgas (N₂O)', 'Underlag för klimatbokslut']}
       />
       <IndustryImage path="/branscher/reningsverk" />
+      <section className="pt-10"><div className="container-narrow"><h2 className="text-xl">Snabbfakta</h2><dl className="mt-4 text-sm sm:text-base">{[["Gör", "Mäter lustgas och metan och visar vilken del som släpper ut mest"], ["Var", "Luftningsbassänger, slamlager, rötkammare och gasledningar"], ["Hur", "Från drönare över bassängerna och från marken vid slam och rör"], ["Ni får", "Karta per processteg och rapport med kalibreringsintyg"], ["Område", "Hela Sverige"]].map(([k, v]) => <div key={k} className="border-b border-slate-200 py-3 sm:grid sm:grid-cols-[9rem_1fr] sm:gap-4"><dt className="font-semibold text-slate-900">{k}</dt><dd className="text-slate-700">{v}</dd></div>)}</dl></div></section>
+
+      <section className="section-padding section-muted"><div className="container-narrow">
+        <h2 id="metanutslapp" className="text-2xl font-bold sm:text-3xl text-slate-900">Var släpper ett reningsverk ut metan och lustgas?</h2>
+        <p className="mt-4 text-slate-700 leading-relaxed">Lustgasen kommer främst från kvävereningen. Metanet kommer från slam, rötkammare och gasledningar. Båda går att mäta i samma besök.</p>
+        <div className="my-7 overflow-x-auto"><table className="w-full text-left text-sm text-slate-700"><caption className="mb-3 text-left text-sm text-slate-600">Källor på ett reningsverk</caption><thead><tr>{["Del", "Gas", "Så mäter vi"].map(h => <th key={h} scope="col" className="border-b border-slate-300 py-2 pr-4 font-semibold text-slate-900">{h}</th>)}</tr></thead><tbody>{[["Luftningsbassänger", "Lustgas", "Från drönare över ytan"], ["Slamlager", "Metan och lustgas", "Från drönare och från marken"], ["Rötkammare och gasledningar", "Metan", "Gaskamera, laser och handinstrument"]].map(r => <tr key={r[0]}>{r.map((c, n) => <td key={n} className={`border-b border-slate-200 py-2 pr-4 ${n === 0 ? 'font-medium' : ''}`}>{c}</td>)}</tr>)}</tbody></table></div>
+        <p className="flex flex-wrap gap-x-6 gap-y-3"><Link href="/tjanster/plymmating" className="text-teal-800 underline underline-offset-4">Så räknas utsläppet i kg per timme</Link><Link href="/branscher/biogas" className="text-teal-800 underline underline-offset-4">Läcksökning av rötkammare och gasledningar</Link></p>
+      </div></section>
 
       {/* Varför mäta */}
       <section className="section-padding">
@@ -314,9 +322,9 @@ export default function ReningsverkPage() {
 
       <section className="section-padding section-muted">
         <div className="container-narrow">
-          <h2 id="lustgas" className="text-2xl font-bold sm:text-3xl">Är lustgas dåligt för miljön?</h2>
+          <h2 id="lustgas" className="text-2xl font-bold sm:text-3xl">Vilken miljöpåverkan har lustgas?</h2>
           <p className="mt-5 text-slate-700 leading-relaxed">
-            Ja. Ett kilo lustgas värmer klimatet ungefär lika mycket som nästan 300 kilo koldioxid och gasen
+            Stor. Ett kilo lustgas värmer klimatet ungefär lika mycket som nästan 300 kilo koldioxid och gasen
             stannar i atmosfären i över hundra år, enligt Naturvårdsverket. I ett reningsverk bildas den när kväve
             renas bort. Fyra svenska reningsverk fick i juni 2026 stöd från Klimatklivet för att mäta sin lustgas.
           </p>

@@ -2,9 +2,9 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/branscher/deponier",
-  "title": "Metanmätning på deponier med drönare och till fots",
-  "description": "Läcksökning och kvantifiering av metan på deponier. Vi mäter med drönare, till fots och i gasbrunnar och lämnar karta, läcklista och rapport.",
-  "intro": "Var läcker metan ut från deponin, och hur mycket är det? EcoDrone söker av hela ytan med laser från drönare, går över misstänkta punkter till fots och mäter i gasbrunnarna. Ni får en karta, en läcklista och en rapport för både drift och tillsyn.",
+  "title": "Metanmätning på deponi: läckor och utsläpp",
+  "description": "Metanmätning på deponi: vi hittar läckor i täckning, slänter och brunnar och räknar fram utsläppet. Se arbetsgång, pris och checklista.",
+  "intro": "Var läcker metan ut från deponin, och hur mycket är det? EcoDrone söker av hela ytan, går över misstänkta punkter till fots och mäter i gasbrunnarna. Ni får en karta, en läcklista och en rapport för både drift och tillsyn.",
   "updated": "22 december 2026",
   "sections": [
     {
@@ -115,15 +115,42 @@ const page: BuyerContent = {
       ]
     },
     {
-      "heading": "Vad behöver vi veta för att lämna offert?",
+      "id": "karta",
+      "heading": "Hur använder ni metankartan?",
       "paragraphs": [
-        "Det här räcker för ett första förslag. Saknar ni något tar vi det i samtalet."
+        "Som en arbetslista för täckning och gasinsamling. En hotspot är en plats där vi mätte förhöjd halt. Den är inte ett bevis på att täckningen är skadad, så varje punkt får en egen kontroll.",
+        "Börja inte bara med kartans rödaste färg. Jämför med var brunnar och ledningar ligger och var ni har grävt nyligen."
+      ],
+      "items": [
+        "Ge varje punkt ett nummer och en plats som går att hitta igen.",
+        "Skriv vilken kontroll som behövs och vem som gör den.",
+        "Anteckna vad ni hittade, vad ni åtgärdade och datum.",
+        "Bestäm vilka punkter som ska mätas igen."
+      ],
+      "links": [
+        {
+          "href": "/blogg/lasa-metanrapport-karta-resultat",
+          "label": "Så läser du en metanrapport"
+        }
+      ]
+    },
+    {
+      "heading": "Vad ska stå i beställningen?",
+      "paragraphs": [
+        "Skicka gärna en karta där brunnar, ledningar och byggnader är utmärkta. Skriv datum på kartan, så att ingen går efter en gammal ritning. Saknar ni något tar vi det i samtalet."
       ],
       "items": [
         "Var deponin ligger och hur stor den är.",
-        "Vilka delar som är aktiva och vilka som är sluttäckta.",
-        "Om det finns gasbrunnar, fackla eller motor.",
-        "Vad resultatet ska användas till."
+        "Vilka delar som är aktiva, tillfälligt täckta och sluttäckta.",
+        "Gasbrunnar, fackla, motor och arbeten som gjorts nyligen.",
+        "Om ni vill ha läckorna, utsläppet i kg per timme eller båda.",
+        "Vad resultatet ska användas till, och av vem."
+      ],
+      "links": [
+        {
+          "href": "/blogg/vad-kostar-metanmatning-dronare",
+          "label": "Vad kostar metanmätning?"
+        }
       ]
     }
   ],
@@ -134,9 +161,9 @@ const page: BuyerContent = {
       "description": "Hur gasen bildas, riskerna och vem som ansvarar."
     },
     {
-      "href": "/tjanster/metanmatning",
-      "title": "Så mäter man metangas",
-      "description": "Fem metoder och vad de visar."
+      "href": "/tjanster/metanmatning-dronare",
+      "title": "Metanmätning med drönare",
+      "description": "Så går flygningen till, och när vi mäter från marken."
     },
     {
       "href": "/blogg/vad-kostar-metanmatning-dronare",
@@ -181,12 +208,16 @@ const page: BuyerContent = {
     {
       "href": "https://data.riksdagen.se/dokument/sfs-2001-512.text",
       "title": "Förordning (2001:512) om deponering av avfall, 30 §"
+    },
+    {
+      "href": "https://www.epa.gov/lmop/basic-information-about-landfill-gas",
+      "title": "US EPA: Basic Information about Landfill Gas"
     }
   ],
   "faq": [
     {
       "question": "Hur hittar man metanläckor på en deponi?",
-      "answer": "Börja med en översikt från drönare som visar var halterna är förhöjda. Gå sedan över de områdena till fots med handinstrument för att hitta orsaken, till exempel i täckningen eller vid en gasbrunn. EcoDrone gör båda delarna."
+      "answer": "Sök först av hela ytan för att se var halterna är förhöjda. Gå sedan över de områdena till fots med handinstrument för att hitta orsaken, till exempel i täckningen eller vid en gasbrunn. EcoDrone gör båda delarna."
     },
     {
       "question": "Kan ni mäta på en nedlagd deponi?",
@@ -195,6 +226,14 @@ const page: BuyerContent = {
     {
       "question": "Kan resultaten användas i miljörapporten?",
       "answer": "Ja, som underlag för det ni redovisar om diffusa utsläpp. Skicka med tillståndsvillkoret så lägger vi upp mätningen efter det."
+    },
+    {
+      "question": "Kan kartan visa exakt var täckningen är skadad?",
+      "answer": "Inte ensam. Den visar var halten är förhöjd. Orsaken hittar vi på marken, med handinstrument vid punkten."
+    },
+    {
+      "question": "Behöver hela deponin mätas?",
+      "answer": "Nej. Vill ni följa upp en slänt eller en lagning räcker den delen. Vill ni veta var deponin läcker behöver hela ytan med."
     }
   ],
   "facts": [
@@ -213,6 +252,10 @@ const page: BuyerContent = {
     [
       "Ni får",
       "Karta, läcklista och rapport med kalibreringsintyg"
+    ],
+    [
+      "Pris",
+      "Läcksökning från 25 000 kr, med kg per timme från 50 000 kr. Moms och resa tillkommer"
     ],
     [
       "Område",

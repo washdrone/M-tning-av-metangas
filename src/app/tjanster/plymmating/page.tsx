@@ -7,6 +7,20 @@ const page: BuyerContent = {
   "intro": "Hur mycket metan släpper anläggningen ut? EcoDrone flyger genom gasplymen på läsidan, mäter halten och vinden och räknar fram utsläppet i kg per timme. Det är siffran ni behöver för att jämföra, prioritera och redovisa.",
   "sections": [
     {
+      "id": "plymmatning",
+      "heading": "Vad är plymmätning?",
+      "paragraphs": [
+        "Plymmätning är ett sätt att räkna ut hur mycket gas en hel anläggning släpper ut. Man mäter halten i ett tvärsnitt på läsidan och kombinerar den med vinden. Svaret anges i kg per timme.",
+        "Metoden fångar även källor som är svåra att hitta en och en. Den visar däremot inte vilken ventil som läcker. Till det behövs läcksökning."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/metanmatning-dronare",
+          "label": "Metanmätning med drönare"
+        }
+      ]
+    },
+    {
       "heading": "Hur räknar man ut utsläppet i kg per timme?",
       "paragraphs": [
         "Gasen driver med vinden i en plym. Drönaren flyger ett snitt tvärs genom plymen och mäter halten på flera höjder. Halten över bakgrunden gånger vindhastigheten ger mängden som passerar. Metoden kallas massbalans."
@@ -145,11 +159,16 @@ const page: BuyerContent = {
       "Resultat med osäkerhet, indata och beräkning"
     ],
     [
+      "Pris",
+      "Metan med kg per timme från 50 000 kr, exklusive moms och resa"
+    ],
+    [
       "Område",
       "Hela Sverige"
     ]
   ],
-  "cta": "Begär offert på kvantifiering"
+  "cta": "Begär offert på kvantifiering",
+  "updated": "22 december 2026"
 }
 
 export const metadata = buyerMetadata(page)

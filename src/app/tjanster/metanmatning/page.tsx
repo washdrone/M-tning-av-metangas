@@ -2,9 +2,9 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/tjanster/metanmatning",
-  "title": "Mäta metangas: med drönare, till fots och i gasbrunnar",
-  "description": "Så mäter du metangas: laser från drönare, handinstrument till fots, mätning i gasbrunnar och gaskamera. Läcksökning och kvantifiering i hela Sverige.",
-  "intro": "EcoDrone söker metanläckor och beräknar hur mycket som släpps ut. Vi mäter med laser från drönare, med handinstrument till fots, i gasbrunnar och med gaskamera. Ni får veta var gasen läcker, hur mycket det rör sig om och vad ni bör kontrollera först.",
+  "title": "Mäta metangas: metoder, utrustning och pris",
+  "description": "Så mäter man metangas: laser, gaskamera, FID, handinstrument och prov i gasbrunn. Jämför metoderna och se priset, från 25 000 kr.",
+  "intro": "Metangas mäts med laser, gaskamera, FID eller handinstrument. EcoDrone använder alla fyra, från marken, i gasbrunnar och från drönare. Ni får veta var gasen läcker, hur mycket det rör sig om och vad ni bör kontrollera först.",
   "facts": [
     [
       "Gör",
@@ -23,6 +23,10 @@ const page: BuyerContent = {
       "Karta, läcklista och rapport med kalibreringsintyg"
     ],
     [
+      "Pris",
+      "Från 25 000 kr, exklusive moms och resa"
+    ],
+    [
       "Område",
       "Hela Sverige"
     ]
@@ -35,7 +39,7 @@ const page: BuyerContent = {
         "Man mäter halten i luften, halten i gassystemet eller mängden som släpps ut. Valet beror på frågan. Vill ni hitta en läcka räcker halten. Vill ni redovisa utsläppet behövs mängden i kilo per timme."
       ],
       "table": {
-        "caption": "Fem sätt att mäta metangas",
+        "caption": "Sex sätt att mäta metangas",
         "head": [
           "Metod",
           "Visar",
@@ -63,6 +67,11 @@ const page: BuyerContent = {
             "Tankar, flänsar, tak på rötkammare"
           ],
           [
+            "FID",
+            "Metanhalten i ett gasprov eller ett flöde",
+            "Mätning i kanal och på biogasanläggning"
+          ],
+          [
             "Plymmätning med vinddata",
             "Utsläppet i kg per timme",
             "Redovisning och uppföljning"
@@ -81,6 +90,20 @@ const page: BuyerContent = {
       ]
     },
     {
+      "id": "pris",
+      "heading": "Vad kostar det att mäta metangas?",
+      "paragraphs": [
+        "Läcksökning av metan kostar från 25 000 kr. Ska vi även räkna fram utsläppet i kg per timme kostar det från 50 000 kr. Priserna är exklusive moms och resa.",
+        "Ytan, resan och antalet mätpunkter avgör slutpriset. Skicka plats och ungefärlig yta så får ni en offert."
+      ],
+      "links": [
+        {
+          "href": "/blogg/vad-kostar-metanmatning-dronare",
+          "label": "Se vad som styr priset"
+        }
+      ]
+    },
+    {
       "heading": "Läcksökning eller kvantifiering?",
       "paragraphs": [
         "Läcksökning svarar på var det läcker. Kvantifiering svarar på hur mycket. Många behöver läcksökningen först: hitta och täta läckorna, och mät sedan mängden som är kvar."
@@ -94,15 +117,21 @@ const page: BuyerContent = {
     },
     {
       "id": "utan-dronare",
-      "heading": "Kan ni mäta metan utan drönare?",
+      "heading": "När mäter ni från marken och när med drönare?",
       "paragraphs": [
-        "Ja. Drönaren tar stora ytor och tak. På marken kommer vi närmare och mäter inne i gassystemet. Vi kombinerar dem i samma uppdrag: drönaren visar området, handinstrumentet visar punkten. Vi mäter även metan med FID, huvudmetoden i EgMets mäthandbok."
+        "Drönaren tar stora ytor och höga tak. På marken kommer vi närmare och mäter inne i gassystemet. Ofta gör vi båda i samma uppdrag: först området, sedan punkten. Vi mäter även metan med FID, huvudmetoden i EgMets mäthandbok."
       ],
       "items": [
-        "Drönare: överblick över hela deponin eller anläggningen.",
         "Till fots med handinstrument: läckan i täckning, kopplingar och ventiler.",
         "I gasbrunnar och rör: gashalterna i systemet.",
-        "Handhållen gaskamera: läckan syns på bild nära utrustningen."
+        "Handhållen gaskamera: läckan syns på bild nära utrustningen.",
+        "Drönare: överblick över hela deponin eller anläggningen."
+      ],
+      "links": [
+        {
+          "href": "/tjanster/metanmatning-dronare",
+          "label": "Så går metanmätning med drönare till"
+        }
       ]
     },
     {
@@ -113,7 +142,7 @@ const page: BuyerContent = {
       "items": [
         "1. Förfrågan: plats, yta, kända problem och vad resultatet ska användas till.",
         "2. Mätplan: vilka ytor och delar som mäts, med vilken metod.",
-        "3. Mätning på plats: drönaren söker av ytan och vi går över misstänkta punkter från marken.",
+        "3. Mätning på plats: först söker vi av hela ytan, sedan går vi över misstänkta punkter från marken.",
         "4. Rapport: karta, läcklista, metod, väder och kalibreringsintyg."
       ]
     },
@@ -144,10 +173,6 @@ const page: BuyerContent = {
   ],
   "faq": [
     {
-      "question": "Vad kostar en metanmätning?",
-      "answer": "Läcksökning av metan kostar från 25 000 kr. Ska vi även räkna fram utsläppet i kg per timme kostar det från 50 000 kr. Priserna är exklusive moms och resa. Skicka plats och ungefärlig yta så får ni en offert."
-    },
-    {
       "question": "Behöver vi välja metod själva?",
       "answer": "Nej. Beskriv vad ni vill veta och vad resultatet ska användas till, så föreslår vi metod."
     },
@@ -158,9 +183,9 @@ const page: BuyerContent = {
   ],
   "related": [
     {
-      "href": "/blogg/vad-kostar-metanmatning-dronare",
-      "title": "Vad kostar metanmätning?",
-      "description": "Se vad som styr priset och hur ni jämför offerter."
+      "href": "/tjanster/metanmatning-dronare",
+      "title": "Metanmätning med drönare",
+      "description": "Så går flygningen till, och när vi mäter från marken."
     },
     {
       "href": "/fakta/valja-matforetag",
@@ -190,7 +215,8 @@ const page: BuyerContent = {
   ],
   "service": true,
   "interest": "metan",
-  "cta": "Begär offert på metanmätning"
+  "cta": "Begär offert på metanmätning",
+  "updated": "22 december 2026"
 }
 
 export const metadata = buyerMetadata(page)

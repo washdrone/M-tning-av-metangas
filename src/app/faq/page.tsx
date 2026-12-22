@@ -7,14 +7,14 @@ import Link from 'next/link'
 import { OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Vanliga frågor om drönarbaserad utsläppsmätning',
+  title: 'Vanliga frågor om mätning av metan och utsläpp',
   description:
-    'Svar på vanliga frågor om drönarbaserad metan- och miljömätning: metod, CSRD, LDAR, leveranser, noggrannhet och hur det fungerar.',
+    'Svar på vanliga frågor om mätning av metan och andra utsläpp: metod, pris, noggrannhet, rapport, LDAR och CSRD.',
   alternates: { canonical: '/faq' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Vanliga frågor om utsläppsmätning med drönare | EcoDrone',
-    description: 'FAQ om drönarbaserad gasmätning – metod, CSRD, LDAR, noggrannhet och leveranser.',
+    title: 'Vanliga frågor om mätning av metan och utsläpp | EcoDrone',
+    description: 'Metod, pris, noggrannhet, rapport, LDAR och CSRD.',
     url: '/faq',
   },
 }
@@ -99,7 +99,7 @@ export default function FaqPage() {
 
       <section className="section-padding">
         <div className="container-narrow">
-          <h1 className="text-2xl font-bold sm:text-3xl lg:text-4xl">Vanliga frågor</h1>
+          <h1 className="text-2xl font-bold sm:text-3xl lg:text-4xl">Vanliga frågor om mätning av metan och utsläpp</h1>
           <p className="mt-4 sm:mt-5 max-w-2xl text-base sm:text-lg text-slate-700">
             Här samlar vi svar på det vi oftast får frågor om.
             Hittar ni inte svaret? <Link href="/kontakt" className="text-teal-800 hover:text-teal-800 underline">Kontakta oss</Link>.
@@ -126,7 +126,7 @@ export default function FaqPage() {
               Vad kostar metanmätning? →
             </Link>
             <Link href="/tjanster/ogi-kamera" className="text-teal-800 font-medium hover:text-teal-800 transition-colors">
-              OGI-kamera på drönare →
+              OGI-kamera →
             </Link>
             <Link href="/ordlista" className="text-teal-800 font-medium hover:text-teal-800 transition-colors">
               Ordlista – alla begrepp förklarade →

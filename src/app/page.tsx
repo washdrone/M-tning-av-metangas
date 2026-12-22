@@ -7,7 +7,7 @@ import { Hero } from '@/components/Hero'
 import { CtaBand } from '@/components/CtaBand'
 import { SITE_URL, SITE_LOGO_URL, ORG_ID, OG_IMAGE, COMPANY } from '@/site-config'
 
-const title = 'Metanmätning med drönare: deponi, biogas, reningsverk'
+const title = 'Metanmätning för deponi, biogas och reningsverk'
 const description = 'EcoDrone söker metanläckor och kvantifierar utsläpp på deponier, biogasanläggningar, reningsverk och industri. I hela Sverige.'
 export const metadata: Metadata = {
   title, description, alternates: { canonical: '/' },
@@ -22,7 +22,7 @@ const sectors = [
 export default function HomePage() {
   return <>
     <JsonLd data={{ '@context': 'https://schema.org', '@type': 'Organization', '@id': ORG_ID, name: 'EcoDrone', url: SITE_URL, logo: SITE_LOGO_URL, description, email: 'info@ecodrone.se', ...(COMPANY ? { legalName: COMPANY.legalName, identifier: COMPANY.orgNr } : {}), areaServed: { '@type': 'Country', name: 'Sweden' } }} />
-    <Hero large imagePath="/branscher/deponier" title={title} subtitle="EcoDrone hittar metanläckor och mäter hur mycket som släpps ut. Vi söker av anläggningen med laser och gaskamera från drönare och går över misstänkta punkter till fots. Ni får karta, läcklista och rapport." ctaText="Begär mätupplägg" secondaryCtaText="Se rapporter och leveranser" secondaryCtaHref="/tjanster/leveranser" trustItems={['Läcksökning och kvantifiering', 'Kalibreringsintyg i rapporten', 'Hela Sverige, med bas i Göteborg']} />
+    <Hero large imagePath="/branscher/deponier" title={title} subtitle="EcoDrone hittar metanläckor och mäter hur mycket som släpps ut. Vi mäter med laser och gaskamera, från drönare och till fots. Ni får karta, läcklista och rapport." ctaText="Begär mätupplägg" secondaryCtaText="Se rapporter och leveranser" secondaryCtaHref="/tjanster/leveranser" trustItems={['Läcksökning och kvantifiering', 'Kalibreringsintyg i rapporten', 'Hela Sverige, med bas i Göteborg']} />
     <section className="section-padding section-muted"><div className="container-wide">
       <h2 className="text-2xl sm:text-3xl">Vad behöver ni få svar på?</h2>
       <div className="mt-8 grid gap-5 md:grid-cols-3">
@@ -41,7 +41,7 @@ export default function HomePage() {
         { title: 'Utsläpp i kg/h', text: 'Vi räknar om mätdata och vind till ett utsläppsflöde.', href: '/tjanster/plymmating', label: 'Plymmätning' },
         { title: 'Fler gaser', text: 'Lustgas, VOC, svavelväte och ammoniak, efter ert behov.', href: '/tjanster/gasdetektion', label: 'Gasdetektion' },
       ].map(item => <Link key={item.href} href={item.href} className="card-surface p-6"><h3 className="text-xl">{item.title}</h3><p className="mt-3 text-sm text-slate-700">{item.text}</p><span className="mt-5 block text-teal-800 text-sm">{item.label} →</span></Link>)}</div>
-      <p className="mt-8 max-w-3xl text-slate-700 leading-relaxed">Vi mäter också utan drönare: till fots med handinstrument, i gasbrunnar och rör, och med handhållen OGI-kamera. <Link href="/tjanster/metanmatning#utan-dronare" className="text-teal-800 underline underline-offset-4">Så väljer vi sätt att mäta</Link></p>
+      <p className="mt-8 max-w-3xl text-slate-700 leading-relaxed">På stora ytor och höga tak använder vi drönare. Nära utrustningen mäter vi till fots med handinstrument och gaskamera, och i gasbrunnar och rör. <Link href="/tjanster/metanmatning-dronare" className="text-teal-800 underline underline-offset-4">Metanmätning med drönare</Link> och <Link href="/tjanster/metanmatning" className="text-teal-800 underline underline-offset-4">alla sätt att mäta metangas</Link></p>
     </div></section>
     <section className="section-padding section-muted"><div className="container-wide">
       <h2 className="text-2xl sm:text-3xl">Mätupplägg för er anläggning</h2>
@@ -62,7 +62,7 @@ export default function HomePage() {
       <h2 className="text-2xl sm:text-3xl">Så går en metanmätning till</h2>
       <ol className="mt-8 grid gap-6 sm:grid-cols-3">{[
         ['1. Ni beskriver', 'Var anläggningen ligger och vad ni vill veta. Vi föreslår metod och lämnar offert.'],
-        ['2. Vi mäter', 'Drönaren söker av ytan. Därefter går vi över misstänkta punkter från marken.'],
+        ['2. Vi mäter', 'Först söker vi av hela ytan, ofta med drönare. Därefter går vi över misstänkta punkter från marken.'],
         ['3. Ni åtgärdar', 'Ni får karta, läcklista och rapport. Efter lagning mäter vi samma punkter igen om ni vill.'],
       ].map(([heading,text]) => <li key={heading}><h3 className="text-lg">{heading}</h3><p className="mt-3 text-slate-700">{text}</p></li>)}</ol>
     </div></section>
@@ -80,7 +80,7 @@ export default function HomePage() {
     <section className="section-padding"><div className="container-narrow">
       <h2 className="text-2xl sm:text-3xl">Bra att veta innan ni beställer</h2>
       <ul className="mt-6 space-y-4">{[
-        ['/blogg/vad-kostar-metanmatning-dronare', 'Vad kostar metanmätning med drönare?'],
+        ['/blogg/vad-kostar-metanmatning-dronare', 'Vad kostar metanmätning? Från 25 000 kr'],
         ['/fakta/valja-matforetag', 'Vem mäter metan i Sverige?'],
         ['/fakta/metangas', 'Är metangas farligt?'],
         ['/fakta/biogasanlaggningar-sverige', 'Hur många biogasanläggningar finns det i Sverige?'],

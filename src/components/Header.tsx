@@ -5,11 +5,12 @@ import Link from 'next/link'
 import { LogoFull } from './Logo'
 
 const tjanster = [
-  { name: 'Utsläppsmätning med drönare', href: '/tjanster/utslappsmating-dronare' },
+  { name: 'Utsläppsmätning', href: '/tjanster/utslappsmating-dronare' },
   { name: 'Metanmätning', href: '/tjanster/metanmatning' },
-  { name: 'LDAR-inspektion', href: '/tjanster/ldar-inspektion' },
+  { name: 'Metanmätning med drönare', href: '/tjanster/metanmatning-dronare' },
+  { name: 'LDAR och läcksökning', href: '/tjanster/ldar-inspektion' },
   { name: 'OGI-kamera', href: '/tjanster/ogi-kamera' },
-  { name: 'Gasdetektion', href: '/tjanster/gasdetektion' },
+  { name: 'Gasmätning', href: '/tjanster/gasdetektion' },
   { name: 'Mätmetodik', href: '/tjanster/metodik' },
   { name: 'Rapporter och leveranser', href: '/tjanster/leveranser' },
 ]

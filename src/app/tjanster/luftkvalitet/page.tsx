@@ -9,15 +9,15 @@ import Link from 'next/link'
 import { ORG_REF, OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Luftkvalitetsmätning med drönare – industri',
+  title: 'Luftmätning vid industri: partiklar och gaser',
   description:
-    'Luftkvalitetsmätning med drönare vid industrianläggningar. Kartlägg spridning av gaser och partiklar i 3D. Underlag för MKB, egenkontroll och omgivningspåverkan.',
+    'Luftmätning runt industri, hamn, täkt och gruva. Vi mäter partiklar (PM2.5 och PM10) och gaser och visar hur de sprids. Underlag för MKB och egenkontroll.',
   alternates: { canonical: '/tjanster/luftkvalitet' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Luftkvalitetsmätning med drönare – industri | EcoDrone',
+    title: 'Luftmätning vid industri: partiklar och gaser | EcoDrone',
     description:
-      'Drönarbaserad luftkvalitetsmätning för kartläggning av gashalter och partiklar vid industriella anläggningar.',
+      'Vi mäter partiklar och gaser i luften runt anläggningen och visar hur de sprids.',
     url: '/tjanster/luftkvalitet',
   },
 }
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'Luftkvalitetsmätning med drönare',
+  name: 'Luftmätning vid industri',
   provider: ORG_REF,
   description:
     'Drönarbaserad luftkvalitetsmätning för kartläggning av gashalter och partiklar i industriell omgivning. 3D-kartläggning av spridningsmönster.',
@@ -37,6 +37,22 @@ const faqSchema = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Hur mäter man luftpartiklar?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Med ett instrument som räknar partiklarna i luften direkt, eller genom att samla dem på filter som vägs. Vi använder optiska partikelräknare för PM2.5 och PM10. De visar var halten är hög och hur dammet sprids.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Vilka är de vanligaste luftföroreningarna?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Partiklar, kvävedioxid och marknära ozon. Runt industri tillkommer ämnen från processen, till exempel svaveldioxid, VOC och svavelväte.',
+      },
+    },
     {
       '@type': 'Question',
       name: 'Vad mäter ni vid en luftkvalitetsmätning?',
@@ -89,8 +105,8 @@ export default function LuftkvalitetPage() {
       ]} />
 
       <Hero
-        title="Luftkvalitetsmätning med drönare"
-        subtitle="Kartlägg luftkvaliteten runt er anläggning i tre dimensioner. Mät gashalter och partiklar med drönare för egenkontroll, MKB och omgivningsanalyser."
+        title="Luftmätning vid industri: partiklar och gaser"
+        subtitle="Hur långt når dammet och gaserna från er anläggning? Vi mäter partiklar och gaser i luften runt industri, hamn, täkt och gruva, på flera höjder och platser. Resultatet blir en karta för egenkontroll och MKB."
         ctaText="Boka mätning"
         ctaHref="/kontakt"
         trustItems={['3D-kartläggning', 'Gaser + partiklar', 'MKB-underlag']}
@@ -155,7 +171,7 @@ export default function LuftkvalitetPage() {
         </div>
       </section>
 
-      <FaqAccordion items={faqItems} heading="Vanliga frågor om luftkvalitetsmätning" />
+      <FaqAccordion items={faqItems} heading="Vanliga frågor om luftmätning" />
 
       <CtaBand
         heading="Behöver ni kartlägga luftkvaliteten runt er anläggning?"
@@ -165,7 +181,7 @@ export default function LuftkvalitetPage() {
       />
 
       <RelatedContent items={[
-        { title: 'Gasdetektion med drönare', href: '/tjanster/gasdetektion', description: 'Bred gasdetektion av VOC, H₂S, NH₃ och andra gaser vid industrianläggningar.' },
+        { title: 'Gasmätning med drönare', href: '/tjanster/gasdetektion', description: 'Gasmätning av VOC, H₂S, NH₃ och andra gaser vid industrianläggningar.' },
         { title: 'Utsläppsmätning vid gruvdrift', href: '/branscher/gruva', description: 'Kartlägg luftkvalitet och diffusa utsläpp vid gruvor och tungindustri.' },
       ]} />
     </>

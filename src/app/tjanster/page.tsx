@@ -10,15 +10,15 @@ import { FaqAccordion } from '@/components/FaqAccordion'
 import { ORG_REF, OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Tjänster – drönarbaserad gasmätning',
+  title: 'Mätning av gas och utsläpp: våra tjänster',
   description:
-    'Utsläppsmätning, metanmätning, LDAR, OGI-kamera, plymmätning, växthusgasmätning och gasdetektion med drönare. Professionella mättjänster i hela Sverige.',
+    'Metanmätning, läcksökning, utsläppsmätning och luftmätning för industri, deponier, biogas och reningsverk. Från drönare och från marken, i hela Sverige.',
   alternates: { canonical: '/tjanster' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Tjänster – drönarbaserad gasmätning | EcoDrone',
+    title: 'Mätning av gas och utsläpp: våra tjänster | EcoDrone',
     description:
-      'Komplett utbud av drönarbaserade mättjänster för industri, energi och miljö. Kartlägg utsläpp med precision och få beslutsunderlag ni kan agera på.',
+      'Metanmätning, läcksökning, utsläppsmätning och luftmätning. Från drönare och från marken, i hela Sverige.',
     url: '/tjanster',
   },
 }
@@ -26,10 +26,10 @@ export const metadata: Metadata = {
 const serviceSchema = {
   '@context': 'https://schema.org',
   '@type': 'Service',
-  name: 'Drönarbaserade mättjänster',
+  name: 'Mätning av gas och utsläpp',
   provider: ORG_REF,
   description:
-    'Komplett utbud av drönarbaserade mättjänster för kartläggning av gasemissioner inom industri, energi och miljö.',
+    'Mätning av metan, andra gaser och partiklar för industri, energi och miljö.',
   areaServed: { '@type': 'Country', name: 'Sweden' },
   serviceType: 'Emissionsmätning',
 }
@@ -43,7 +43,7 @@ const steps = [
   {
     title: 'Fältarbete',
     description:
-      'Våra piloter flyger drönaren med kalibrerade sensorer över ert område. Systematisk flygning säkerställer heltäckande datainsamling.',
+      'Vi söker av området från luften när ytan är stor och går över misstänkta punkter från marken. Instrumenten är kalibrerade.',
   },
   {
     title: 'Analys & QA',
@@ -59,7 +59,7 @@ const steps = [
 
 const faqItems = [
   {
-    question: 'Vilka gaser kan ni mäta med drönare?',
+    question: 'Vilka gaser kan ni mäta?',
     answer:
       'Vi mäter metan (CH₄), koldioxid (CO₂), lustgas (N₂O), flyktiga organiska föreningar (VOC), svavelväte (H₂S), ammoniak (NH₃) och andra industriella gaser. Sensoruppsättningen anpassas efter ert behov och de specifika gaser ni behöver kartlägga.',
   },
@@ -208,8 +208,8 @@ export default function TjansterHub() {
 
       <Hero
         imagePath="/branscher/biogas"
-        title="Drönarbaserade mättjänster för industri och miljö"
-        subtitle="EcoDrone erbjuder ett komplett utbud av drönarbaserade mättjänster för kartläggning av gasemissioner. Från metanmätning och LDAR-inspektion till OGI-kameraflygning och generell gasdetektion – vi levererar beslutsunderlag ni kan agera på."
+        title="Mätning av gas och utsläpp: våra tjänster"
+        subtitle="Vi söker läckor, mäter halter och räknar fram utsläpp i kg per timme. Vi mäter från drönare, till fots och i rör och brunnar. Välj det ni behöver få svar på."
         ctaText="Kontakta oss"
         ctaHref="/kontakt"
         secondaryCtaText="Se våra tjänster"
@@ -233,7 +233,7 @@ export default function TjansterHub() {
           </p>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             <ServiceCard
-              title="Utsläppsmätning med drönare"
+              title="Utsläppsmätning"
               description="Kartlägg och kvantifiera gasemissioner från hela er anläggning. Heltäckande screening som identifierar och prioriterar utsläppskällor."
               href="/tjanster/utslappsmating-dronare"
               icon={<DroneIcon />}
@@ -275,9 +275,9 @@ export default function TjansterHub() {
               icon={<GasDetectionIcon />}
             />
             <ServiceCard
-              title="Emissionskartering"
-              description="Kombinerad mätning med flera sensortyper för en komplett emissionsbild av er anläggning."
-              href="/tjanster/utslappsmating-dronare"
+              title="Metanmätning med drönare"
+              description="Laser från luften över stora ytor och höga tak. Se hur flygningen går till och när vi mäter från marken."
+              href="/tjanster/metanmatning-dronare"
               icon={<EmissionIcon />}
             />
             <ServiceCard
@@ -287,9 +287,9 @@ export default function TjansterHub() {
               icon={<SurfaceEmissionIcon />}
             />
             <ServiceCard
-              title="Pre-compliance screening"
-              description="Kostnadseffektiv inledande flygning för att kartlägga om er anläggning har mätbara utsläppskällor. Naturlig inledning till fullständig LDAR eller plymmätning."
-              href="/tjanster/gasdetektion"
+              title="Luftmätning"
+              description="Partiklar och gaser i luften runt industri, hamn, täkt och gruva."
+              href="/tjanster/luftkvalitet"
               icon={<ScreeningIcon />}
             />
             <ServiceCard

@@ -5,14 +5,14 @@ import { JsonLd } from '@/components/JsonLd'
 import { ORG_REF, OG_IMAGE, COMPANY } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Begär offert på utsläppsmätning med drönare',
+  title: 'Begär offert eller ställ en fråga',
   description:
-    'Kontakta EcoDrone för att boka en genomgång eller begära offert för drönarbaserad utsläppsmätning. Beskriv ert behov så hjälper vi er välja upplägg.',
+    'Begär offert på metanmätning, läcksökning eller utsläppsmätning. Skriv var anläggningen ligger och vad ni vill veta, så föreslår vi metod.',
   alternates: { canonical: '/kontakt' },
   openGraph: {
     images: [OG_IMAGE],
-    title: 'Begär mätupplägg – begär offert | EcoDrone',
-    description: 'Kontakta EcoDrone för offert på drönarbaserad utsläppsmätning. Hjälp att välja rätt mätupplägg.',
+    title: 'Begär offert eller ställ en fråga | EcoDrone',
+    description: 'Skriv var anläggningen ligger och vad ni vill veta, så föreslår vi metod.',
     url: '/kontakt',
   },
 }
@@ -38,7 +38,7 @@ export default function KontaktPage() {
       <section className="section-padding">
         <div className="container-narrow">
           <div className="mx-auto max-w-2xl">
-            <h1 className="text-2xl font-bold sm:text-3xl lg:text-4xl">Begär mätupplägg eller begär offert</h1>
+            <h1 className="text-2xl font-bold sm:text-3xl lg:text-4xl">Begär offert eller ställ en fråga</h1>
             <p className="mt-4 sm:mt-5 text-base sm:text-lg text-slate-700">
               Beskriv er anläggning och vad ni behöver få svar på. Ni behöver inte välja
               sensor eller mätmetod. Vi stämmer av omfattning, leverans och nästa steg med er.

@@ -283,7 +283,7 @@ export const topicRoadmap = [
   // === PRIORITET 2: Bloggartiklar som authority content ===
   { topic: 'Diffusa utsläpp: vad de är och varför de är svåra att mäta', path: '/blogg/diffusa-utslapp', status: 'planned' as const, action: 'Ny authority article — definierar nyckelbegrepp, förklarar mätutmaningen' },
   { topic: 'Schabloner vs mätdata: vad är skillnaden och varför spelar det roll?', path: '/blogg/schabloner-vs-matdata', status: 'exists' as const, action: 'Publicerad — beslutfokuserad jämförelse med AEO-struktur' },
-  { topic: 'Hur en drönarbaserad metanmätning går till steg för steg', path: '/blogg/hur-dronarbaserad-metanmatning-fungerar', status: 'exists' as const, action: 'Publicerad — processförklaring ur beställarperspektiv, kompletterar metodik-sidan' },
+  { topic: 'Metanmätning med drönare', path: '/tjanster/metanmatning-dronare', status: 'exists' as const, action: 'Huvudsida för spår B. Ersatte artikeln om hur en mätning går till.' },
 
   // === PRIORITET 3: Ordlista ===
   { topic: 'Ordlista: nyckelbegrepp inom utsläppsmätning', path: '/ordlista', status: 'exists' as const, action: 'Skapad med DefinedTermSet-schema. Utöka med fler termer vid behov.' },

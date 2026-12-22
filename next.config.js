@@ -15,6 +15,9 @@ const nextConfig = {
         destination: 'https://www.ecodrone.se/:path*',
         permanent: true,
       },
+      // Sammanslagna artiklar (22 december 2026)
+      { source: '/blogg/metanmatning-deponi-tackning-gasinsamling', destination: '/branscher/deponier', permanent: true },
+      { source: '/blogg/hur-dronarbaserad-metanmatning-fungerar', destination: '/tjanster/metanmatning-dronare', permanent: true },
       // Gamla /matning URLs → nya struktur
       { source: '/matning', destination: '/tjanster', permanent: true },
       { source: '/matning/deponi', destination: '/branscher/deponier', permanent: true },

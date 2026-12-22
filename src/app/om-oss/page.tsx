@@ -2,8 +2,8 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/om-oss",
-  "title": "Om EcoDrone – drönarbaserad utsläppsmätning",
-  "description": "EcoDrone erbjuder drönarbaserad utsläppsmätning för anläggningar och industri i Sverige. Läs om inriktningen och kontakta oss om ert mätbehov.",
+  "title": "Om EcoDrone: mätning av metan och utsläpp",
+  "description": "EcoDrone mäter metan och andra utsläpp på anläggningar i hela Sverige, från drönare och från marken. Läs om inriktningen och kontakta oss.",
   "intro": "EcoDrone mäter utsläpp från anläggningar och industri i hela Sverige, med drönare och från marken. Målet är att göra mätresultaten användbara för kontroll, åtgärdsplanering och uppföljning.",
   "sections": [
     {

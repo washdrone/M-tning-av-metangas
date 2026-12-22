@@ -3,11 +3,12 @@ import { LogoFull } from './Logo'
 import { COMPANY } from '@/site-config'
 
 const tjanstLinks = [
-  { name: 'Utsläppsmätning med drönare', href: '/tjanster/utslappsmating-dronare' },
+  { name: 'Utsläppsmätning', href: '/tjanster/utslappsmating-dronare' },
   { name: 'Metanmätning', href: '/tjanster/metanmatning' },
-  { name: 'LDAR-inspektion', href: '/tjanster/ldar-inspektion' },
+  { name: 'Metanmätning med drönare', href: '/tjanster/metanmatning-dronare' },
+  { name: 'LDAR och läcksökning', href: '/tjanster/ldar-inspektion' },
   { name: 'OGI-kamera', href: '/tjanster/ogi-kamera' },
-  { name: 'Gasdetektion', href: '/tjanster/gasdetektion' },
+  { name: 'Gasmätning', href: '/tjanster/gasdetektion' },
   { name: 'Mätmetodik', href: '/tjanster/metodik' },
   { name: 'Rapporter och leveranser', href: '/tjanster/leveranser' },
 ]
@@ -34,6 +35,7 @@ const aboutLinks = [
   { name: 'Mätuppdrag', href: '/case' },
   { name: 'Kunskapsbank', href: '/blogg' },
   { name: 'Metodik & kvalitet', href: '/tjanster/metodik' },
+  { name: 'Vad kostar metanmätning?', href: '/blogg/vad-kostar-metanmatning-dronare' },
   { name: 'Vanliga frågor', href: '/faq' },
   { name: 'Fakta om metangas', href: '/fakta/metangas' },
   { name: 'Välja mätföretag', href: '/fakta/valja-matforetag' },
