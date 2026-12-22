@@ -88,7 +88,7 @@ export default function IntegritetspolicyPage() {
 
           <h2>8. Cookies</h2>
           <p>
-            Ditt val om webbanalys sparas lokalt i webbläsaren. Google Analytics kan använda analyscookies efter att du har tillåtit analys. Om du avstår laddas inte analysverktyget. Formuläret fungerar även när du avstår.
+            Ditt val om webbanalys sparas lokalt i webbläsaren. Google Analytics kan använda analyscookies efter att du har tillåtit analys. Analysdata som är kopplad till ditt besök sparas i högst 14 månader efter ditt senaste besök. Om du avstår laddas inte analysverktyget. Formuläret fungerar även när du avstår.
           </p>
 
           <h2>9. Ändringar</h2>
