@@ -11,9 +11,9 @@ import Link from 'next/link'
 import { ORG_REF, OG_IMAGE } from '@/site-config'
 
 export const metadata: Metadata = {
-  title: 'Utsläppsmätning med drönare',
+  title: 'Utsläppsmätning till luft med drönare',
   description:
-    'Drönarbaserad utsläppsmätning för industri och miljö. Kartlägg gasemissioner med hög precision och få handlingsbara rapporter. Hela Sverige.',
+    'Vi mäter utsläpp till luft från industri, deponier och reningsverk i hela Sverige. Läs vad emissionsmätning är och när en periodisk mätning behövs.',
   alternates: { canonical: '/tjanster/utslappsmating-dronare' },
   openGraph: {
     images: [OG_IMAGE],
@@ -144,7 +144,7 @@ export default function UtslappsmatningDronarePage() {
       ]} />
 
       <Hero
-        title="Utsläppsmätning med drönare"
+        title="Utsläppsmätning till luft med drönare"
         subtitle="Kartlägg och kvantifiera gasemissioner från hela er anläggning med drönarbaserad utsläppsmätning. Hög rumslig upplösning, systematisk datainsamling och resultat ni kan agera på – utan driftstopp."
         ctaText="Boka mätning"
         ctaHref="/kontakt"
@@ -171,6 +171,35 @@ export default function UtslappsmatningDronarePage() {
             som är svåra att fånga med fasta mätstationer. Ni får ett komplett beslutsunderlag för
             åtgärdsplanering, regulatorisk rapportering och uppföljning – allt baserat på faktiska
             mätvärden istället för schabloner.
+          </p>
+        </div>
+      </section>
+
+      {/* Frågor som ställs i Google */}
+      <section className="section-padding">
+        <div className="container-narrow">
+          <h2 id="emissionsmatning" className="text-2xl font-bold sm:text-3xl">Vad är emissionsmätning?</h2>
+          <p className="mt-5 text-slate-700 leading-relaxed">
+            Emissionsmätning är samma sak som utsläppsmätning: man mäter vad en verksamhet släpper ut till
+            luften. Resultatet anges som halt eller som mängd per timme. Utsläpp i en skorsten mäts inne i
+            kanalen. Utsläpp från ytor, tankar, bassänger och rör kallas diffusa och mäts utifrån. Det är de
+            diffusa utsläppen vi arbetar med.
+          </p>
+          <h2 id="periodisk" className="mt-12 text-2xl font-bold sm:text-3xl">Vad är en periodisk utsläppsmätning?</h2>
+          <p className="mt-5 text-slate-700 leading-relaxed">
+            En mätning som upprepas med bestämda mellanrum, ofta för att visa att villkoren i ett
+            miljötillstånd följs. Hur ofta och med vilken metod står i tillståndet, kontrollprogrammet eller
+            de regler som gäller anläggningen. För biogas används ofta vart tredje år, som i branschens system EgMet.
+          </p>
+          <h2 id="ackrediterad" className="mt-12 text-2xl font-bold sm:text-3xl">Måste mätningen göras av ett ackrediterat laboratorium?</h2>
+          <p className="mt-5 text-slate-700 leading-relaxed">
+            Ibland. Läs villkoret innan ni beställer. Kräver det ackrediterad mätning i skorsten ska ni anlita
+            ett ackrediterat laboratorium för den delen. Gäller frågan diffusa utsläpp, läckor eller underlag
+            för åtgärder kan mätning med drönare och från marken vara rätt väg. Är ni osäkra, fråga er tillsynsmyndighet.
+          </p>
+          <p className="mt-5 flex flex-wrap gap-x-6 gap-y-3">
+            <Link href="/branscher/biogas#egmet" className="text-teal-800 underline underline-offset-4">Vad EgMet kräver</Link>
+            <Link href="/blogg/diffusa-utslapp-guide" className="text-teal-800 underline underline-offset-4">Så mäts diffusa utsläpp</Link>
           </p>
         </div>
       </section>

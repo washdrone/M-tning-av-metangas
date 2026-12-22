@@ -88,6 +88,11 @@ const page: BuyerContent = {
   ],
   "related": [
     {
+      "href": "/fakta/deponigas",
+      "title": "Vad är en deponi och deponigas?",
+      "description": "Hur gasen bildas, riskerna och vem som ansvarar."
+    },
+    {
       "href": "/tjanster/metanmatning",
       "title": "Metanmätning med drönare",
       "description": "Kartlägg metan och planera vidare kontroll."

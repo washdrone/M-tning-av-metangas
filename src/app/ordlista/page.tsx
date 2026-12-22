@@ -89,7 +89,7 @@ const terms: GlossaryTerm[] = [
       'Emissionsmätning är mätning av vad en verksamhet släpper ut till luft, som halt eller som mängd per timme.',
     context:
       'Utsläpp från en skorsten mäts oftast i kanalen. Diffusa utsläpp från ytor, tankar och rör kräver andra metoder, till exempel mätning från drönare.',
-    links: [{ label: 'Utsläppsmätning med drönare', href: '/tjanster/utslappsmating-dronare' }],
+    links: [{ label: 'Vad är emissionsmätning?', href: '/tjanster/utslappsmating-dronare#emissionsmatning' }],
   },
   {
     id: 'esrs-e1',

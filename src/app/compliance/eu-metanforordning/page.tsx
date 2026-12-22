@@ -8,6 +8,14 @@ const page: BuyerContent = {
   "updated": "22 december 2026",
   "sections": [
     {
+      "id": "uppskjutet",
+      "heading": "Vad har skjutits upp i metanförordningen?",
+      "paragraphs": [
+        "Den 10 december 2026 godkände EU:s ministerråd ändringar som skjuter upp vissa krav i två år. De gäller främst import av råolja, naturgas och kol. EU-kommissionen skriver att även vissa krav på bolag inom EU omfattas.",
+        "Rådets besked nämner inget om läcksökning på gasnät. Kontrollera därför den publicerade lagtexten eller fråga Naturvårdsverket innan ni flyttar ett planerat uppdrag."
+      ]
+    },
+    {
       "heading": "Vilka verksamheter berörs?",
       "paragraphs": [
         "Förordning (EU) 2024/1787 gäller metanutsläpp inom de delar av olje-, fossilgas- och kolsektorn som anges i dess tillämpningsområde. Den är inte ett generellt LDAR-krav för alla deponier, biogasanläggningar eller gruvor.",
@@ -75,6 +83,8 @@ const page: BuyerContent = {
     }
   ],
   "sources": [
+    {"href": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/", "title": "EU:s ministerråd: ändringar i metanförordningen, 10 december 2026"},
+    {"href": "https://energy.ec.europa.eu/topics/carbon-management-and-fossil-fuels/methane-emissions_en", "title": "EU-kommissionen: metanutsläpp"},
     {
       "href": "https://eur-lex.europa.eu/eli/reg/2024/1787/oj/eng",
       "title": "Förordning (EU) 2024/1787 – särskilt artikel 1, artikel 14 och bilaga I"

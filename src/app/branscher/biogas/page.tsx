@@ -82,6 +82,11 @@ const page: BuyerContent = {
   ],
   "related": [
     {
+      "href": "/fakta/biogasanlaggningar-sverige",
+      "title": "Biogasanläggningar i Sverige",
+      "description": "Antal och produktion i varje län, och var anläggningarna läcker mest."
+    },
+    {
       "href": "/blogg/metanlackage-biogas-kontrollpunkter",
       "title": "Kontrollpunkter för metanläckage",
       "description": "Se vilka delar av anläggningen som kan behöva kontrolleras och hur observationer kan följas upp efter en åtgärd."

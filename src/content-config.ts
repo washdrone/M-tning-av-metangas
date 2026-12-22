@@ -115,6 +115,18 @@ export const siteContentMap: ContentPageConfig[] = [
   { path: '/tjanster/utslappsmating-dronare', type: 'money-page', cluster: 'metanmatning', role: 'pillar', relatedPaths: ['/tjanster/metanmatning', '/tjanster/metodik', '/compliance/csrd'] },
   { path: '/tjanster/luftkvalitet', type: 'money-page', cluster: 'vaxthusgaser', role: 'supporting', relatedPaths: ['/tjanster/gasdetektion', '/branscher/gruva'] },
 
+  // === OMRÅDEN OCH FAKTA ===
+  { path: '/omraden', type: 'hub-page', cluster: 'metanmatning', role: 'hub', relatedPaths: ['/fakta/biogasanlaggningar-sverige', '/tjanster/metanmatning'] },
+  { path: '/omraden/vastra-gotaland', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/olja-gas', '/branscher/reningsverk', '/omraden'] },
+  { path: '/omraden/skane', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/biogas', '/branscher/deponier', '/omraden'] },
+  { path: '/omraden/stockholm', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/reningsverk', '/branscher/deponier', '/omraden'] },
+  { path: '/omraden/ostergotland', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/biogas', '/fakta/biogasanlaggningar-sverige', '/omraden'] },
+  { path: '/omraden/kalmar', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/biogas', '/tjanster/metanmatning', '/omraden'] },
+  { path: '/omraden/jonkoping', type: 'industry-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/deponier', '/fakta/deponigas', '/omraden'] },
+  { path: '/fakta/metangas', type: 'authority-article', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/tjanster/metanmatning', '/fakta/deponigas'] },
+  { path: '/fakta/deponigas', type: 'authority-article', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/deponier', '/fakta/metangas'] },
+  { path: '/fakta/biogasanlaggningar-sverige', type: 'authority-article', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/branscher/biogas', '/omraden'] },
+
   // === METHODOLOGY / AUTHORITY ===
   { path: '/tjanster/metodik', type: 'methodology-page', cluster: 'metanmatning', role: 'pillar', relatedPaths: ['/tjanster/leveranser', '/compliance/csrd', '/compliance/ogmp', '/tjanster/metanmatning'] },
   { path: '/tjanster/leveranser', type: 'methodology-page', cluster: 'metanmatning', role: 'supporting', relatedPaths: ['/tjanster/metodik', '/compliance/miljorapportering'] },

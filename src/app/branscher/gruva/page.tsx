@@ -308,6 +308,7 @@ export default function GruvaPage() {
       />
 
       <RelatedContent items={[
+        { title: 'Vad är emissionsmätning?', href: '/tjanster/utslappsmating-dronare#emissionsmatning', description: 'Så skiljer sig mätning i skorsten från diffusa utsläpp.' },
         { title: 'Gasdetektion med drönare', href: '/tjanster/gasdetektion', description: 'Bred gasdetektion av VOC, H₂S, NH₃ och andra gaser vid gruvdrift och industri.' },
         { title: 'SMP-rapportering till Naturvårdsverket', href: '/compliance/miljorapportering', description: 'Mätdata för miljörapportering vid tillståndspliktiga gruvverksamheter.' },
         { title: 'CSRD & Scope 1 – välj mätunderlag', href: '/compliance/csrd', description: 'När mätning kan komplettera beräknade utsläpp.' },

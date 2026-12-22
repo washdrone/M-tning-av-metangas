@@ -314,6 +314,17 @@ export default function ReningsverkPage() {
         ctaHref="/kontakt"
       />
 
+      <section className="section-padding section-muted">
+        <div className="container-narrow">
+          <h2 id="lustgas" className="text-2xl font-bold sm:text-3xl">Är lustgas dåligt för miljön?</h2>
+          <p className="mt-5 text-slate-700 leading-relaxed">
+            Ja. Ett kilo lustgas värmer klimatet ungefär lika mycket som nästan 300 kilo koldioxid och gasen
+            stannar i atmosfären i över hundra år, enligt Naturvårdsverket. I ett reningsverk bildas den när kväve
+            renas bort. Fyra svenska reningsverk fick i juni 2026 stöd från Klimatklivet för att mäta sin lustgas.
+          </p>
+          <p className="mt-4"><a className="text-teal-800 underline underline-offset-4" href="https://www.naturvardsverket.se/om-oss/aktuellt/nyheter-och-pressmeddelanden/2026/juni/sveriges-tre-storsta-reningsverk-satsar-ska-minska-klimatutslappen-med-50-procent2/">Källa: Naturvårdsverket, juni 2026</a></p>
+        </div>
+      </section>
       <RelatedContent items={[
         { title: 'Växthusgasmätning för industri', href: '/tjanster/vaxthusgasmatning', description: 'Mätning av metan, lustgas och koldioxid – de gaser som dominerar reningsverkens utsläppsprofil.' },
         { title: 'Metanmätning med TDLAS-sensor', href: '/tjanster/metanmatning', description: 'Kvantitativ metanmätning vid slamhantering, rötkammare och processbassänger.' },

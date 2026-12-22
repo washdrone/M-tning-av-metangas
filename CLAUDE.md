@@ -42,4 +42,6 @@ Följ alltid `src/content-config.ts` vid skapande av nytt innehåll. Nyckelregle
 - Bekräftad mätförmåga: metan med laser (TDLAS), OGI-kamera, kvantifiering i kg/h, lustgas, VOC, H₂S, NH₃, CO₂, CO, SO₂, NO₂/NOx, partiklar (PM2.5 och PM10), SF₆ med OGI-kamera och kalibreringsintyg i rapporten. Mätning görs även utan drönare: till fots med handinstrument, i gasbrunnar och rör, och med handhållen OGI-kamera.
 - Ej bekräftat, skriv inte: priser, detektionsgränser, mätosäkerhet i siffror, kundreferenser och mätning enligt EgMets handbok.
 - Bolagsuppgifter fylls i via `COMPANY` i `src/site-config.ts` först när bolaget är beslutat.
-- Inga ortssidor. En ort får en sida först när det finns ett utfört jobb där.
+- EcoDrone tar uppdrag i hela Sverige. Länssidor (`/omraden/<län>`) byggs på egna, källbelagda uppgifter om länets anläggningar. Skriv aldrig att en anläggning är kund. Ingen sida per ort: Google Ads visar ingen mätbar sökvolym på tjänst + ort (mätt 22 december 2026).
+- En sida per sökord: startsidan äger "metanmätning" och "metanmätning drönare", `/tjanster/metanmatning` äger "mäta metangas", `/tjanster/utslappsmating-dronare` äger "utsläppsmätning luft", "emissionsmätning" och "periodisk utsläppsmätning".
+- Google-frågor som besvaras på sajten ska finnas i Googles Relaterade frågor, i sökordsdata eller i Search Console. Hitta inte på egna.

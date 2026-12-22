@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // Tjänster – hubbsida
     { url: `${baseUrl}/tjanster`, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/tjanster/utslappsmating-dronare`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/tjanster/utslappsmating-dronare`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/metanmatning`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/ldar-inspektion`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/tjanster/ogi-kamera`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
@@ -46,6 +46,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
+
+    // Områden och fakta
+    { url: `${baseUrl}/fakta/metangas`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/fakta/deponigas`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/fakta/biogasanlaggningar-sverige`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/omraden`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/omraden/vastra-gotaland`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/omraden/skane`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/omraden/stockholm`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/omraden/ostergotland`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/omraden/kalmar`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/omraden/jonkoping`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
 
     // Övrigt
     { url: `${baseUrl}/ordlista`, lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.6 },

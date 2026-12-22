@@ -71,11 +71,18 @@ export default function HomePage() {
       <p className="mt-5 prose-width text-slate-700 leading-relaxed">Detektion, koncentration och utsläppsflöde besvarar olika frågor. Vind, drift och mätmetod påverkar tolkningen. Om underlaget ska användas i ett kontrollprogram behöver kraven stämmas av före beställning.</p>
       <div className="mt-7 flex flex-wrap gap-6"><Link href="/tjanster/metodik" className="text-teal-800 underline">Metod och kvalitet</Link><Link href="/compliance" className="text-teal-800 underline">Regelverk och rapporteringsbehov</Link><Link href="/blogg" className="text-teal-800 underline">Kunskapsbank om utsläppsmätning</Link></div>
     </div></section>
+    <section className="section-padding section-muted"><div className="container-narrow">
+      <h2 className="text-2xl sm:text-3xl">Var i Sverige mäter ni?</h2>
+      <p className="mt-5 prose-width text-slate-700 leading-relaxed">I hela landet. Vi utgår från Göteborg och tar med den utrustning som uppdraget kräver.</p>
+      <p className="mt-6 flex flex-wrap gap-x-6 gap-y-3">{[['/omraden/vastra-gotaland','Västra Götaland'],['/omraden/skane','Skåne'],['/omraden/stockholm','Stockholm'],['/omraden/ostergotland','Östergötland'],['/omraden/kalmar','Kalmar län'],['/omraden/jonkoping','Jönköpings län'],['/omraden','Alla län']].map(([href,label]) => <Link key={href} href={href} className="text-teal-800 underline underline-offset-4">{label}</Link>)}</p>
+    </div></section>
     <DeliveryFeature />
     <section className="section-padding"><div className="container-narrow">
       <h2 className="text-2xl sm:text-3xl">Bra att veta innan ni beställer</h2>
       <ul className="mt-6 space-y-4">{[
         ['/blogg/vad-kostar-metanmatning-dronare', 'Vad kostar metanmätning med drönare?'],
+        ['/fakta/metangas', 'Är metangas farligt?'],
+        ['/fakta/biogasanlaggningar-sverige', 'Hur många biogasanläggningar finns det i Sverige?'],
         ['/blogg/ogi-tdlas-valja-metod', 'Ska ni välja OGI eller TDLAS?'],
         ['/branscher/deponier#fackla', 'Gasfacklan brinner dåligt. Finns det gas kvar i deponin?'],
         ['/branscher/biogas#miljotillstand', 'Kräver ert miljötillstånd läcksökning av metan?'],

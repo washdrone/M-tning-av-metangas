@@ -75,6 +75,7 @@ Det gör det lättare att jämföra offerter. Be leverantören beskriva vad som 
     ],
     tags: ['Schabloner', 'Mätdata', 'Emissionsfaktorer', 'CSRD', 'Klimatbokslut'],
     relatedLinks: [
+      { title: 'Vad är emissionsmätning?', href: '/tjanster/utslappsmating-dronare#emissionsmatning', description: 'Skillnaden mellan skorsten och diffusa utsläpp.' },
       { "title": "Beräkna utsläpp i kg/h", "href": "/tjanster/plymmating", "description": "Plymmätning när en schablon inte räcker." },
       { title: 'Från kg/h till årsutsläpp', href: '/blogg/metan-kg-timme-till-arsutslapp', description: 'Vilka uppgifter behövs för en längre tidsperiod?' },
       { title: 'Diffusa utsläpp – guide', href: '/blogg/diffusa-utslapp-guide', description: 'Varför diffusa utsläpp är svåra att mäta och hur de klassificeras.' },

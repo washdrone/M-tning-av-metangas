@@ -2,10 +2,28 @@ import { BuyerPage, buyerMetadata, type BuyerContent } from '@/components/BuyerP
 
 const page: BuyerContent = {
   "path": "/tjanster/metanmatning",
-  "title": "Metanmätning med drönare och läcksökning",
-  "description": "Hitta förhöjda metanhalter och planera rätt mätning. Läs om metod, mätförutsättningar och leveranser eller begär ett mätupplägg från EcoDrone.",
+  "title": "Mäta metangas: med drönare, till fots och i gasbrunnar",
+  "description": "Så mäter du metangas: laser från drönare, handinstrument till fots, mätning i gasbrunnar och gaskamera. Se vad varje metod visar och vad ni får.",
   "intro": "Hitta områden med förhöjda metanhalter och få underlag för nästa åtgärd. EcoDrone mäter metan med drönare, till fots och i gasbrunnar, för deponier, biogasanläggningar och industri. Vi söker läckor, följer upp åtgärder och beräknar utsläppsflöde i kg/h när mätförhållandena tillåter det.",
   "sections": [
+    {
+      "id": "hur",
+      "heading": "Hur mäter man metangas?",
+      "paragraphs": [
+        "Man mäter halten i luften, halten i gassystemet eller mängden som släpps ut. Valet beror på frågan. Vill ni hitta en läcka räcker halten. Vill ni redovisa utsläppet behövs mängden i kilo per timme."
+      ],
+      "table": {
+        "caption": "Fyra sätt att mäta metangas",
+        "head": ["Metod", "Visar", "Passar för"],
+        "rows": [
+          ["Laser från drönare", "Var halten är förhöjd över stora ytor", "Deponier, ledningar, hela anläggningar"],
+          ["Handinstrument till fots", "Exakt punkt för läckan", "Täckning, kopplingar, ventiler"],
+          ["Mätning i gasbrunn och rör", "Hur mycket metan gasen innehåller", "Gassystem på deponier"],
+          ["Gaskamera (OGI)", "Läckan som ett moln på bild", "Tankar, flänsar, tak på rötkammare"]
+        ]
+      },
+      "links": [{ "href": "/fakta/metangas", "label": "Är metangas farligt?" }]
+    },
     {
       "heading": "Vad behöver ni få svar på?",
       "paragraphs": [
