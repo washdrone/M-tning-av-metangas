@@ -8,16 +8,16 @@ const require = createRequire(import.meta.url)
 function load(file, customRequire = require) {
   const source = ts.transpileModule(readFileSync(new URL(file, import.meta.url), 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText
   const exports = {}
-  vm.runInNewContext(source, { exports, require: customRequire, process: { env: { RESEND_API_KEY: 'test-only' } }, console: { error() {}, log() {} }, TextEncoder })
+  vm.runInNewContext(source, { exports, require: customRequire, process: { env: { SMTP_HOST: 'smtp.example.invalid', SMTP_USER: 'info@ecodrone.se', SMTP_PASS: 'test-only' } }, console: { error() {}, log() {} }, TextEncoder, crypto, AbortSignal, fetch: () => { throw new Error('Unexpected network call') } })
   return exports
 }
 const config = load('../src/contact-config.ts')
 const valid = { foretag: 'Testbolag', kontaktperson: 'Testperson', epost: 'test@example.com', gdpr: true }
-function setup(result = { data: { id: 'test-id' }, error: null }) {
+function setup(failure = null) {
   const messages = []
   const route = load('../src/app/api/kontakt/route.ts', name => {
     if (name === '@/contact-config') return config
-    if (name === 'resend') return { Resend: class { emails = { send: async message => { messages.push(message); return result } } } }
+    if (name === '@/lib/mailer') return load('../src/lib/mailer.ts', id => id === 'nodemailer' ? { __esModule: true, default: { createTransport: () => ({ sendMail: async message => { messages.push(message); if (failure) throw failure } }) } } : require(id))
     return require(name)
   })
   return { messages, post: body => route.POST(new Request('http://localhost/api/kontakt', { method: 'POST', body: typeof body === 'string' ? body : JSON.stringify(body) })) }
@@ -33,11 +33,11 @@ test('accepts request without technical method selection and escapes email HTML'
   const api = setup(); const res = await api.post({ ...valid, foretag: ' <script>alert(1)</script> ' })
   assert.equal(res.status, 200); assert.equal(api.messages.length, 1)
   assert.match(api.messages[0].html, /&lt;script&gt;/); assert.doesNotMatch(api.messages[0].html, /<script>/)
+  assert.equal(api.messages[0].from.address, 'info@ecodrone.se'); assert.equal(api.messages[0].replyTo, valid.epost)
   assert.match(api.messages[0].subject, /hjälp att välja mätning/)
 })
 test('provider rejection is not a successful lead and does not disclose provider error', async () => {
-  const api = setup({ data: null, error: { message: 'provider-secret-detail' } }); const res = await api.post(valid)
+  const api = setup(new Error('provider-secret-detail')); const res = await api.post(valid)
   assert.equal(res.status, 502); assert.doesNotMatch(await res.text(), /provider-secret/)
 })
-test('missing provider message ID is not success', async () => { const api = setup({ data: null, error: null }); assert.equal((await api.post(valid)).status, 502) })
 test('oversized payload rejected', async () => { const api = setup(); assert.equal((await api.post('a'.repeat(16001))).status, 413); assert.equal(api.messages.length, 0) })

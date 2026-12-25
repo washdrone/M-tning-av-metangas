@@ -1,10 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server'
-import { Resend } from 'resend'
+import { deliverLead } from '@/lib/mailer'
 import { assignmentTypes, HELP_WITH_MEASUREMENT } from '@/contact-config'
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
 const DEFAULT_FROM = 'EcoDrone Sverige <noreply@ecodrone.se>'
+
+export const runtime = 'nodejs'
+export const maxDuration = 30
 
 export async function POST(request: NextRequest) {
   try {
@@ -37,15 +40,6 @@ export async function POST(request: NextRequest) {
     if (!EMAIL_REGEX.test(epost) || /[\r\n]/.test(epost + foretag + uppdragstyp) || !assignmentTypes.some(type => type === uppdragstyp)) {
       return NextResponse.json({ error: 'Kontrollera e-postadress och typ av uppdrag.' }, { status: 400 })
     }
-    if (!process.env.RESEND_API_KEY) {
-      console.error('[Kontakt] E-postkonfiguration saknas.')
-      return NextResponse.json({ error: 'Formuläret är tillfälligt otillgängligt. Mejla info@ecodrone.se.' }, { status: 503 })
-    }
-
-    const resend = new Resend(process.env.RESEND_API_KEY)
-    const TO_EMAIL = process.env.CONTACT_EMAIL || 'info@ecodrone.se'
-    const FROM_EMAIL = process.env.FROM_EMAIL || DEFAULT_FROM
-
     const htmlBody = `
       <h2>Ny förfrågan från ecodrone.se</h2>
       <table style="border-collapse:collapse;width:100%;max-width:600px;">
@@ -61,23 +55,28 @@ export async function POST(request: NextRequest) {
       <p style="margin-top:16px;color:#888;font-size:12px;">Skickad via kontaktformuläret på ecodrone.se</p>
     `
 
-    const { data, error: sendError } = await resend.emails.send({
-      from: FROM_EMAIL,
-      to: TO_EMAIL,
+    const labels: [string, string][] = [
+      ['Företag', foretag], ['Kontaktperson', kontaktperson], ['E-post', epost], ['Telefon', telefon],
+      ['Uppdragstyp', uppdragstyp], ['Plats', plats], ['Tidsram', tidsram], ['Beskrivning', beskrivning],
+    ]
+    const result = await deliverLead({
+      siteName: 'EcoDrone',
+      to: process.env.CONTACT_EMAIL || 'info@ecodrone.se',
       replyTo: epost,
       subject: `Ny förfrågan: ${foretag} – ${uppdragstyp}`,
       html: htmlBody,
+      text: labels.filter(([, value]) => value).map(([label, value]) => `${label}: ${value}`).join('\n'),
+      data: { ...fields, uppdragstyp },
+      resendFrom: process.env.FROM_EMAIL || DEFAULT_FROM,
     })
 
-    if (sendError || !data?.id) {
-      console.error('[Kontakt] E-postleverantören avvisade förfrågan.')
+    if (!result.ok) {
       return NextResponse.json(
         { error: 'Förfrågan kunde inte skickas. Försök igen eller mejla info@ecodrone.se.' },
         { status: 502 }
       )
     }
 
-    console.log('[Kontakt] E-post skickad:', data?.id)
     return NextResponse.json({ success: true })
   } catch (error) {
     console.error('[Kontakt] Fel vid e-postutskick.')
